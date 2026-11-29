@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "day": "2026-11-29",
+  "projects": [
+    {
+      "story": {
+        "id": "50682132",
+        "title": "Show HN: Archive95, an independent archive of the early web",
+        "url": "https://archive95.net/",
+        "points": 121,
+        "comments": 15,
+        "created_at": "2026-11-28T21:17:51+00:00"
+      },
+      "repository_url": "https://github.com/WumboSpasm/archive95-server",
+      "project_url": "https://archive95.net/",
+      "description": "Independent web archive",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf archive95.net. Repo und Story teilen „archive95“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50682897",
+        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+        "url": "https://github.com/Zabaca/peat",
+        "points": 84,
+        "comments": 14,
+        "created_at": "2026-11-28T22:39:20+00:00"
+      },
+      "repository_url": "https://github.com/Zabaca/peat",
+      "project_url": "https://github.com/Zabaca/peat",
+      "description": "Peat: a fork of Neon's open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50672992",
+        "title": "Civet: TypeScript superset that favors more types and less typing",
+        "url": "https://github.com/DanielXMoore/Civet",
+        "points": 64,
+        "comments": 43,
+        "created_at": "2026-11-28T00:12:12+00:00"
+      },
+      "repository_url": "https://github.com/DanielXMoore/Civet",
+      "project_url": "https://github.com/DanielXMoore/Civet",
+      "description": "A TypeScript superset that favors more types and less typing",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "coffeescript",
+        "javascript",
+        "typescript"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50676752",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "points": 308,
+        "comments": 94,
+        "created_at": "2026-11-28T11:57:04+00:00"
+      },
+      "repository_url": "https://github.com/Root0ne/Malspark",
+      "project_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "description": "Open source multi-agent malware analysis platform",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "cybersecurity",
+        "llm",
+        "malware",
+        "malware-analysis",
+        "threat-hunting"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf malspark.com. Repo und Story teilen „malspark“.",
+        "Topics: AI-Begriffe „agentic“, „ai“, „ai agent“, „llm“",
+        "Beschreibung: AI-Begriffe „multi agent“",
+        "README: 25-mal AI-Begriffe („ai agent“, „agent“, „mcp“, „claude“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50677861",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "points": 131,
+        "comments": 90,
+        "created_at": "2026-11-28T14:09:39+00:00"
+      },
+      "repository_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "project_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.",
+      "language": "C++",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "cpp",
+        "cross-platform",
+        "generative-ui",
+        "malleable-software",
+        "no-code",
+        "opengl",
+        "ui-framework"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „ai agent“",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 84-mal AI-Begriffe („ai“, „mcp“, „ai agent“, „agent“ …)"
+      ]
+    }
+  ]
+}
