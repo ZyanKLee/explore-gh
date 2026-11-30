@@ -1,0 +1,172 @@
+{
+  "format_version": 1,
+  "day": "2026-11-30",
+  "projects": [
+    {
+      "story": {
+        "id": "50687448",
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "points": 247,
+        "comments": 84,
+        "created_at": "2026-11-29T12:51:39+00:00"
+      },
+      "repository_url": "https://github.com/abedegno/borland-reborn",
+      "project_url": "https://github.com/abedegno/borland-reborn",
+      "description": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE.",
+      "language": "Assembly",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "borland",
+        "borland-cpp",
+        "compiler",
+        "decompilation",
+        "dos",
+        "matching-decompilation",
+        "ms-dos",
+        "retrocomputing",
+        "reverse-engineering",
+        "software-preservation",
+        "tasm",
+        "turbo-c",
+        "x86-16"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50687817",
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "points": 94,
+        "comments": 87,
+        "created_at": "2026-11-29T13:43:04+00:00"
+      },
+      "repository_url": "https://github.com/open-goat/pequalnp-proofs",
+      "project_url": "https://pequalnp.com/pnp",
+      "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf pequalnp.com. Repo und Story teilen „pequalnp“.",
+        "Beschreibung: AI-Begriffe „ai“"
+      ]
+    },
+    {
+      "story": {
+        "id": "50693390",
+        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+        "url": "https://github.com/oxydizer/rediwm",
+        "points": 65,
+        "comments": 29,
+        "created_at": "2026-11-29T23:12:16+00:00"
+      },
+      "repository_url": "https://github.com/oxydizer/rediwm",
+      "project_url": "https://github.com/oxydizer/rediwm",
+      "description": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes  everything in one process",
+      "language": "Zig",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "compositor",
+        "linux",
+        "wayland",
+        "wayland-compositor",
+        "zig"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50695689",
+        "title": "Emulator for Symbolics XL-1200 Lisp machine",
+        "url": "https://unya.github.io/xl1200-emu/",
+        "points": 55,
+        "comments": 6,
+        "created_at": "2026-11-30T04:17:15+00:00"
+      },
+      "repository_url": "https://github.com/unya/xl1200-emu",
+      "project_url": "https://unya.github.io/xl1200-emu/",
+      "description": "Register-level C11 emulator for the Symbolics XL1200 Lisp Machine (Ivory Rev 4/4A, Merlin-II, open-source Boot PROM, Genera 8.3)",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c11",
+        "common-lisp",
+        "emulator",
+        "genera",
+        "ivory",
+        "lisp-machine",
+        "nix",
+        "sdl3",
+        "symbolics",
+        "xl1200"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf unya.github.io. Repo und Story teilen „emu“, „unya“, „xl1200“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50678242",
+        "title": "An exhaustive review of design tool hover areas",
+        "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "points": 210,
+        "comments": 26,
+        "created_at": "2026-11-28T14:49:00+00:00"
+      },
+      "repository_url": "https://github.com/tldraw/tldraw",
+      "project_url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "canvas",
+        "collaboration",
+        "design",
+        "diagram",
+        "drawing",
+        "infinite",
+        "multiplayer",
+        "react",
+        "sdk",
+        "sketch",
+        "sync",
+        "whiteboard"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tldraw.dev. Repo und Story teilen „tldraw“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 14-mal AI-Begriffe („ai“, „llm“, „agent“, „ai agent“ …)"
+      ]
+    }
+  ]
+}

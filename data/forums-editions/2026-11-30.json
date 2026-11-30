@@ -1,0 +1,1060 @@
+{
+  "format_version": 1,
+  "day": "2026-11-30",
+  "projects": [
+    {
+      "story": {
+        "id": "59830286",
+        "title": "Ladybird Browser alpha is released for Linux and Macos",
+        "url": "https://lemmy.ml/pictrs/image/007ac938-b0eb-4a48-bd1c-76a673be91be.png",
+        "discussion_url": "https://lemmy.ml/post/55675466",
+        "points": 281,
+        "comments": 117,
+        "created_at": "2026-11-24T04:16:24.366037+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/LadybirdBrowser/ladybird",
+      "project_url": "https://lemmy.ml/pictrs/image/007ac938-b0eb-4a48-bd1c-76a673be91be.png",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "license_id": "BSD-2-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „ladybird“.",
+        "281 Punkte auf Lemmy c/opensource@lemmy.ml, das 18,7-Fache der Schwelle von 15.",
+        "Auch auf Lobsters, 128 Punkte.",
+        "Auch auf Mastodon #foss, 44 Reaktionen."
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "h6webg",
+          "title": "Ladybird is now in alpha",
+          "url": "https://ladybird.org/posts/alpha/",
+          "discussion_url": "https://lobste.rs/s/h6webg",
+          "points": 128,
+          "comments": 76,
+          "created_at": "2026-11-23T10:13:03.376000-06:00",
+          "origin": {
+            "name": "Lobsters",
+            "reference_points": 10,
+            "min_points": 10,
+            "points_label": "Punkte"
+          }
+        },
+        {
+          "id": "https://social.linux.pizza/@shellheim/117667261650990217",
+          "title": "The completely independent, FOSS browser, Ladybird has finally released its first alpha! You can download an executable ",
+          "url": "",
+          "discussion_url": "https://social.linux.pizza/@shellheim/117667261650990217",
+          "points": 44,
+          "comments": 6,
+          "created_at": "2026-11-23T18:52:05+00:00",
+          "origin": {
+            "name": "Mastodon #foss",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://dragonscave.space/@TheQuinbox/117668454893738745",
+        "title": "I'm happy to announce Gitview 0.1.0, my fast, native, screen-reader-first GitHub client for Windows. I've been living in",
+        "url": "",
+        "discussion_url": "https://dragonscave.space/@TheQuinbox/117668454893738745",
+        "points": 69,
+        "comments": 6,
+        "created_at": "2026-11-23T23:55:32+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/accessware/gitview",
+      "project_url": "https://github.com/accessware/gitview",
+      "description": "Cross-platform, screen reader-first GitHub client",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „gitview“.",
+        "69 Reaktionen auf Mastodon #rust, das 13,8-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "rfcgkx",
+        "title": "Security incident on Hex.pm",
+        "url": "https://hex.pm/blog/security-incident-on-hexpm",
+        "discussion_url": "https://lobste.rs/s/rfcgkx",
+        "points": 81,
+        "comments": 12,
+        "created_at": "2026-11-24T08:52:19.552000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/hexpm/hex",
+      "project_url": "https://hex.pm/blog/security-incident-on-hexpm",
+      "description": "Package manager for the Erlang ecosystem.",
+      "language": "Elixir",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "elixir",
+        "erlang",
+        "hacktoberfest",
+        "package-manager"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf hex.pm. Repo und Story teilen „hex“, „hexpm“.",
+        "81 Punkte auf Lobsters, das 8,1-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://oldbytes.space/@haitchfive/117691479549267420",
+        "title": "New: ZenZX v0.50.0 ZenZX is an easy to use ZX Spectrum emulator. The highlight of this release is ZX Spectrum Next suppo",
+        "url": "",
+        "discussion_url": "https://oldbytes.space/@haitchfive/117691479549267420",
+        "points": 40,
+        "comments": 4,
+        "created_at": "2026-11-28T01:31:00+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/ha1tch/zenzx",
+      "project_url": "https://github.com/ha1tch/zenzx",
+      "description": "A ZX Spectrum emulator written in Go, easy to use, with some powerful features.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "z80",
+        "zx-spectrum",
+        "zx-spectrum-emulator"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „zenzx“.",
+        "40 Reaktionen auf Mastodon #foss, das 8,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "u746hs",
+        "title": "The State of Allocators in 2026 - Finally Stabilised",
+        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+        "discussion_url": "https://lobste.rs/s/u746hs",
+        "points": 69,
+        "comments": 3,
+        "created_at": "2026-11-27T10:09:11.598000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/cetra3/thresher",
+      "project_url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "description": "A rust memory allocation wrapper that runs a callback when a threshold is reached",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf cetra3.github.io. Repo und Story teilen „cetra3“.",
+        "69 Punkte auf Lobsters, das 6,9-Fache der Schwelle von 10.",
+        "Auch auf Mastodon #rust, 2 Reaktionen."
+      ],
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@cetra3/117663680031395748",
+          "title": "Thresher Version `0.3.0` has been released, with support for the newly stabilised Allocator API! https:// github.com/cet",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@cetra3/117663680031395748",
+          "points": 2,
+          "comments": 0,
+          "created_at": "2026-11-23T03:41:13+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "59904689",
+        "title": "SilverBullet (an obsidian alternative) Release v3.0",
+        "url": "https://no.silverbullet.md/3",
+        "discussion_url": "https://lemmy.ml/post/55737630",
+        "points": 95,
+        "comments": 23,
+        "created_at": "2026-11-25T19:02:39.658357+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/silverbulletmd/silverbullet",
+      "project_url": "https://no.silverbullet.md/3",
+      "description": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "end-user-programming",
+        "knowledge-management",
+        "lua",
+        "markdown",
+        "note-taking",
+        "personal-knowledge-management"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf no.silverbullet.md. Repo und Story teilen „silverbullet“.",
+        "95 Punkte auf Lemmy c/opensource@lemmy.ml, das 6,3-Fache der Schwelle von 15."
+      ]
+    },
+    {
+      "story": {
+        "id": "tlwot6",
+        "title": "Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M)",
+        "url": "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
+        "discussion_url": "https://lobste.rs/s/tlwot6",
+        "points": 59,
+        "comments": 28,
+        "created_at": "2026-11-25T16:26:56.449000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/lsernau/grh-lean",
+      "project_url": "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
+      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „lean“.",
+        "59 Punkte auf Lobsters, das 5,9-Fache der Schwelle von 10."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "mbm7xw",
+        "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+        "url": "https://roboticoverlords.org/tinyhat",
+        "discussion_url": "https://lobste.rs/s/mbm7xw",
+        "points": 55,
+        "comments": 12,
+        "created_at": "2026-11-27T03:11:13.547000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/xyproto/tinyhat",
+      "project_url": "https://roboticoverlords.org/tinyhat",
+      "description": "Linux distro based on archlinux32 and Arch Linux for retro gamedev, for playing DOS and SNES games, for demoscene dev, for old x86 PCs with less than 1G RAM. Fits on a 1G memory stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game programming in C, Assembly and Lua.",
+      "language": "C",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "arcchlinux",
+        "demoscene",
+        "game-development",
+        "gamedev",
+        "linux",
+        "linux-custom-image",
+        "linux-distribution",
+        "linux-distro",
+        "liveboot",
+        "retrogamedev",
+        "retrogaming"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf roboticoverlords.org. Repo und Story teilen „tinyhat“.",
+        "55 Punkte auf Lobsters, das 5,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "eri4yk",
+        "title": "BugStage - Git web server and discussions board for single-maintainers",
+        "url": "https://bugstage.dev",
+        "discussion_url": "https://lobste.rs/s/eri4yk",
+        "points": 54,
+        "comments": 7,
+        "created_at": "2026-11-28T21:00:00.020000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/go-git/go-git",
+      "project_url": "https://bugstage.dev",
+      "description": "A highly extensible Git implementation in pure Go.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "git",
+        "git-client",
+        "git-library",
+        "git-server",
+        "go-git",
+        "golang"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf bugstage.dev. Repo und Story teilen „git“.",
+        "54 Punkte auf Lobsters, das 5,4-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "bjoete",
+        "title": "Falsehoods Programmers Believe About ATProto",
+        "url": "https://reiver.link/atproto/falsehoods-programmers-believe/",
+        "discussion_url": "https://lobste.rs/s/bjoete",
+        "points": 51,
+        "comments": 8,
+        "created_at": "2026-11-22T10:37:12.288000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/bluesky-social/atproto-interop-tests",
+      "project_url": "https://reiver.link/atproto/falsehoods-programmers-believe/",
+      "description": "Implementation-neutral test data for atproto",
+      "language": "Python",
+      "license_id": "CC0-1.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "atproto",
+        "testing"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf reiver.link. Repo und Story teilen „atproto“.",
+        "51 Punkte auf Lobsters, das 5,1-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "rfgkyl",
+        "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+        "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+        "discussion_url": "https://lobste.rs/s/rfgkyl",
+        "points": 48,
+        "comments": 11,
+        "created_at": "2026-11-28T06:58:50.015000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/justwheel/jwheel.org",
+      "project_url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+      "description": "Personal website, blog, and project portfolio. Powered by Hugo.",
+      "language": "HTML",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blog",
+        "blogging",
+        "cc-by-nc-sa",
+        "cc-by-nc-sa-4-0",
+        "hugo",
+        "hugo-site",
+        "web-development"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf jwheel.org. Repo und Story teilen „jwheel“.",
+        "48 Punkte auf Lobsters, das 4,8-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "8djplv",
+        "title": "So, I rewrote my game in C3",
+        "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+        "discussion_url": "https://lobste.rs/s/8djplv",
+        "points": 46,
+        "comments": 30,
+        "created_at": "2026-11-28T03:19:47.157000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/MadrigalGames/TractionPointModding",
+      "project_url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "description": "Modding support for Traction Point",
+      "language": "Zig",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf madrigalgames.com. Repo und Story teilen „madrigalgames“.",
+        "46 Punkte auf Lobsters, das 4,6-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "hge0sd",
+        "title": "Browser tabs as a container runtime",
+        "url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
+        "discussion_url": "https://lobste.rs/s/hge0sd",
+        "points": 35,
+        "comments": 10,
+        "created_at": "2026-11-25T22:57:04.708000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/fzakaria/tabc",
+      "project_url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
+      "description": "An OCI runtime that runs each container in a browser tab.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "chromium",
+        "containers",
+        "docker",
+        "macos",
+        "nix",
+        "oci",
+        "oci-runtime",
+        "podman",
+        "sandbox",
+        "webassembly"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf fzakaria.com. Repo und Story teilen „fzakaria“.",
+        "35 Punkte auf Lobsters, das 3,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "c2zrmq",
+        "title": "Build your own Paint",
+        "url": "https://www.buildyourownpaint.com/en",
+        "discussion_url": "https://lobste.rs/s/c2zrmq",
+        "points": 35,
+        "comments": 5,
+        "created_at": "2026-11-27T10:22:36.766000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/theZackD/build-your-own-paint",
+      "project_url": "https://www.buildyourownpaint.com/en",
+      "description": "",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf buildyourownpaint.com. Repo und Story teilen „build“, „buildyourownpaint“, „own“, „paint“.",
+        "35 Punkte auf Lobsters, das 3,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "jmjpzz",
+        "title": "Verified Garbage: An experimental formally verified cryptography library",
+        "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+        "discussion_url": "https://lobste.rs/s/jmjpzz",
+        "points": 30,
+        "comments": 20,
+        "created_at": "2026-11-28T18:41:34.752000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/pyca/verified-garbage",
+      "project_url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "description": "",
+      "language": "Lean",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf verified-garbage.dev. Repo und Story teilen „garbage“, „verified“, „verifiedgarbage“.",
+        "30 Punkte auf Lobsters, das 3,0-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "brcqm7",
+        "title": "Optimistic Update vs. Immediate Intent",
+        "url": "https://romshark.github.io/ux-immediate-intent/",
+        "discussion_url": "https://lobste.rs/s/brcqm7",
+        "points": 30,
+        "comments": 5,
+        "created_at": "2026-11-28T08:14:55.705000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/romshark/ux-immediate-intent",
+      "project_url": "https://romshark.github.io/ux-immediate-intent/",
+      "description": "UX Design: Immediate Intent > Optimistic Updates.",
+      "language": "HTML",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf romshark.github.io. Repo und Story teilen „immediate“, „intent“, „romshark“.",
+        "30 Punkte auf Lobsters, das 3,0-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "ogxwpi",
+        "title": "Taking over US Treasury subdomains for $3 each",
+        "url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
+        "discussion_url": "https://lobste.rs/s/ogxwpi",
+        "points": 28,
+        "comments": 2,
+        "created_at": "2026-11-25T04:27:49.339000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/intruder-io/autoswagger",
+      "project_url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
+      "description": "Autoswagger by Intruder - detect API auth weaknesses",
+      "language": "Python",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf intruder.io. Repo und Story teilen „intruder“.",
+        "28 Punkte auf Lobsters, das 2,8-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "w4kxiz",
+        "title": "How WinHelp files work",
+        "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
+        "discussion_url": "https://lobste.rs/s/w4kxiz",
+        "points": 24,
+        "comments": 8,
+        "created_at": "2026-11-26T00:39:00.543000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/trypsynth/quin.fyi",
+      "project_url": "https://quin.fyi/posts/how-winhelp-files-work.html",
+      "description": "My blog",
+      "language": "CSS",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf quin.fyi. Repo und Story teilen „fyi“, „quin“.",
+        "24 Punkte auf Lobsters, das 2,4-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "vciex6",
+        "title": "9/UX: a Macintosh-inspired desktop for 9front",
+        "url": "https://progrium.github.io/9ux/",
+        "discussion_url": "https://lobste.rs/s/vciex6",
+        "points": 21,
+        "comments": 7,
+        "created_at": "2026-11-24T12:37:29.366000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/progrium/9ux",
+      "project_url": "https://progrium.github.io/9ux/",
+      "description": "A Macintosh-inspired graphical environment for 9front",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "9front",
+        "classic-mac",
+        "hyper9",
+        "plan9"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf progrium.github.io. Repo und Story teilen „9ux“, „progrium“.",
+        "21 Punkte auf Lobsters, das 2,1-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "khb1yv",
+        "title": "From formal verification to bug-finding in CHERIoT",
+        "url": "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
+        "discussion_url": "https://lobste.rs/s/khb1yv",
+        "points": 15,
+        "comments": 1,
+        "created_at": "2026-11-24T17:52:41.105000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/CHERIoT-Platform/cheriot-rtos",
+      "project_url": "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
+      "description": "The RTOS components for the CHERIoT research platform",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf cheriot.org. Repo und Story teilen „cheriot“.",
+        "15 Punkte auf Lobsters, das 1,5-Fache der Schwelle von 10."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "59885047",
+        "title": "Download the Internet with Project NOMAD - Offline Knowledge & AI Server",
+        "url": "https://www.projectnomad.us/",
+        "discussion_url": "https://feddit.org/post/38447674",
+        "points": 22,
+        "comments": 7,
+        "created_at": "2026-11-25T10:05:23.715178+00:00",
+        "origin": {
+          "name": "Lemmy c/selfhosted@lemmy.world",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "project_url": "https://www.projectnomad.us/",
+      "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
+      "language": "TypeScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf projectnomad.us. Repo und Story teilen „nomad“, „projectnomad“.",
+        "22 Punkte auf Lemmy c/selfhosted@lemmy.world, das 1,5-Fache der Schwelle von 15.",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 35-mal AI-Begriffe („ai“, „ollama“, „openai“, „lm studio“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "xst6fv",
+        "title": "Nightmare mode: simulating disk failures",
+        "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+        "discussion_url": "https://lobste.rs/s/xst6fv",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-11-24T10:26:44.055000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/antithesishq/antithesis-skills",
+      "project_url": "https://antithesis.com/blog/2026/nightmare-mode/",
+      "description": "AI Skills for Antithesis Users",
+      "language": "Shell",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf antithesis.com. Repo und Story teilen „antithesis“.",
+        "12 Punkte auf Lobsters, das 1,2-Fache der Schwelle von 10.",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 32-mal AI-Begriffe („ai agent“, „llm“, „agent“, „ai“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@Anarki_LNX/117681690840067509",
+        "title": "I'm not a programmer – but I built NuOrb with an AI: a free & open-source voice assistant you host yourself. 🔵 🏠 Docker ",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@Anarki_LNX/117681690840067509",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-11-26T08:01:37+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/Anarki-LNX/nuorb",
+      "project_url": "https://github.com/Anarki-LNX/nuorb",
+      "description": "NuOrb: your own private AI voice assistant. Self-hosted server (Docker or Proxmox LXC) and Android app. Local AI with Ollama, Claude optional. Free and open source.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-assistant",
+        "android",
+        "claude",
+        "docker",
+        "home-assistant",
+        "homelab",
+        "iobroker",
+        "llama-cpp",
+        "llm",
+        "local-ai",
+        "nixos",
+        "ollama",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "smart-home",
+        "speech-recognition",
+        "text-to-speech",
+        "voice-assistant",
+        "xiaomi"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „nuorb“.",
+        "1 Reaktionen auf Mastodon #foss, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai“, „claude“, „llama“, „llm“ …",
+        "Beschreibung: AI-Begriffe „ai“, „ollama“, „claude“",
+        "README: 72-mal AI-Begriffe („ai“, „agent“, „ollama“, „claude“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@emirmrkaljevic/117677494385542531",
+        "title": "If you are rewriting a CLI tool in Rust or Go, the hard part is proving it still behaves the same. I built behave for th",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@emirmrkaljevic/117677494385542531",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-11-25T14:14:24+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/emirmrkaljevic/behave",
+      "project_url": "https://github.com/emirmrkaljevic/behave",
+      "description": "Record how any CLI behaves (flags, stdin, exit codes, edge cases) and prove your Rust/Go rewrite behaves the same. CLI + MCP server.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "black-box-testing",
+        "cli",
+        "cli-testing",
+        "compatibility-testing",
+        "conformance-testing",
+        "coreutils",
+        "developer-tools",
+        "differential-testing",
+        "gnu-coreutils",
+        "golang",
+        "golden-tests",
+        "mcp",
+        "mcp-server",
+        "regression-testing",
+        "rewrite",
+        "rust",
+        "snapshot-testing",
+        "test-generation",
+        "testing",
+        "uutils"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „behave“.",
+        "1 Reaktionen auf Mastodon #rust, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „mcp“",
+        "Beschreibung: AI-Begriffe „mcp“",
+        "README: 12-mal AI-Begriffe („mcp“, „ai“)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@emirmrkaljevic/117683657479581755",
+          "title": "One lesson from diffing GNU tools against the uutils Rust rewrites with behave: record the spec from the exact upstream ",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@emirmrkaljevic/117683657479581755",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-11-26T16:21:45+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://social.lansky.name/@hn50/117685243475906021",
+        "title": "Rvoip 0.5 the complete VoIP stack in Rust Link: https:// github.com/eisenzopf/rvoip Discussion: https:// news.ycombinato",
+        "url": "",
+        "discussion_url": "https://social.lansky.name/@hn50/117685243475906021",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-11-26T23:05:05+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/eisenzopf/rvoip",
+      "project_url": "https://github.com/eisenzopf/rvoip",
+      "description": "Open-source Rust SIP/VoIP stack: SIP, WebRTC, SRTP and AI voice agents behind one API. RFC 7502-benchmarked.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "real-time-communication",
+        "rfc7502",
+        "rtp",
+        "rust",
+        "sbc",
+        "sip",
+        "srtp",
+        "telephony",
+        "voice-ai",
+        "voip",
+        "webrtc"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „eisenzopf“, „rvoip“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai agent“, „ai“",
+        "Beschreibung: AI-Begriffe „ai“, „agent“",
+        "README: 36-mal AI-Begriffe („ai agent“, „ai“, „agent“, „multi agent“)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@GripNews/117684825080734809",
+          "title": "🌘 GitHub - eisenzopf/rvoip：開源的 Rust SIP/VoIP 堆疊：整合 SIP、WebRTC、SRTP 與 AI 語音代理於單一 API 中，並通過 RFC 7502 基準測試 ➤ 擺脫繁瑣架構：用 Rust ",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@GripNews/117684825080734809",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-11-26T21:18:41+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117684614261646593",
+          "title": "Rvoip: VoIP stack in Rust https:// github.com/eisenzopf/rvoip # github # rust",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117684614261646593",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-11-26T20:25:04+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@GripNews/117660294857903336",
+        "title": "補充來源；未保證獨立核實 https:// zenodo.org/records/23682548 [S1] https:// github.com/gmkurtzer/ginux [S3] https:// github.com/ttra",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@GripNews/117660294857903336",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-11-22T13:20:20+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/gmkurtzer/ginux",
+      "project_url": "https://github.com/gmkurtzer/ginux",
+      "description": "",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „ginux“, „gmkurtzer“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "README: 17-mal AI-Begriffe („ai“, „coding agent“, „agent“, „ai agent“ …)"
+      ],
+      "found_in_post": true
+    }
+  ]
+}
