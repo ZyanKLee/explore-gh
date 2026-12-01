@@ -1,0 +1,184 @@
+{
+  "format_version": 1,
+  "day": "2026-12-01",
+  "projects": [
+    {
+      "story": {
+        "id": "50698903",
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "points": 909,
+        "comments": 451,
+        "created_at": "2026-11-30T12:24:47+00:00"
+      },
+      "repository_url": "https://github.com/QuixiAI/nvdriver",
+      "project_url": "https://github.com/QuixiAI/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 5-mal AI-Begriffe („llama“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50698834",
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "points": 473,
+        "comments": 130,
+        "created_at": "2026-11-30T12:15:41+00:00"
+      },
+      "repository_url": "https://github.com/niclas-ahden/roc-deflate",
+      "project_url": "https://rtfeldman.com/roc-0.1.0",
+      "description": "DEFLATE in Roc",
+      "language": "Roc",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf rtfeldman.com. Repo und Story teilen „roc“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50703504",
+        "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "url": "https://github.com/maam00/fujikit",
+        "points": 116,
+        "comments": 25,
+        "created_at": "2026-11-30T18:08:05+00:00"
+      },
+      "repository_url": "https://github.com/maam00/fujikit",
+      "project_url": "https://github.com/maam00/fujikit",
+      "description": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+      "language": "Swift",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "bluetooth-le",
+        "cli",
+        "fujifilm",
+        "photography",
+        "ptp",
+        "reverse-engineering",
+        "swift",
+        "x100vi"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 22-mal AI-Begriffe („mcp“, „agent“, „claude“, „codex“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50698780",
+        "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+        "url": "https://github.com/0xSufi/fieldforge",
+        "points": 103,
+        "comments": 19,
+        "created_at": "2026-11-30T12:05:44+00:00"
+      },
+      "repository_url": "https://github.com/0xSufi/fieldforge",
+      "project_url": "https://github.com/0xSufi/fieldforge",
+      "description": "Open-source, GPU-first EM simulation + automated meshing for KiCad ",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "automated-meshing",
+        "em-simulation",
+        "gpu-accelerated",
+        "kicad",
+        "openems",
+        "palace"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50702171",
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "points": 417,
+        "comments": 68,
+        "created_at": "2026-11-30T16:45:17+00:00"
+      },
+      "repository_url": "https://github.com/NousResearch/hermes-agent",
+      "project_url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf newsletter.maartengrootendorst.com. Repo und Story teilen „agent“.",
+        "Topics: AI-Begriffe „ai“, „ai agent“, „anthropic“, „chatgpt“ …",
+        "Name: AI-Begriffe „agent“",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 80-mal AI-Begriffe („agent“, „ai agent“, „openrouter“, „openai“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50713581",
+        "title": "Show HN: A GUI for polishing the text your coding agent writes",
+        "url": "https://draftmux.raine.dev/",
+        "points": 147,
+        "comments": 62,
+        "created_at": "2026-12-01T11:29:50+00:00"
+      },
+      "repository_url": "https://github.com/raine/draftmux",
+      "project_url": "https://draftmux.raine.dev/",
+      "description": "Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf draftmux.raine.dev. Repo und Story teilen „draftmux“, „raine“.",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 49-mal AI-Begriffe („coding agent“, „agent“, „claude“, „agent skill“ …)"
+      ]
+    }
+  ]
+}
