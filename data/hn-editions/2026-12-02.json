@@ -1,0 +1,237 @@
+{
+  "format_version": 1,
+  "day": "2026-12-02",
+  "projects": [
+    {
+      "story": {
+        "id": "50717444",
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "points": 666,
+        "comments": 150,
+        "created_at": "2026-12-01T16:55:20+00:00"
+      },
+      "repository_url": "https://github.com/astral-sh/ty",
+      "project_url": "https://astral.sh/blog/ty-1.0",
+      "description": "An extremely fast Python type checker and language server, written in Rust.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf astral.sh. Repo und Story teilen „astral“, „ty“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50719485",
+        "title": "ATProto's private data protocol is now in beta",
+        "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "points": 380,
+        "comments": 155,
+        "created_at": "2026-12-01T19:07:37+00:00"
+      },
+      "repository_url": "https://github.com/bluesky-social/atproto",
+      "project_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "description": "Social networking technology created by Bluesky",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf atproto.com. Repo und Story teilen „atproto“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50724381",
+        "title": "OpenMono: The open-source mono font",
+        "url": "https://openmono.com/",
+        "points": 298,
+        "comments": 90,
+        "created_at": "2026-12-02T02:50:06+00:00"
+      },
+      "repository_url": "https://github.com/anomalyco/openmono",
+      "project_url": "https://openmono.com/",
+      "description": "OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.",
+      "language": "TypeScript",
+      "license_id": "OFL-1.1",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openmono.com. Repo und Story teilen „openmono“.",
+        "README: 7-mal AI-Begriffe („ai“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50724771",
+        "title": "TinyGo 0.45.0",
+        "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+        "points": 270,
+        "comments": 37,
+        "created_at": "2026-12-02T03:49:59+00:00"
+      },
+      "repository_url": "https://github.com/tinygo-org/tinygo",
+      "project_url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "language": "Go",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "adafruit",
+        "arduino",
+        "arm",
+        "avr",
+        "esp32",
+        "gpio",
+        "i2c",
+        "llvm",
+        "microbit",
+        "microcontroller",
+        "nrf51",
+        "nrf52",
+        "samd21",
+        "spi",
+        "stm32",
+        "tinygo",
+        "wasi",
+        "wasm",
+        "webassembly"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50721160",
+        "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+        "url": "https://caveman.so/news/introducing-caveling-2-mini",
+        "points": 147,
+        "comments": 18,
+        "created_at": "2026-12-01T21:20:01+00:00"
+      },
+      "repository_url": "https://github.com/JuliusBrussee/caveman",
+      "project_url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "llm",
+        "meme",
+        "prompt-engineering",
+        "skill",
+        "tokens"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf caveman.so. Repo und Story teilen „caveman“.",
+        "Topics: AI-Begriffe „ai“, „anthropic“, „claude“, „llm“ …",
+        "Beschreibung: AI-Begriffe „coding agent“",
+        "README: 129-mal AI-Begriffe („codex“, „gpt“, „claude“, „coding agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50724820",
+        "title": "Cognitive Surrender",
+        "url": "https://addyosmani.com/blog/cognitive-surrender/",
+        "points": 100,
+        "comments": 77,
+        "created_at": "2026-12-02T03:58:22+00:00"
+      },
+      "repository_url": "https://github.com/addyosmani/agent-skills",
+      "project_url": "https://addyosmani.com/blog/cognitive-surrender/",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf addyosmani.com. Repo und Story teilen „addyosmani“.",
+        "Topics: AI-Begriffe „agent skill“, „claude“, „codex“",
+        "Name: AI-Begriffe „agent skill“",
+        "Beschreibung: AI-Begriffe „ai“, „coding agent“",
+        "README: 112-mal AI-Begriffe („agent skill“, „ai“, „coding agent“, „ai agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50715415",
+        "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "url": "https://gomodel.enterpilot.io/",
+        "points": 64,
+        "comments": 35,
+        "created_at": "2026-12-01T14:24:52+00:00"
+      },
+      "repository_url": "https://github.com/ENTERPILOT/GoModel",
+      "project_url": "https://gomodel.enterpilot.io/",
+      "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, cost tracking, intelligent routing, sticky sessions, failover, real-time logs and usage tracking. Prod ready.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "go",
+        "golang",
+        "groq",
+        "litellm",
+        "litellm-alternative",
+        "llm",
+        "llm-gateway",
+        "observability",
+        "ollama",
+        "openai",
+        "openai-compatible",
+        "openai-compatible-api",
+        "openai-compatible-proxy-server",
+        "proxy"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf gomodel.enterpilot.io. Repo und Story teilen „enterpilot“, „gomodel“.",
+        "Topics: AI-Begriffe „ai“, „anthropic“, „litellm“, „llm“ …",
+        "Beschreibung: AI-Begriffe „ai“, „openai“, „anthropic“, „ollama“ …",
+        "README: 45-mal AI-Begriffe („ai“, „litellm“, „openai“, „gpt“ …)"
+      ]
+    }
+  ]
+}
