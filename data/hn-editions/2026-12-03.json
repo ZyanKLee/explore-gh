@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "day": "2026-12-03",
+  "projects": [
+    {
+      "story": {
+        "id": "50733083",
+        "title": "Laravel Go",
+        "url": "https://github.com/laravel/go",
+        "points": 144,
+        "comments": 122,
+        "created_at": "2026-12-02T18:16:11+00:00"
+      },
+      "repository_url": "https://github.com/laravel/go",
+      "project_url": "https://github.com/laravel/go",
+      "description": "Laravel Go is a full-stack web framework for ambitious applications.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50731215",
+        "title": "Finding faster quantum algorithms with agents and formal verification",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "points": 101,
+        "comments": 20,
+        "created_at": "2026-12-02T16:20:23+00:00"
+      },
+      "repository_url": "https://github.com/google-deepmind/formal-quantum-computation",
+      "project_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "description": "A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables.",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf deepmind.google. Repo und Story teilen „deepmind“, „formal“, „google“, „quantum“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50730725",
+        "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+        "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+        "points": 85,
+        "comments": 11,
+        "created_at": "2026-12-02T15:51:19+00:00"
+      },
+      "repository_url": "https://github.com/praveenperera/warpspec",
+      "project_url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "description": "Early alpha GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cuda",
+        "formal-verification",
+        "gpu",
+        "model-checking",
+        "rust",
+        "tla-plus",
+        "tlaplus"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf praveenperera.com. Repo und Story teilen „praveenperera“, „warpspec“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50735795",
+        "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+        "url": "https://guitarist.tools",
+        "points": 70,
+        "comments": 27,
+        "created_at": "2026-12-02T20:40:38+00:00"
+      },
+      "repository_url": "https://github.com/Guitarist-Tools/guitarist.tools",
+      "project_url": "https://guitarist.tools",
+      "description": "",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf guitarist.tools. Repo und Story teilen „guitarist“, „tools“.",
+        "README: 8-mal AI-Begriffe („ai“, „ollama“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50727375",
+        "title": "Show HN: Code like a Viking (Hávamál programming language)",
+        "url": "https://joisig.com/code-like-a-viking",
+        "points": 54,
+        "comments": 15,
+        "created_at": "2026-12-02T10:27:45+00:00"
+      },
+      "repository_url": "https://github.com/joisig/havamal",
+      "project_url": "https://joisig.com/code-like-a-viking",
+      "description": "",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf joisig.com. Repo und Story teilen „joisig“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50733838",
+        "title": "Truss: A programming language optimized for agent-written software",
+        "url": "https://github.com/finiteloop/truss",
+        "points": 96,
+        "comments": 71,
+        "created_at": "2026-12-02T18:51:35+00:00"
+      },
+      "repository_url": "https://github.com/finiteloop/truss",
+      "project_url": "https://github.com/finiteloop/truss",
+      "description": "Truss is a programming language designed for agent-written software",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 7-mal AI-Begriffe („agent“, „ai agent“, „ai“)"
+      ]
+    }
+  ]
+}
