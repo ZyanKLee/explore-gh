@@ -1,0 +1,324 @@
+{
+  "format_version": 1,
+  "day": "2026-12-05",
+  "projects": [
+    {
+      "story": {
+        "id": "50761885",
+        "title": "Wax: A User-Friendly Syntax for WebAssembly",
+        "url": "https://tarides.com/blog/2026-11-26-wax/",
+        "points": 205,
+        "comments": 50,
+        "created_at": "2026-12-04T15:12:21+00:00"
+      },
+      "repository_url": "https://github.com/ocsigen/wax",
+      "project_url": "https://tarides.com/blog/2026-11-26-wax/",
+      "description": "Rust-like syntax for WebAssembly featuring a full toolchain for conversion, type-checking, and auto-formatting.",
+      "language": "OCaml",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tarides.com. Repo und Story teilen „wax“.",
+        "README: 10-mal AI-Begriffe („ai“, „coding agent“, „agent skill“, „agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50764457",
+        "title": "Open Source Volumetric Capture",
+        "url": "https://ritmps.github.io/chumps/",
+        "points": 161,
+        "comments": 2,
+        "created_at": "2026-12-04T18:01:59+00:00"
+      },
+      "repository_url": "https://github.com/ritmps/chumps",
+      "project_url": "https://ritmps.github.io/chumps/",
+      "description": "A part of the RIT OpenVolCap project.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "camera",
+        "open-source",
+        "volume",
+        "volume-capture"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf ritmps.github.io. Repo und Story teilen „chumps“, „ritmps“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50769304",
+        "title": "Tinybrowser: A browser running directly in the browser",
+        "url": "https://tinybrowser.ericc.ch/",
+        "points": 128,
+        "comments": 48,
+        "created_at": "2026-12-05T01:48:41+00:00"
+      },
+      "repository_url": "https://github.com/tinybrowser-dev/tinybrowser",
+      "project_url": "https://tinybrowser.ericc.ch/",
+      "description": "A pretty tiny browser you can embed anywhere.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "browser",
+        "playwright",
+        "rust",
+        "wasm",
+        "webassembly",
+        "webdriver"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tinybrowser.ericc.ch. Repo und Story teilen „tinybrowser“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50765708",
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "points": 121,
+        "comments": 47,
+        "created_at": "2026-12-04T19:33:25+00:00"
+      },
+      "repository_url": "https://github.com/needlestack/lest-c64",
+      "project_url": "https://github.com/needlestack/lest-c64",
+      "description": "LEST: a first-person 3D game for the Commodore 64 (pre-release)",
+      "language": "JavaScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50749041",
+        "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+        "url": "https://arktype.io/docs/blog/3.0",
+        "points": 51,
+        "comments": 15,
+        "created_at": "2026-12-03T17:15:40+00:00"
+      },
+      "repository_url": "https://github.com/arktypeio/arktype",
+      "project_url": "https://arktype.io/docs/blog/3.0",
+      "description": "TypeScript's smallest, fastest validator. One prompt away.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "aot",
+        "compiler",
+        "javascript",
+        "json-schema",
+        "oxc",
+        "parsing",
+        "runtime-typechecking",
+        "schema",
+        "standard-schema",
+        "static-typing",
+        "typescript",
+        "validation"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf arktype.io. Repo und Story teilen „arktype“.",
+        "README: 9-mal AI-Begriffe („ai“, „mcp“, „agent skill“, „agent“ …)"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50762368",
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "points": 535,
+        "comments": 180,
+        "created_at": "2026-12-04T15:44:29+00:00"
+      },
+      "repository_url": "https://github.com/Gathin23/cleanyourtv",
+      "project_url": "https://cleanyour.tv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "apple-tv",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "fire-tv",
+        "google-tv",
+        "launcher",
+        "privacy",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "vibe-coding",
+        "xiaomi"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf cleanyour.tv. Repo und Story teilen „cleanyourtv“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „claude“, „vibe coding“",
+        "README: 18-mal AI-Begriffe („ai“, „coding agent“, „claude“, „anthropic“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50762625",
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "points": 311,
+        "comments": 137,
+        "created_at": "2026-12-04T16:03:19+00:00"
+      },
+      "repository_url": "https://github.com/weavon/weavon",
+      "project_url": "https://github.com/weavon/weavon",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "better-pandoc",
+        "citeproc",
+        "document-converter",
+        "docx",
+        "drop-in-replacement",
+        "epub",
+        "faster-pandoc",
+        "html",
+        "latex",
+        "llm",
+        "lua",
+        "markdown",
+        "pandoc",
+        "pandoc-alternative",
+        "pandoc-replacement",
+        "pdf",
+        "rag",
+        "rust",
+        "weavon",
+        "webassembly"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „llm“, „rag“",
+        "Beschreibung: AI-Begriffe „rag“",
+        "README: 11-mal AI-Begriffe („mcp“, „llm“, „rag“, „ai“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50770393",
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "url": "https://bspicesim.com/",
+        "points": 126,
+        "comments": 37,
+        "created_at": "2026-12-05T04:52:49+00:00"
+      },
+      "repository_url": "https://github.com/arwidcool/BetterSPICE",
+      "project_url": "https://bspicesim.com/",
+      "description": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "analog",
+        "circuit-simulation",
+        "circuit-simulator",
+        "eda",
+        "electrical-engineering",
+        "electronics",
+        "kicad",
+        "ltspice",
+        "mcp",
+        "mcp-server",
+        "microcontroller",
+        "ngspice",
+        "open-source",
+        "power-electronics",
+        "rust",
+        "simulation",
+        "spice",
+        "spice-simulator",
+        "tauri",
+        "webassembly"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf bspicesim.com. Repo und Story teilen „betterspice“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „mcp“",
+        "Beschreibung: AI-Begriffe „mcp“, „ai agent“",
+        "README: 35-mal AI-Begriffe („agent“, „ai agent“, „ai“, „claude“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50770612",
+        "title": "FreeHand",
+        "url": "https://microsoft.github.io/FreeHand/",
+        "points": 78,
+        "comments": 36,
+        "created_at": "2026-12-05T05:29:40+00:00"
+      },
+      "repository_url": "https://github.com/microsoft/FreeHand",
+      "project_url": "https://microsoft.github.io/FreeHand/",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf microsoft.github.io. Repo und Story teilen „freehand“, „microsoft“.",
+        "Topics: AI-Begriffe „agent“, „ai agent“, „coding agent“, „llm“",
+        "Beschreibung: AI-Begriffe „agent“, „codex“, „claude“, „deepseek“",
+        "README: 86-mal AI-Begriffe („ai“, „agent“, „codex“, „claude“ …)"
+      ]
+    }
+  ]
+}
