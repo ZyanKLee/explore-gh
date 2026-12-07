@@ -1,0 +1,1096 @@
+{
+  "format_version": 1,
+  "day": "2026-12-07",
+  "projects": [
+    {
+      "story": {
+        "id": "bbo39t",
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "discussion_url": "https://lobste.rs/s/bbo39t",
+        "points": 196,
+        "comments": 53,
+        "created_at": "2026-11-30T06:52:37.778000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/niclas-ahden/roc-deflate",
+      "project_url": "https://rtfeldman.com/roc-0.1.0",
+      "description": "DEFLATE in Roc",
+      "language": "Roc",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf rtfeldman.com. Repo und Story teilen „roc“.",
+        "196 Punkte auf Lobsters, das 19,6-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "qdmolf",
+        "title": "Wax: A User-Friendly Syntax for WebAssembly",
+        "url": "https://tarides.com/blog/2026-11-26-wax/",
+        "discussion_url": "https://lobste.rs/s/qdmolf",
+        "points": 80,
+        "comments": 10,
+        "created_at": "2026-12-03T16:42:18.208000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/ocsigen/wax",
+      "project_url": "https://tarides.com/blog/2026-11-26-wax/",
+      "description": "Rust-like syntax for WebAssembly featuring a full toolchain for conversion, type-checking, and auto-formatting.",
+      "language": "OCaml",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tarides.com. Repo und Story teilen „wax“.",
+        "80 Punkte auf Lobsters, das 8,0-Fache der Schwelle von 10.",
+        "README: 10-mal AI-Begriffe („ai“, „coding agent“, „agent skill“, „agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "iwhqyc",
+        "title": "ty 1.0: an extremely fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "discussion_url": "https://lobste.rs/s/iwhqyc",
+        "points": 74,
+        "comments": 9,
+        "created_at": "2026-12-01T11:11:20.905000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/astral-sh/ty",
+      "project_url": "https://astral.sh/blog/ty-1.0",
+      "description": "An extremely fast Python type checker and language server, written in Rust.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf astral.sh. Repo und Story teilen „astral“, „ty“.",
+        "74 Punkte auf Lobsters, das 7,4-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "ayjx8b",
+        "title": "Tecolot - Native terminal for macOS",
+        "url": "https://tecolot.com/",
+        "discussion_url": "https://lobste.rs/s/ayjx8b",
+        "points": 55,
+        "comments": 31,
+        "created_at": "2026-12-01T14:14:09.002000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/migueldeicaza/tecolot",
+      "project_url": "https://tecolot.com/",
+      "description": "My terminal app based on SwiftTerm",
+      "language": "Swift",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tecolot.com. Repo und Story teilen „tecolot“.",
+        "55 Punkte auf Lobsters, das 5,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "60180556",
+        "title": "Fieldwatch, an Android app that shows what might be watching you",
+        "url": "https://blog.adafruit.com/2026/11/30/fieldwatch-an-android-app-that-shows-what-might-be-watching-you/",
+        "discussion_url": "https://lemmy.dbzer0.com/post/79216082",
+        "points": 82,
+        "comments": 5,
+        "created_at": "2026-12-01T16:45:24.740158+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/OffGridPete/Fieldwatch",
+      "project_url": "https://blog.adafruit.com/2026/11/30/fieldwatch-an-android-app-that-shows-what-might-be-watching-you/",
+      "description": "Receive-only Wi-Fi and Bluetooth LE observer for Android. MIT.",
+      "language": "Kotlin",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „fieldwatch“.",
+        "82 Punkte auf Lemmy c/opensource@lemmy.ml, das 5,5-Fache der Schwelle von 15."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "51e1sh",
+        "title": "Implementing 128-bit atomics in Cranelift",
+        "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+        "discussion_url": "https://lobste.rs/s/51e1sh",
+        "points": 37,
+        "comments": 4,
+        "created_at": "2026-12-02T09:30:00.347000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/rust-lang/rustc_codegen_cranelift",
+      "project_url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+      "description": "Cranelift based backend for rustc",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "aot",
+        "compiler",
+        "cranelift",
+        "jit",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf trifectatech.org. Repo und Story teilen „cranelift“.",
+        "37 Punkte auf Lobsters, das 3,7-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "jzpnds",
+        "title": "ATProto's private data protocol is now in beta",
+        "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "discussion_url": "https://lobste.rs/s/jzpnds",
+        "points": 33,
+        "comments": 4,
+        "created_at": "2026-12-01T14:17:18.734000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/bluesky-social/atproto",
+      "project_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "description": "Social networking technology created by Bluesky",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf atproto.com. Repo und Story teilen „atproto“.",
+        "33 Punkte auf Lobsters, das 3,3-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "zuymji",
+        "title": "tabnet: an intranet you join by opening a tab",
+        "url": "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+        "discussion_url": "https://lobste.rs/s/zuymji",
+        "points": 32,
+        "comments": 6,
+        "created_at": "2026-12-03T05:25:04.532000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/fzakaria/tabnet",
+      "project_url": "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+      "description": "A private network whose members are browser tabs",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf fzakaria.com. Repo und Story teilen „fzakaria“, „tabnet“.",
+        "32 Punkte auf Lobsters, das 3,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "seegdh",
+        "title": "HTML esoterica - en-GB vs en_GB",
+        "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+        "discussion_url": "https://lobste.rs/s/seegdh",
+        "points": 26,
+        "comments": 2,
+        "created_at": "2026-12-02T20:49:30.782000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/matuzo/HTMHell",
+      "project_url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "description": "A collection of bad practices in HTML found on real websites.",
+      "language": "Nunjucks",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf htmhell.dev. Repo und Story teilen „htmhell“.",
+        "26 Punkte auf Lobsters, das 2,6-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "60335178",
+        "title": "An Open Source Volumetric Capture System for Production Applications",
+        "url": "https://ritmps.github.io/chumps/",
+        "discussion_url": "https://lemmy.ml/post/56116442",
+        "points": 37,
+        "comments": 1,
+        "created_at": "2026-12-04T22:11:09.214139+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/ritmps/chumps",
+      "project_url": "https://ritmps.github.io/chumps/",
+      "description": "A part of the RIT OpenVolCap project.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "camera",
+        "open-source",
+        "volume",
+        "volume-capture"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf ritmps.github.io. Repo und Story teilen „chumps“, „ritmps“.",
+        "37 Punkte auf Lemmy c/opensource@lemmy.ml, das 2,5-Fache der Schwelle von 15."
+      ]
+    },
+    {
+      "story": {
+        "id": "xsci5l",
+        "title": "You can use Touch ID for sudo",
+        "url": "https://modulovalue.com/blog/touch-id-for-sudo/",
+        "discussion_url": "https://lobste.rs/s/xsci5l",
+        "points": 23,
+        "comments": 17,
+        "created_at": "2026-11-30T03:30:27.074000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/modulovalue/skills",
+      "project_url": "https://modulovalue.com/blog/touch-id-for-sudo/",
+      "description": "Skills built from real problems on macOS, written so the investigation does not have to be repeated",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf modulovalue.com. Repo und Story teilen „modulovalue“.",
+        "23 Punkte auf Lobsters, das 2,3-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "k23mxz",
+        "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+        "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+        "discussion_url": "https://lobste.rs/s/k23mxz",
+        "points": 21,
+        "comments": 7,
+        "created_at": "2026-12-06T05:46:49.032000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/deepsweet/metal-fp32-bf16-fp16",
+      "project_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "description": "Metal FP32 Vs BF16 Vs FP16 benchmark",
+      "language": "Swift",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf carette.xyz. Repo und Story teilen „bf16“.",
+        "21 Punkte auf Lobsters, das 2,1-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "e17sb3",
+        "title": "I realized that Mitos looks like an appealing successor to Helix",
+        "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+        "discussion_url": "https://lobste.rs/s/e17sb3",
+        "points": 20,
+        "comments": 12,
+        "created_at": "2026-12-03T07:05:37.302000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/mitos-editor/mitos",
+      "project_url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+      "description": "Mitos is a fast and minimal modal text editor.",
+      "language": "Rust",
+      "license_id": "MPL-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "editor"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf ergaster.org. Repo und Story teilen „mitos“.",
+        "20 Punkte auf Lobsters, das 2,0-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "uxlier",
+        "title": "A design for a mechanical computer",
+        "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+        "discussion_url": "https://lobste.rs/s/uxlier",
+        "points": 20,
+        "comments": 3,
+        "created_at": "2026-12-01T08:34:46.375000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/timhutton/MechanicalComputer",
+      "project_url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "description": "An attempt to make a machine that runs the rule 110 cellular automata and is thus Turing-complete.",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf timhutton.github.io. Repo und Story teilen „timhutton“.",
+        "20 Punkte auf Lobsters, das 2,0-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "nbq8tf",
+        "title": "The future of Lume",
+        "url": "https://lume.land/blog/posts/lume-4/",
+        "discussion_url": "https://lobste.rs/s/nbq8tf",
+        "points": 15,
+        "comments": 9,
+        "created_at": "2026-12-04T12:05:06.151000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/lumeland/lume",
+      "project_url": "https://lume.land/blog/posts/lume-4/",
+      "description": "🔥🪰 Fast and flexible static site generator",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "eta",
+        "jsx",
+        "liquid",
+        "lume",
+        "markdown",
+        "nunjucks",
+        "postcss",
+        "react",
+        "static-site-generator",
+        "svgo",
+        "typescript",
+        "yaml"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf lume.land. Repo und Story teilen „lume“.",
+        "15 Punkte auf Lobsters, das 1,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "dxno7i",
+        "title": "Shokado GPU Compiler Infrastructure",
+        "url": "https://shokado.org/",
+        "discussion_url": "https://lobste.rs/s/dxno7i",
+        "points": 15,
+        "comments": 1,
+        "created_at": "2026-12-01T23:03:47.218000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/shokado/shokado",
+      "project_url": "https://shokado.org/",
+      "description": "Shader compiler infrastructure for building shaders and shader tools",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf shokado.org. Repo und Story teilen „shokado“.",
+        "15 Punkte auf Lobsters, das 1,5-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "feipjy",
+        "title": "iroh, the NSA and PQC",
+        "url": "https://iroh.computer/blog/iroh-the-nsa-and-pqc",
+        "discussion_url": "https://lobste.rs/s/feipjy",
+        "points": 12,
+        "comments": 2,
+        "created_at": "2026-12-04T06:13:27.863000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/n0-computer/iroh",
+      "project_url": "https://iroh.computer/blog/iroh-the-nsa-and-pqc",
+      "description": "IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "does-anyone-read-these",
+        "holepunching",
+        "memes",
+        "multipath",
+        "p2p",
+        "quic",
+        "realtime",
+        "rust",
+        "tags",
+        "tagsoftags"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf iroh.computer. Repo und Story teilen „computer“, „iroh“.",
+        "12 Punkte auf Lobsters, das 1,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "5ohtaw",
+        "title": "Your phone is a Kubernetes node",
+        "url": "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node",
+        "discussion_url": "https://lobste.rs/s/5ohtaw",
+        "points": 11,
+        "comments": 1,
+        "created_at": "2026-12-04T00:30:39.956000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/fzakaria/tabernetes",
+      "project_url": "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node",
+      "description": "A Kubernetes cluster whose nodes are browser tabs",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf fzakaria.com. Repo und Story teilen „fzakaria“.",
+        "11 Punkte auf Lobsters, das 1,1-Fache der Schwelle von 10.",
+        "README: 10-mal AI-Begriffe („agent“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@camilleroux/117722031787700289",
+        "title": "npkill : un outil en ligne de commande qui retrouve et supprime vos vieux node_modules, caches et artefacts de build qui",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@camilleroux/117722031787700289",
+        "points": 5,
+        "comments": 0,
+        "created_at": "2026-12-03T11:00:51+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/voidcosmos/npkill",
+      "project_url": "https://github.com/voidcosmos/npkill",
+      "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "build-artifacts",
+        "cleaner",
+        "cleanup",
+        "cli",
+        "cli-tool",
+        "command-line-tool",
+        "developer-tool",
+        "disk-cleanup",
+        "free-up-space",
+        "javascript",
+        "node-js",
+        "node-modules",
+        "tui",
+        "typescrip"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „npkill“.",
+        "5 Reaktionen auf Mastodon #rust, das 1,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://chaos.social/@root42/117738786381620514",
+        "title": "Are you using Linux on an older MacBook Pro? Annoyed that the touchpad is triggering while typing? Try TapGuard: https:/",
+        "url": "",
+        "discussion_url": "https://chaos.social/@root42/117738786381620514",
+        "points": 4,
+        "comments": 1,
+        "created_at": "2026-12-06T10:01:45+00:00",
+        "origin": {
+          "name": "Mastodon #linux",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/rmshapiro/TapGuard",
+      "project_url": "https://github.com/rmshapiro/TapGuard",
+      "description": "Typing protection for the Apple SPI Touchpad on Linux Mint Cinnamon/X11.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „tapguard“.",
+        "4 Reaktionen auf Mastodon #linux, das 0,8-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "60217908",
+        "title": "Yet another (vibe-coded) Nvidia driver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "discussion_url": "https://jlai.lu/post/46953565",
+        "points": 63,
+        "comments": 39,
+        "created_at": "2026-12-02T11:37:00.108784+00:00",
+        "origin": {
+          "name": "Lemmy c/linux@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/nvdriver/nvdriver",
+      "project_url": "https://github.com/QuixiAI/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "63 Punkte auf Lemmy c/linux@lemmy.ml, das 4,2-Fache der Schwelle von 15.",
+        "Auch auf Mastodon #rust, 4 Reaktionen.",
+        "Auch auf Mastodon #rust, 0 Reaktionen.",
+        "Auch auf Mastodon #rust, 0 Reaktionen.",
+        "Auch auf Mastodon #rust, 0 Reaktionen.",
+        "README: 20-mal AI-Begriffe („ai“, „llama“, „llm“, „vllm“ …)"
+      ],
+      "other_stories": [
+        {
+          "id": "https://social.lansky.name/@hn50/117705572765825127",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs Link: https:// github.com/QuixiAI/nvdrive",
+          "url": "",
+          "discussion_url": "https://social.lansky.name/@hn50/117705572765825127",
+          "points": 4,
+          "comments": 0,
+          "created_at": "2026-11-30T13:15:06+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117710420986987485",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs https:// github.com/QuixiAI/nvdriver # gi",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117710420986987485",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-01T09:48:04+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@GripNews/117705607459406950",
+          "title": "🌗 GitHub - QuixiAI/nvdriver：開源 Rust 版 NVIDIA GPU Linux 核心驅動程式 ➤ 解放硬體潛能：以 Rust 重新定義 GPU 的自由與效能 ✤ https:// github.com/Quix",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@GripNews/117705607459406950",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-11-30T13:23:55+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117705505909118545",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs https:// github.com/QuixiAI/nvdriver # gi",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117705505909118545",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-11-30T12:58:06+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://techhub.social/@denzilferreira/117735975316910968",
+        "title": "Introducing Transcriber, a Rust meeting transcriber application that scratches my hitch of being able to take notes duri",
+        "url": "",
+        "discussion_url": "https://techhub.social/@denzilferreira/117735975316910968",
+        "points": 16,
+        "comments": 2,
+        "created_at": "2026-12-05T22:06:52+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/denzilferreira/Transcriber",
+      "project_url": "https://github.com/denzilferreira/Transcriber",
+      "description": "Meeting transcription and notes for Linux: PipeWire capture + any OpenAI-compatible API, with live draft notes",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „transcriber“.",
+        "16 Reaktionen auf Mastodon #rust, das 3,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Beschreibung: AI-Begriffe „openai“",
+        "README: 15-mal AI-Begriffe („openai“, „gpt“, „llama“, „system prompt“)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "2u2dbq",
+        "title": "An exhaustive review of design tool hover areas",
+        "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "discussion_url": "https://lobste.rs/s/2u2dbq",
+        "points": 22,
+        "comments": 0,
+        "created_at": "2026-11-29T10:16:40.315000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/tldraw/tldraw",
+      "project_url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "canvas",
+        "collaboration",
+        "design",
+        "diagram",
+        "drawing",
+        "infinite",
+        "multiplayer",
+        "react",
+        "sdk",
+        "sketch",
+        "sync",
+        "whiteboard"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tldraw.dev. Repo und Story teilen „tldraw“.",
+        "22 Punkte auf Lobsters, das 2,2-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 14-mal AI-Begriffe („ai“, „llm“, „agent“, „ai agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@ErikJonker/117733747277497581",
+        "title": "This is a great application for all people who like OSINT. https:// github.com/MJCruickshank/cheye nne # OSINT # FOSS # ",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@ErikJonker/117733747277497581",
+        "points": 7,
+        "comments": 0,
+        "created_at": "2026-12-05T12:40:15+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/MJCruickshank/cheyenne",
+      "project_url": "https://github.com/MJCruickshank/cheyenne",
+      "description": "OSINT dashboard for satellite imagery acquisition and social media intel geolocation",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „mjcruickshank“.",
+        "7 Reaktionen auf Mastodon #foss, das 1,4-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "README: 80-mal AI-Begriffe („ai“, „anthropic“, „agent“, „language model“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://ruby.social/@coderhs/117738242724039152",
+        "title": "My new open-source project: Muster runs coding agents (Claude Code, Codex, Cursor, Gemini, opencode…) as cards on a kanb",
+        "url": "",
+        "discussion_url": "https://ruby.social/@coderhs/117738242724039152",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-06T07:43:30+00:00",
+        "origin": {
+          "name": "Mastodon #opensource",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/coderhs/muster",
+      "project_url": "https://github.com/coderhs/muster",
+      "description": "A kanban board for coding-agent sessions on macOS and Linux. Each card is a live terminal running Claude Code, Codex, Cursor, opencode, Gemini or a shell, kept alive in tmux.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "developer-tools",
+        "gemini-cli",
+        "git-worktree",
+        "kanban",
+        "linux",
+        "macos",
+        "opencode",
+        "rust",
+        "tailscale",
+        "tauri",
+        "terminal",
+        "tmux"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „muster“.",
+        "3 Reaktionen auf Mastodon #opensource, das 0,6-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai agent“, „claude“, „codex“, „coding agent“",
+        "Beschreibung: AI-Begriffe „coding agent“, „claude“, „codex“",
+        "README: 65-mal AI-Begriffe („coding agent“, „claude“, „codex“, „qwen“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://social.lansky.name/@hn50/117729342619641722",
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX Link: https:// github.com/weavon/weavon",
+        "url": "",
+        "discussion_url": "https://social.lansky.name/@hn50/117729342619641722",
+        "points": 3,
+        "comments": 0,
+        "created_at": "2026-12-04T18:00:05+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/weavon/weavon",
+      "project_url": "https://github.com/weavon/weavon",
+      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "better-pandoc",
+        "citeproc",
+        "document-converter",
+        "docx",
+        "drop-in-replacement",
+        "epub",
+        "faster-pandoc",
+        "html",
+        "latex",
+        "llm",
+        "lua",
+        "markdown",
+        "pandoc",
+        "pandoc-alternative",
+        "pandoc-replacement",
+        "pdf",
+        "rag",
+        "rust",
+        "weavon",
+        "webassembly"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „weavon“.",
+        "3 Reaktionen auf Mastodon #rust, das 0,6-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „llm“, „rag“",
+        "Beschreibung: AI-Begriffe „rag“",
+        "README: 19-mal AI-Begriffe („rag“, „mcp“, „llm“, „ai“ …)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@h4ckernews/117729237368421357",
+          "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX https:// github.com/weavon/weavon Comments: http",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@h4ckernews/117729237368421357",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-04T17:33:19+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117729098791153667",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX https:// github.com/weavon/weavon # git",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117729098791153667",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-04T16:58:05+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://fosstodon.org/@thinkfree/117722374008891213",
+        "title": "Image toolbox for android is really good. https:// github.com/T8RIN/ImageResizer # android # foss # image # editing # to",
+        "url": "",
+        "discussion_url": "https://fosstodon.org/@thinkfree/117722374008891213",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-03T12:27:52.939000+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/T8RIN/ImageToolbox",
+      "project_url": "https://github.com/T8RIN/ImageToolbox",
+      "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
+      "language": "Kotlin",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "android",
+        "background-removal",
+        "crop",
+        "edit-photo",
+        "exif",
+        "f-droid",
+        "filter-image",
+        "image-manipulation",
+        "jetpack-compose",
+        "jxl",
+        "kotlin",
+        "material-you",
+        "ocr-recognition",
+        "pdf",
+        "photo-collage",
+        "photo-editor",
+        "psd",
+        "qrcode-scanner",
+        "upscaling"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „t8rin“.",
+        "1 Reaktionen auf Mastodon #foss, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai“",
+        "README: 8-mal AI-Begriffe („ai“, „rag“, „hugging face“)"
+      ],
+      "found_in_post": true
+    }
+  ]
+}

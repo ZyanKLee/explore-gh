@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "day": "2026-12-07",
+  "projects": [
+    {
+      "story": {
+        "id": "50778049",
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "url": "https://www.openbridge.no",
+        "points": 520,
+        "comments": 121,
+        "created_at": "2026-12-05T21:31:51+00:00"
+      },
+      "repository_url": "https://github.com/Ocean-Industries-Concept-Lab/openbridge-webcomponents",
+      "project_url": "https://www.openbridge.no",
+      "description": "OpenBridge design system implemented as Lit-based web components with support for all major frontend frameworks.",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "angular",
+        "automation",
+        "design-system",
+        "lit",
+        "maritime",
+        "openbridge",
+        "react",
+        "svelte",
+        "ui-components",
+        "vue"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openbridge.no. Repo und Story teilen „openbridge“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 8-mal AI-Begriffe („agent“, „ai agent“)"
+      ]
+    }
+  ],
+  "ai_projects": []
+}
