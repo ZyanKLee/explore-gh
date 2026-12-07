@@ -19,7 +19,8 @@ FIXTURES = Path(__file__).parent / "fixtures" / "labelled"
 # Of 102. It was 88. The owner accepted two losses on 2026-11-13:
 # - "agent" became an AI term: TechTideOhio/binnacle ("The Evaluator Agent") moves.
 # - a README with 50 or more AI terms decides alone: zainudinnoori/gitmanual moves.
-MIN_AI_FOCUS_AGREEMENT = 86
+# 90 since 2026-12-07: AI as a side feature of the description no longer counts.
+MIN_AI_FOCUS_AGREEMENT = 90
 MIN_SLOP_EXCLUDED = 13  # of 18
 
 

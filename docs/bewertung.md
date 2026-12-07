@@ -170,9 +170,9 @@ ausgeschlossenes Repo behält seinen Grund.
 
 | Stelle | zählt, wenn |
 |---|---|
-| Topics | ein Topic einen AI-Begriff enthält |
+| Topics | ein Topic einen AI-Begriff enthält; `mcp` allein zählt nicht |
 | Name | der Repo-Name einen AI-Begriff enthält |
-| Beschreibung | die Beschreibung einen AI-Begriff enthält |
+| Beschreibung | der Satzkopf der Beschreibung einen AI-Begriff enthält, oder irgendwo ein Modell- oder Generatorbegriff steht (siehe unten) |
 | README | das README mindestens 5 AI-Begriffe enthält |
 
 **Ausnahmen, in denen eine Stelle allein genügt:**
@@ -182,8 +182,8 @@ ausgeschlossenes Repo behält seinen Grund.
 - **README mit mindestens 10 AI-Begriffen, wenn es weder Beschreibung noch Topics gibt.**
   Als fehlend gilt auch eine Beschreibung, die nur den Namen wiederholt („The official
   code of ToolSpace“). Füllwörter wie „official“, „code“, „repo“, „demo“ zählen dabei nicht.
-- **README mit mindestens 50 AI-Begriffen**, egal was sonst dasteht. Die Schwelle ist
-  vorsichtig: Darunter liegen zunehmend Werkzeuge, die AI nur nebenbei erwähnen.
+- **README mit mindestens 40 AI-Begriffen**, egal was sonst dasteht (bis 7.12.2026: 50).
+  Darunter liegen zunehmend Werkzeuge, die AI nur nebenbei erwähnen.
 
 Jede Stelle mit AI-Begriffen gibt ein Signal mit Gewicht 0. Es bestimmt die Sektion, nicht
 den Rang, und macht eine einzelne Erwähnung in der Begründung sichtbar.
@@ -197,7 +197,9 @@ den Rang, und macht eine einzelne Erwähnung in der Begründung sichtbar.
 `multi agent`, `chatbot`, `genai`, `generative ai`, `large language model`,
 `prompt engineering`, `system prompt`, `vibe coding`, `stable diffusion`,
 `diffusion model`, `comfyui`, `midjourney`, `text to image`, `image generation`,
-`text to video`, `video generation`, `text to music`, `music generation`.
+`text to video`, `video generation`, `text to music`, `music generation`,
+`text to speech`, `tts`, `speech synthesis`, `voice cloning`, `voice clone`,
+`mixture of experts`.
 
 - **`agent`** zählt, außer in den festen Wendungen `user agent`, `build agent`,
   `ssh agent`, `gpg agent`, `tpm agent`, `monitoring agent`, `agent based`.
@@ -205,9 +207,49 @@ den Rang, und macht eine einzelne Erwähnung in der Begründung sichtbar.
   `gemini` (auch ein Netzprotokoll), `diffusion`. Ebenso nicht die Begriffe des
   klassischen maschinellen Lernens: `machine learning`, `deep learning`,
   `neural network`, `pytorch`, `tensorflow`, `computer vision`.
-- **Bekannte Schwäche:** Die Regel erfasst auch Werkzeuge, die AI nur als Nebenfunktion
-  nennen. Das ist der kleinere Fehler. Haupt- und Nebenfunktion trennt erst das
-  Gegenlesen.
+### Nebenfunktion (seit 7.12.2026)
+
+Viele Werkzeuge bieten AI als Zusatz an: „Self-hosted mail hub … ready for AI agents via
+MCP“, „code editor in Rust … with built-in AI agents“. Das Produkt steht vorn, die AI
+hinten. Solche Stellen zählen nicht mehr. Ihr Signal heißt dann „Beschreibung
+(Nebenfunktion): …“ oder „Topics (Nebenfunktion): …“, damit die Begründung es zeigt.
+
+- **Satzkopf:** die Beschreibung bis vor `with`, `via`, `plus`, `that`, `including`,
+  `featuring`, `and a`/`and an`, einen Doppelpunkt, Strichpunkt, Gedankenstrich, eine
+  Klammer oder ein Satzende. Nur AI-Begriffe im Satzkopf machen die Beschreibung zur Stelle.
+- **Ein Name davor zählt nicht als Satzkopf:** Stehen vor einem Doppelpunkt oder
+  Gedankenstrich nur ein oder zwei Wörter („Chief: a workspace for AI agents“,
+  „Muse4AI — let your AI agent …“), beginnt der Satzkopf danach. Drei Wörter sind meist
+  schon das Produkt („Self-hosted mail hub: …“).
+- **Modelle und Generatoren zählen überall** in der Beschreibung (`CORE_TERMS`): `llm`,
+  `large language model`, `language model`, `foundation model`, `vlm`, `gpt`, `chatgpt`,
+  `chatbot`, `text generation`, `generative ai`, `genai`, `aigc`, `text to image`,
+  `image generation`, `text to video`, `video generation`, `text to music`,
+  `music generation`, `text to speech`, `tts`, `speech synthesis`, `voice cloning`,
+  `voice clone`, `stable diffusion`, `diffusion model`, `sdxl`, `comfyui`, `midjourney`,
+  `mixture of experts`, `gguf`, `llama`, `qwen`, `gemma`, `mistral`, `deepseek`, `vllm`,
+  `ollama`, `huggingface`, `hugging face`, `diffusers`.
+- **`mcp` allein in den Topics** ist eine Nebenfunktion: Viele Werkzeuge bieten einen
+  MCP-Server zusätzlich an. Mit einem weiteren AI-Begriff zählen die Topics wie bisher.
+
+**Grundlage:** die Urteile von Copilot über 653 gezeigte Einträge vom 16.11. bis
+7.12.2026 (Langzeitdaten, `review`) und die Beispielsammlung mit den Urteilen des
+Inhabers (102 Repos). Bei den gezeigten Einträgen kennt die Messung vom README nur Zahl
+und Begriffe aus der Begründung.
+
+| | einig mit Copilot | AI übersehen | AI fälschlich | einig mit Inhaber |
+|---|---|---|---|---|
+| bis 6.12.2026 | 554 von 653 | 44 | 55 | 87 von 102 |
+| seit 7.12.2026 | 577 von 653 | 41 | 35 | 90 von 102 |
+
+- Rund 35 der 55 fälschlich als AI eingestuften Repos waren gewöhnliche Software mit
+  AI-Anbindung: CMS, CAD, DAW, Mail-Server, Schaltungssimulator, Optionshandel.
+- Neu als AI erkannt: Sprachsynthese und Stimmklone (`tts`, `voice cloning`), Inferenz mit
+  `mixture of experts`, README mit 40 bis 49 AI-Begriffen.
+- Verworfen: `agent`, `ai` und `ai agent` überall als schwach zu werten. Das brachte bei
+  Copilot ähnlich viel, beim Inhaber aber weniger Übereinstimmung (85 bis 86 statt 87).
+- **Bleibende Schwäche:** Was die Regel fälschlich in die AI-Sektion legt, holt das
+  Gegenlesen nicht zurück; es verschiebt nur in die andere Richtung.
 
 ## Aufstieg (`MomentumCalculator`)
 
