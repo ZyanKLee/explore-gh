@@ -74,6 +74,12 @@ AI_TERMS = TermList(
         "video generation",
         "text to music",
         "music generation",
+        "text to speech",
+        "tts",
+        "speech synthesis",
+        "voice cloning",
+        "voice clone",
+        "mixture of experts",
     ],
     # "agent" has older meanings that have nothing to do with AI
     unless_in=[
@@ -93,7 +99,63 @@ MIN_TOPIC_TERMS = 2
 # A repo without description and topics has only name and README left to show its purpose.
 MIN_README_MENTIONS_ALONE = 10
 # A README that talks about little else than AI decides on its own, whatever the rest says.
-MIN_README_MENTIONS_DOMINANT = 50
+MIN_README_MENTIONS_DOMINANT = 40
+# Models and generators are never a side feature: they count anywhere in the description.
+CORE_TERMS = TermList(
+    [
+        "llm",
+        "large language model",
+        "language model",
+        "foundation model",
+        "vlm",
+        "gpt",
+        "chatgpt",
+        "chatbot",
+        "text generation",
+        "generative ai",
+        "genai",
+        "aigc",
+        "text to image",
+        "image generation",
+        "text to video",
+        "video generation",
+        "text to music",
+        "music generation",
+        "text to speech",
+        "tts",
+        "speech synthesis",
+        "voice cloning",
+        "voice clone",
+        "stable diffusion",
+        "diffusion model",
+        "sdxl",
+        "comfyui",
+        "midjourney",
+        "mixture of experts",
+        "gguf",
+        "llama",
+        "qwen",
+        "gemma",
+        "mistral",
+        "deepseek",
+        "vllm",
+        "ollama",
+        "huggingface",
+        "hugging face",
+        "diffusers",
+    ]
+)
+# Other AI terms count in the description only in its head, before the product gets its
+# extras: "Self-hosted mail hub ... ready for AI agents via MCP" is a mail hub.
+SIDE_FEATURE_START = re.compile(
+    r"\s(?:with|via|plus|that|including|featuring|and an?)\s|[:;—–(]|\s-\s|\.\s",
+    re.IGNORECASE,
+)
+# A name of one or two words before a colon or dash is no head: "Chief: a workspace for AI
+# agents". Three words are mostly the product already: "Self-hosted mail hub: …".
+NAME_LEAD = re.compile(r"^\s*[^\s:—–]+(?:\s+[^\s:—–]+)?\s*(?::|—|–|\s-\s)\s*")
+# Among the topics, "mcp" alone marks a tool that offers an MCP server on the side.
+SIDE_FEATURE_TOPICS = frozenset({"mcp"})
 # Words that say nothing about a repo's purpose: "The official code of ToolSpace".
 FILLER_WORDS = frozenset(
     "a an the this is of for to and official code repo repository implementation "
@@ -121,27 +183,51 @@ class AiFocusClassifier:
     ) -> AiFocus:
         """The same rule for repos without a Snapshot, such as HN and Lobsters projects."""
         signals = []
-        for place, text in [
-            ("Topics", " . ".join(topics)),
-            ("Name", name),
-            ("Beschreibung", description),
-        ]:
-            if found := AI_TERMS.distinct(text):
-                signals.append(_signal(f"{place}: AI-Begriffe {quoted(found)}"))
+        places = 0  # places that name AI as the purpose, not as a side feature
+
+        found = AI_TERMS.distinct(" . ".join(topics))
+        topic_terms = [term for term in found if term not in SIDE_FEATURE_TOPICS]
+        if topic_terms:
+            signals.append(_signal(f"Topics: AI-Begriffe {quoted(found)}"))
+            places += 1
+        elif found:
+            signals.append(_signal(f"Topics (Nebenfunktion): AI-Begriffe {quoted(found)}"))
+
+        if found := AI_TERMS.distinct(name):
+            signals.append(_signal(f"Name: AI-Begriffe {quoted(found)}"))
+            places += 1
+
+        if found := AI_TERMS.distinct(description):
+            if AI_TERMS.distinct(_head(description)) or CORE_TERMS.distinct(description):
+                signals.append(_signal(f"Beschreibung: AI-Begriffe {quoted(found)}"))
+                places += 1
+            else:
+                signals.append(
+                    _signal(f"Beschreibung (Nebenfunktion): AI-Begriffe {quoted(found)}")
+                )
 
         mentions = AI_TERMS.find(readme)
         if len(mentions) >= MIN_README_MENTIONS:
             terms = quoted(dict.fromkeys(mentions))
             signals.append(_signal(f"README: {len(mentions)}-mal AI-Begriffe ({terms})"))
+            places += 1
 
         bare = _says_nothing(description, name) and not topics
         focused = (
-            len(signals) >= MIN_PLACES
-            or len(AI_TERMS.distinct(" . ".join(topics))) >= MIN_TOPIC_TERMS
+            places >= MIN_PLACES
+            or len(topic_terms) >= MIN_TOPIC_TERMS
             or len(mentions) >= MIN_README_MENTIONS_DOMINANT
             or (bare and len(mentions) >= MIN_README_MENTIONS_ALONE)
         )
         return AiFocus(section=Section.AI if focused else Section.MAIN, signals=tuple(signals))
+
+
+def _head(description: str) -> str:
+    """What the description says the repo is, before its extras."""
+    lead = NAME_LEAD.match(description)
+    rest = description[lead.end() :] if lead else description
+    cut = SIDE_FEATURE_START.search(rest)
+    return rest[: cut.start()] if cut else rest
 
 
 def _says_nothing(description: str, name: str) -> bool:
