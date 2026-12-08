@@ -278,11 +278,20 @@ def test_a_withdrawn_repo_keeps_its_place_but_loses_its_links(site):
     for path, name in [
         ("index.html", "tiny-editor"),
         ("feed.xml", "tiny-editor"),
-        ("hn/index.html", "Tiny Editor"),
-        ("hn/feed.xml", "Tiny Editor"),
+        ("hn/index.html", "tiny-editor"),
+        ("hn/feed.xml", "tiny-editor"),
     ]:
         html = page(path)
         assert name in html, path
         assert 'href="https://github.com/alice/tiny-editor' not in html, path
         assert "Zurückgezogen am 21.11.2026: Verteilt fremde Spieldaten" in html, path
     assert "x.example" not in page("index.html")
+
+
+def test_a_community_entry_is_headed_by_its_repo_not_by_the_story(site):
+    write_community_edition(site.data, "hn", community_edition_json())
+    page = site()("hn/index.html")
+
+    heading = re.search(r"<h2>.*?</h2>", page, re.S).group(0)
+    assert "tiny-editor" in heading and "Tiny Editor 1.0" not in heading
+    assert "Diskussion auf HN: Tiny Editor 1.0</a>" in page

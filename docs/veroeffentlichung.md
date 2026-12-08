@@ -63,9 +63,13 @@ Alter, Lizenz, Homepage; Verlaufskurve der letzten 35 Tage als eingebettetes SVG
 „Warum Platz 3? 89,2 Punkte“ mit jedem Signal, Gewicht und Summe. Über der Liste die
 Statistik des Tages („1.834 Repos geprüft, 420 ausgeschlossen, 212 als AI-Thema eingestuft“).
 
-**HN, Foren:** Rang, Titel der Story als Link zum Repo, Beschreibung; Sprache, Lizenz,
-Punkte, Kommentare, Projektseite, Diskussion; aufklappbar die Begründung (siehe
-`community.md`).
+**HN, Foren:** Rang, Repo als Link wie bei GitHub (`besitzer/name`, außerhalb von GitHub
+mit der Forge davor: `codeberg.org/alice/name`), Beschreibung; Sprache, Lizenz, Punkte,
+Kommentare, Projektseite und die Diskussion, benannt nach dem Titel der Story („Diskussion
+auf HN: …“), in den Foren ebenso jede weitere Diskussion; aufklappbar die Begründung (siehe
+`community.md`). Seit 8.12.2026 steht das Repo vorn, nicht mehr der Titel der Story: Oft
+geht es in der Diskussion um ein anderes Thema, und das Projekt wird nur erwähnt. Die Liste
+soll sich auf das Projekt richten.
 
 **Zurückgezogen** (`data/withdrawn.json`, siehe `ausgabe.md`): Name oder Titel ohne Link,
 darunter rot „Zurückgezogen am 20.11.2026: …“; kein Link zu Homepage oder Projektseite.
