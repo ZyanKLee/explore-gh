@@ -110,7 +110,8 @@ Awesome-Listen bewusst **nicht** verwenden.
 - **Klassifizierung**: Rang und Sektion bestimmt ein Regelsystem. Ein LLM darf nur beim
   Gegenlesen eingreifen.
 - **Gegenlesen**: Seit dem 15.11.2026 liest die Copilot-CLI die Repos gegen, die in der
-  Ausgabe landen würden (rund 40 am Tag, nie die ganze Sammlung). Sie kann ein Repo
+  Ausgabe landen würden (rund 40 am Tag, nie die ganze Sammlung), seit dem 8.12.2026
+  ebenso die der HN- und Foren-Ausgaben. Sie kann ein Repo
   herausnehmen: bei Verdacht auf Schadsoftware, Umgehen von Kopierschutz oder DRM,
   Betrug, bei Portierungen und Recompiles fremder Spiele, bei Downloadern für Video-,
   Musik- und Social-Media-Plattformen, beim Umgehen von Schutzmaßnahmen oder Grenzen
@@ -139,7 +140,8 @@ Code und Bezeichner sind auf Englisch, das Glossar verbindet sie mit den deutsch
   Getrennt von den GitHub-`Snapshot`s.
 - **Assessment** (Core): Signale, Ausschlüsse, Sektion, Punktzahl
 - **Curation** (Core): tägliche `Edition` mit Sperre, Vielfaltsregel, Gegenlesen und Top 20.
-  Sperre und Vielfaltsregel gelten ebenso für die Community-Ausgaben (`domain/curation.py`).
+  Sperre, Vielfaltsregel und Gegenlesen gelten ebenso für die Community-Ausgaben
+  (`domain/curation.py`).
 - **Publication**: Seitenmodell (reine Funktionen) plus dünne Pelican-Anbindung. Kennt
   nur das JSON-Format der Ausgaben.
 
@@ -190,7 +192,8 @@ GitHub-Repository bezeichnet.
   Statistik des Tages (`EditionStats`).
 - Ports: `CandidateSource`, `RepoSource`, `SnapshotStore`, `CollectionStatusStore`,
   `DailyRecordStore`, `EditionStore`, `Reviewer`, `Clock`, dazu für die Community-Listen
-  `StorySource`, `ProjectResolver`, `CommunityEditionStore`, dazu `WithdrawalStore`.
+  `StorySource`, `ProjectResolver`, `CommunityEditionStore`, `CommunityReviewer`, dazu
+  `WithdrawalStore`.
   Adapter melden Ausfälle als `SourceUnavailable`.
 - `domain/` ist frei von Ein- und Ausgabe. Die aktuelle Zeit kommt nur über `Clock`.
 - Schwellenwerte, Gewichte und Keyword-Listen stehen als benannte Konstanten in der

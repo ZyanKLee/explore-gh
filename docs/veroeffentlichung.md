@@ -173,8 +173,11 @@ Seite. Der Lauf endet dann rot, damit der Fehler auffällt.
 5. **GitHub-Ausgabe** mit `publish --review --allow-incomplete`, außer es gibt sie schon.
    Der Schritt bekommt den eingebauten Token des Laufs, weil die Copilot-CLI keine
    klassischen Tokens annimmt.
-6. **HN- und Foren-Ausgabe** (`collect-hn`, `collect-forums`). Die Foren-Ausgabe gehört
-   zum Montag; an den übrigen Tagen gibt es sie schon, oder der Lauf holt sie nach.
+6. **HN- und Foren-Ausgabe** (`collect-hn --review`, `collect-forums --review`). Die
+   Foren-Ausgabe gehört zum Montag; an den übrigen Tagen gibt es sie schon, oder der Lauf
+   holt sie nach. `GITHUB_TOKEN` ist hier `COLLECT_TOKEN` für die GitHub-API; die
+   Copilot-CLI bekommt den eingebauten Token über `COPILOT_GITHUB_TOKEN`, den sie zuerst
+   liest.
 7. **Ins Repo schreiben** (`data/editions/`, `data/history/`, `data/hn-editions/`,
    `data/forums-editions/`) in einem Commit von `github-actions[bot]`.
 8. **„Website“ startet** danach von selbst (`workflow_run`), auch nach einem teilweise

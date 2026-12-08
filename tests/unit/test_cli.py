@@ -90,3 +90,9 @@ def test_site_builds_into_the_output_directory(tmp_path, capsys):
 
     assert code == 0
     assert (tmp_path / "out" / "index.html").exists()
+
+
+@pytest.mark.parametrize("command", ["collect-hn", "collect-forums"])
+def test_the_community_lists_are_reviewed_only_when_asked(command):
+    assert parse_args([command]).review is False
+    assert parse_args([command, "--review"]).review is True

@@ -138,6 +138,17 @@ class FakeReviewer:
             if str(s.repo) not in self._silent
         }
 
+    def review_projects(self, projects):
+        """Projects of the HN and forums lists, named by their address."""
+        self.rounds.append([p.repository_url for p in projects])
+        if self._unavailable:
+            raise SourceUnavailable("copilot: nicht erreichbar")
+        return {
+            p.key: Review(self._categories.get(p.repository_url, "ok"), "Begründung des Modells.")
+            for p in projects
+            if p.repository_url not in self._silent
+        }
+
     @property
     def asked(self):
         return [repo for round_ in self.rounds for repo in round_]

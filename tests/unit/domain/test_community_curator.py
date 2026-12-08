@@ -11,13 +11,14 @@ from explore_gh.domain.community import (
     is_open_source_license,
     repository_key,
 )
+from explore_gh.domain.review import Review
 from explore_gh.domain.withdrawal import Withdrawal
 
 curator = CommunityCurator()
 
 
-def curate(*candidates, past=(), withdrawals=()):
-    return curator.curate(HN, TODAY, candidates, past, withdrawals)
+def curate(*candidates, past=(), withdrawals=(), reviews=None):
+    return curator.curate(HN, TODAY, candidates, past, withdrawals, reviews or {})
 
 
 def urls(projects):
@@ -176,3 +177,41 @@ def test_a_withdrawn_project_is_never_chosen_again():
     edition = curate(project("a/low", points=60), project("b/high"), withdrawals=[withdrawal])
 
     assert urls(edition.main) == ["https://github.com/a/low"]
+
+
+class TestReview:
+    def test_a_project_the_review_takes_out_is_not_chosen(self):
+        reviews = {repository_key("https://github.com/b/high"): Review("piracy", "Crack.")}
+
+        edition = curate(project("a/low", points=60), project("b/high"), reviews=reviews)
+
+        assert urls(edition.main) == ["https://github.com/a/low"]
+
+    def test_ai_focus_moves_a_project_of_the_main_list_to_the_ai_section(self):
+        reviews = {repository_key("https://github.com/a/x"): Review("ai_focus", "Ein Agent.")}
+
+        edition = curate(project("a/x"), reviews=reviews)
+
+        assert edition.main == ()
+        (moved,) = edition.ai
+        assert moved.reasons[-1] == "Gegengelesen von Copilot: AI als Thema"
+
+    def test_a_project_read_and_kept_says_so(self):
+        reviews = {repository_key("https://github.com/a/x"): Review("ok", "Ein Editor.")}
+
+        (kept,) = curate(project("a/x"), reviews=reviews).main
+
+        assert kept.reasons[-1] == "Gegengelesen von Copilot: unauffällig"
+
+    def test_ai_focus_counts_as_ok_in_the_ai_section(self):
+        chatbot = project("a/bot", description="A chatbot", topics=("llm", "chatbot"))
+        reviews = {chatbot.key: Review("ai_focus", "Ein Chatbot.")}
+
+        (shown,) = curate(chatbot, reviews=reviews).ai
+
+        assert shown.reasons[-1] == "Gegengelesen von Copilot: unauffällig"
+
+    def test_a_project_not_read_has_no_review_line(self):
+        (shown,) = curate(project("a/x")).main
+
+        assert not any(reason.startswith("Gegengelesen") for reason in shown.reasons)

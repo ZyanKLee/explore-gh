@@ -94,6 +94,11 @@ REVIEW_GUIDE: dict[str, str] = {
 }
 
 
+# The fixed sentences of the page. The model's own words never appear there.
+REVIEWED_AS_OK = f"Gegengelesen von {REVIEWER_NAME}: unauffällig"
+REVIEWED_AS_AI = f"Gegengelesen von {REVIEWER_NAME}: AI als Thema"
+
+
 @dataclass(frozen=True)
 class Review:
     category: str
@@ -102,6 +107,14 @@ class Review:
     def __post_init__(self):
         if self.category not in REVIEW_CATEGORIES:
             raise ValueError(f"Unbekannte Kategorie: {self.category!r}")
+
+    @property
+    def excludes(self) -> bool:
+        return REVIEW_CATEGORIES[self.category] is not None
+
+    @property
+    def ai_focus(self) -> bool:
+        return self.category == AI_FOCUS_CATEGORY
 
 
 def reviewed(assessment: Assessment, review: Review) -> Assessment:
@@ -112,13 +125,13 @@ def reviewed(assessment: Assessment, review: Review) -> Assessment:
     if assessment.exclusion is not None:
         return assessment
     if review.category == AI_FOCUS_CATEGORY and assessment.section is Section.MAIN:
-        signal = Signal("review", 0, f"Gegengelesen von {REVIEWER_NAME}: AI als Thema")
+        signal = Signal("review", 0, REVIEWED_AS_AI)
         return dataclasses.replace(
             assessment, section=Section.AI, signals=assessment.signals + (signal,)
         )
     label = REVIEW_CATEGORIES[review.category]
     if label is None:
-        signal = Signal("review", 0, f"Gegengelesen von {REVIEWER_NAME}: unauffällig")
+        signal = Signal("review", 0, REVIEWED_AS_OK)
         return dataclasses.replace(assessment, signals=assessment.signals + (signal,))
     exclusion = Exclusion(f"Gegengelesen von {REVIEWER_NAME}: {label}. {review.reason}", "review")
     return dataclasses.replace(assessment, exclusion=exclusion)

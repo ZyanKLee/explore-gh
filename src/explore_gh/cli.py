@@ -114,8 +114,17 @@ def parse_args(argv: Sequence[str]) -> argparse.Namespace:
     daily = command("daily", "sammeln und Ausgabe erzeugen")
     limit(daily)
     publishing(daily)
-    limit(command("collect-hn", "HN-Ausgabe erzeugen"))
-    limit(command("collect-forums", "Wochenausgabe der Foren erzeugen (Lobsters, Lemmy, Mastodon)"))
+    for name, help in [
+        ("collect-hn", "HN-Ausgabe erzeugen"),
+        ("collect-forums", "Wochenausgabe der Foren erzeugen (Lobsters, Lemmy, Mastodon)"),
+    ]:
+        community = command(name, help)
+        limit(community)
+        community.add_argument(
+            "--review",
+            action="store_true",
+            help="die Projekte der Ausgabe von der Copilot-CLI gegenlesen lassen",
+        )
     explain = command("explain", "Bewertung eines Repos erklären")
     explain.add_argument("repo", help="besitzer/name")
     day(explain)
@@ -321,6 +330,7 @@ def collect_community(args, platform: Platform, stories) -> int:
             clock=SystemClock(),
             limit=args.limit,
             withdrawals=_withdrawals(args.data_dir),
+            reviewer=CopilotReviewer() if args.review else None,
         ).run()
     print(
         f"{platform.name}-Ausgabe {edition.day}: {len(edition.main)} Projekte, "

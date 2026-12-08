@@ -106,21 +106,27 @@ jobs:
 
       # --- HN ---
 
-      - name: HN-Projekte suchen, sammeln und filtern
+      # --review: Copilot liest gegen, was gezeigt würde, wie bei GitHub. COLLECT_TOKEN
+      # braucht die GitHub-API; die Copilot-CLI nimmt keine klassischen Personal Access
+      # Tokens an und liest COPILOT_GITHUB_TOKEN vor GITHUB_TOKEN. Fällt sie aus,
+      # erscheint die Ausgabe ohne Gegenlesen.
+      - name: HN-Projekte suchen, sammeln, filtern und gegenlesen
         if: ${{ !cancelled() }}
         env:
           GITHUB_TOKEN: ${{ secrets.COLLECT_TOKEN }}
-        run: uv run explore-gh collect-hn
+          COPILOT_GITHUB_TOKEN: ${{ github.token }}
+        run: uv run explore-gh collect-hn --review
 
       # --- Foren (Lobsters, Lemmy, Mastodon) ---
       # Eine Ausgabe je Woche, sie gehört zum Montag. An den übrigen Tagen gibt es sie
       # schon, der Schritt tut dann nichts. Scheitert er am Montag, holt der Dienstag ihn nach.
 
-      - name: Foren-Projekte der Woche suchen, sammeln und filtern
+      - name: Foren-Projekte der Woche suchen, sammeln, filtern und gegenlesen
         if: ${{ !cancelled() }}
         env:
           GITHUB_TOKEN: ${{ secrets.COLLECT_TOKEN }}
-        run: uv run explore-gh collect-forums
+          COPILOT_GITHUB_TOKEN: ${{ github.token }}
+        run: uv run explore-gh collect-forums --review
 
       # --- Gemeinsam ins Repo ---
 

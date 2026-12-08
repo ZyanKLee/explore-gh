@@ -77,7 +77,8 @@ bewertet, ausgeschlossen und als AI-Thema eingestuft wurden.
 ## Gegenlesen (`Reviewer`, `CopilotReviewer`)
 
 Die Regeln erkennen bekannte Muster, jede neue Kampagne rutscht zunächst durch. Deshalb
-liest seit dem 15.11.2026 ein Sprachmodell die Repos gegen, die gezeigt würden. Den Rang
+liest seit dem 15.11.2026 ein Sprachmodell die Repos gegen, die gezeigt würden. Seit dem
+8.12.2026 ebenso die HN- und Foren-Listen (siehe `community.md`). Den Rang
 bestimmt es nicht. Es kann ein Repo herausnehmen oder aus der Hauptliste in die
 AI-Sektion verschieben, nie umgekehrt.
 
