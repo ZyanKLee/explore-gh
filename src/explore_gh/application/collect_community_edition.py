@@ -4,17 +4,19 @@ The same use case for the daily HN list and the weekly forums list. See docs/com
 """
 
 import logging
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from datetime import timedelta
 
 from explore_gh.application.ports import (
     AlreadyPublished,
     Clock,
     CommunityEditionStore,
+    CommunityReviewer,
     ProjectResolver,
     SourceUnavailable,
     StorySource,
 )
+from explore_gh.application.publish_edition import MAX_REVIEW_ROUNDS
 from explore_gh.domain.community import (
     CommunityCurator,
     CommunityEdition,
@@ -22,6 +24,7 @@ from explore_gh.domain.community import (
     edition_day,
 )
 from explore_gh.domain.curation import COOLDOWN_DAYS
+from explore_gh.domain.review import REVIEWER_NAME, Review
 from explore_gh.domain.withdrawal import Withdrawal
 
 log = logging.getLogger(__name__)
@@ -37,6 +40,7 @@ class CollectCommunityEdition:
         clock: Clock,
         limit: int | None = None,
         withdrawals: Sequence[Withdrawal] = (),
+        reviewer: CommunityReviewer | None = None,
     ):
         self._platform = platform
         self._stories = story_source
@@ -45,6 +49,7 @@ class CollectCommunityEdition:
         self._clock = clock
         self._limit = limit
         self._withdrawals = withdrawals
+        self._reviewer = reviewer
 
     def run(self) -> CommunityEdition:
         """The edition of today, or of this week's Monday for a weekly list.
@@ -71,9 +76,8 @@ class CollectCommunityEdition:
                 candidates.append(project)
 
         past = self._editions.since(today - timedelta(days=COOLDOWN_DAYS))
-        edition = CommunityCurator().curate(
-            self._platform, today, candidates, past, self._withdrawals
-        )
+        reviews = self._review(today, candidates, past) if self._reviewer else {}
+        edition = self._curate(today, candidates, past, reviews)
         try:
             self._editions.save(edition)
         except AlreadyPublished:
@@ -86,3 +90,45 @@ class CollectCommunityEdition:
             name, len(stories), len(edition.main), len(edition.ai),
         )  # fmt: skip
         return edition
+
+    def _curate(self, day, candidates, past, reviews: Mapping[str, Review]) -> CommunityEdition:
+        return CommunityCurator().curate(
+            self._platform, day, candidates, past, self._withdrawals, reviews
+        )
+
+    def _review(self, day, candidates, past) -> dict[str, Review]:
+        """Lets the reviewer read the projects that would be shown, and only those.
+
+        A project it takes out makes room for the next one, read in the next round. Without
+        an answer the edition appears without review: better than no edition.
+        """
+        asked: set[str] = set()
+        found: dict[str, Review] = {}
+        for _ in range(MAX_REVIEW_ROUNDS):
+            edition = self._curate(day, candidates, past, found)
+            pending = [p for p in edition.main + edition.ai if p.key not in asked]
+            if not pending:
+                break
+            asked |= {p.key for p in pending}
+            try:
+                reviews = self._reviewer.review_projects(pending)
+            except SourceUnavailable as error:
+                log.warning("Gegenlesen ausgefallen, die Ausgabe erscheint ohne: %s", error)
+                break
+            found |= reviews
+            # the model's reasons stay in the log of the run, never in the data
+            for project in pending:
+                review = reviews.get(project.key)
+                if review and review.excludes:
+                    log.info(
+                        "%s: %s herausgenommen (%s): %s",
+                        REVIEWER_NAME, project.repository_url, review.category, review.reason,
+                    )  # fmt: skip
+                elif review and review.ai_focus and project in edition.main:
+                    log.info(
+                        "%s: %s in die AI-Sektion verschoben: %s",
+                        REVIEWER_NAME, project.repository_url, review.reason,
+                    )  # fmt: skip
+        if found:
+            log.info("%s-Gegenlesen: %d gelesen", self._platform.name, len(found))
+        return found

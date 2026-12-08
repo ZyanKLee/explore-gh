@@ -124,6 +124,8 @@ Wie bei GitHub zwei Sektionen: Hauptliste und AI-Sektion.
    erste Teil des Pfads zusammen mit der Forge: `github.com/alice` und
    `codeberg.org/alice` sind zwei (`owner_key`).
 7. Schluss nach 20 je Sektion, nie aufgefüllt.
+8. **Gegenlesen** (seit 8.12.2026, mit `--review`): Copilot liest die Projekte, die
+   gezeigt würden, siehe unten.
 
 `CommunityEdition` prüft beim Erzeugen selbst, dass jede Sektion höchstens 20 Projekte
 hat, die Vielfaltsregel einhält und kein Repo doppelt vorkommt, auch nicht über beide
@@ -143,8 +145,30 @@ Der Kurator gibt jedem gewählten Projekt seine Begründung mit (`reasons`):
   Schwelle von 10.“, dazu „Auch auf Lemmy c/rust, 22 Punkte.“
 - **Lizenz:** nur bei einer Lizenzdatei, die die Forge nicht erkennt.
 - **AI-Begriffe:** die Signale des `AiFocusClassifier`, auch in der Hauptliste.
+- **Gegenlesen:** „Gegengelesen von Copilot: unauffällig“ oder „… AI als Thema“. Fehlt
+  die Zeile, wurde das Projekt nicht gelesen.
 
 Die Seite zeigt sie aufklappbar, daneben die Punkte der Plattform.
+
+### Gegenlesen (`CommunityReviewer`, seit 8.12.2026)
+
+Wie bei der GitHub-Liste (siehe `ausgabe.md`, „Gegenlesen“), mit denselben Kategorien,
+demselben Prompt und denselben festen Sätzen auf der Seite:
+
+- Copilot liest nur die Projekte, die gezeigt würden, höchstens 40 je Ausgabe, in bis zu 5
+  Runden. Was es herausnimmt, macht Platz; das Nachrückende wird in der nächsten Runde
+  gelesen.
+- Es kann ein Projekt herausnehmen oder aus der Hauptliste in die AI-Sektion verschieben,
+  nie umgekehrt. Den Rang bestimmen weiter die Punkte der Plattform.
+- **Was es sieht:** je Projekt die Adresse des Repos, den Titel der Story, Beschreibung,
+  Topics, Sprache, Lizenz und die ersten 3000 Zeichen des README. Sterne und Alter
+  fehlen, weil nicht jede Forge sie liefert. Der Prompt sagt, dass auch der Titel der
+  Story von Fremden stammt.
+- **Fällt Copilot aus**, erscheint die Ausgabe ohne Gegenlesen. Das Protokoll des Laufs
+  nennt den Grund, jedes herausgenommene oder verschobene Projekt mit der Begründung des
+  Modells und die Summe.
+- Das Urteil steht nur in der Begründung des Eintrags, nicht in eigenen Langzeitdaten:
+  Die Community-Listen haben keine.
 
 ## Speicherformat
 
@@ -201,16 +225,21 @@ class CommunityEditionStore(Protocol):   # je Plattform einer
     def save(self, edition: CommunityEdition) -> None: ...   # AlreadyPublished
     def load(self, day: date) -> CommunityEdition | None: ...
     def since(self, day: date) -> list[CommunityEdition]: ...
+
+class CommunityReviewer(Protocol):   # CopilotReviewer.review_projects
+    def review_projects(self, projects: Sequence[CommunityProject]) -> dict[str, Review]: ...
 ```
 
 ## Kommandozeile
 
 ```
-explore-gh collect-hn [--limit N] [--data-dir data]
-explore-gh collect-forums [--limit N] [--data-dir data]
+explore-gh collect-hn [--limit N] [--review] [--data-dir data]
+explore-gh collect-forums [--limit N] [--review] [--data-dir data]
 ```
 
-Beide brauchen den GitHub-Token für die GitHub-API. `collect-forums` läuft täglich mit und
+Beide brauchen den GitHub-Token für die GitHub-API. Mit `--review` liest Copilot gegen;
+die Copilot-CLI nimmt keine klassischen Tokens an und liest `COPILOT_GITHUB_TOKEN` vor
+`GITHUB_TOKEN`. Im Workflow bekommt sie darüber den eingebauten Token des Laufs. `collect-forums` läuft täglich mit und
 tut nur etwas, wenn die Ausgabe vom Montag noch fehlt.
 
 ## Wochenliste „Foren“

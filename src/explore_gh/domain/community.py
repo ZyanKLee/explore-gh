@@ -7,7 +7,7 @@ See docs/community.md.
 
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field, replace
 from datetime import date, datetime, timedelta
 from urllib.parse import quote, urlsplit
@@ -16,6 +16,7 @@ from explore_gh.domain.ai_focus import AiFocus, AiFocusClassifier
 from explore_gh.domain.curation import check_section, check_unique, in_cooldown, varied
 from explore_gh.domain.exclusion import ExclusionPolicy
 from explore_gh.domain.model import Section
+from explore_gh.domain.review import REVIEWED_AS_AI, REVIEWED_AS_OK, Review
 from explore_gh.domain.story_relation import shared_words
 from explore_gh.domain.text import quoted
 from explore_gh.domain.withdrawal import Withdrawal
@@ -239,9 +240,14 @@ class CommunityCurator:
         candidates: Iterable[CommunityProject],
         past_editions: Iterable[CommunityEdition] = (),
         withdrawals: Iterable[Withdrawal] = (),
+        reviews: Mapping[str, Review] = {},
     ) -> CommunityEdition:
         """`past_editions` are the platform's own editions; their repos are under cooldown.
-        Withdrawn repos never come back."""
+        Withdrawn repos never come back.
+
+        `reviews` are the verdicts of the language model by project key: it can take a
+        project out or move it from the main list to the AI section, never back.
+        """
         withdrawals = list(withdrawals)
         blocked = {
             project.key
@@ -255,21 +261,36 @@ class CommunityCurator:
                 _eligible(candidate)
                 and candidate.key not in blocked
                 and not any(w.names(candidate.repository_url) for w in withdrawals)
+                and not (candidate.key in reviews and reviews[candidate.key].excludes)
             ):
                 found.setdefault(candidate.key, []).append(candidate)
         for stories in found.values():
             stories.sort(key=_rank)
         ranked = sorted((stories[0] for stories in found.values()), key=_rank)
         focus = {project.key: _ai_focus(project) for project in ranked}
+        moved = {
+            key
+            for key, review in reviews.items()
+            if review.ai_focus and key in focus and focus[key].section is Section.MAIN
+        }
+
+        def section_of(project: CommunityProject) -> Section:
+            return Section.AI if project.key in moved else focus[project.key].section
 
         def section(wanted: Section) -> tuple[CommunityProject, ...]:
             chosen = varied(
-                (p for p in ranked if focus[p.key].section is wanted),
+                (p for p in ranked if section_of(p) is wanted),
                 language_of=lambda project: project.language,
                 owner_of=lambda project: project.owner_key,
             )
             return tuple(
-                _explained(project, focus[project.key], found[project.key]) for project in chosen
+                _explained(
+                    project,
+                    focus[project.key],
+                    found[project.key],
+                    _review_line(project.key, reviews, moved),
+                )
+                for project in chosen
             )
 
         return CommunityEdition(platform, day, main=section(Section.MAIN), ai=section(Section.AI))
@@ -309,8 +330,17 @@ def _ai_focus(project: CommunityProject) -> AiFocus:
     )
 
 
+def _review_line(key: str, reviews: Mapping[str, Review], moved: set[str]) -> str | None:
+    if key not in reviews:
+        return None
+    return REVIEWED_AS_AI if key in moved else REVIEWED_AS_OK
+
+
 def _explained(
-    project: CommunityProject, focus: AiFocus, all_stories: Iterable[CommunityProject] = ()
+    project: CommunityProject,
+    focus: AiFocus,
+    all_stories: Iterable[CommunityProject] = (),
+    review_line: str | None = None,
 ) -> CommunityProject:
     """The project with its "Warum Platz …?" lines: how it was found, its points and other
     origins (forums list), license, AI terms."""
@@ -340,6 +370,8 @@ def _explained(
     if project.license_id == UNRECOGNIZED_LICENSE:
         reasons.append(UNRECOGNIZED_LICENSE_REASON)
     reasons += [signal.reason for signal in focus.signals]
+    if review_line:
+        reasons.append(review_line)
     return replace(
         project, reasons=tuple(reasons), other_stories=_other_stories(project, all_stories)
     )

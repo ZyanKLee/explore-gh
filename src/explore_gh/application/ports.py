@@ -80,6 +80,13 @@ class Reviewer(Protocol):
         ...
 
 
+class CommunityReviewer(Protocol):
+    def review_projects(self, projects: Sequence[CommunityProject]) -> dict[str, Review]:
+        """What a language model thinks of these projects, by their key. A project may be
+        missing in the answer. Raises SourceUnavailable like Reviewer."""
+        ...
+
+
 class SnapshotStore(Protocol):
     def append(self, day: date, snapshots: Sequence[Snapshot]) -> None: ...
 
