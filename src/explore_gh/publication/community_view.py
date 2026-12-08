@@ -54,7 +54,9 @@ SECTIONS = {
 @dataclass(frozen=True)
 class CommunityEntryView:
     rank: int
-    title: str
+    owner: str  # "alice/", outside GitHub with the forge: "codeberg.org/alice/"
+    name: str  # the repo: the entry's title, as in the GitHub list
+    title: str  # of the story; it names the discussion, not the entry
     repository_url: str | None  # None: withdrawn, shown without a link
     project_url: str | None
     discussion_url: str
@@ -63,7 +65,7 @@ class CommunityEntryView:
     license_id: str | None
     points: str
     points_label: str  # "HN-Punkte", "Punkte auf Lobsters"
-    discussion_label: str  # "Diskussion auf HN"
+    discussion_label: str  # "Diskussion auf HN: <title of the story>"
     comments: str
     reasons: list[str]  # "Warum Platz …?", empty for editions before 2026-11-13
     # (label, address) of the other discussions of the repo, empty before 2026-11-23
@@ -127,9 +129,9 @@ def community_feed_html(view: CommunityEditionView) -> str:
     if not view.entries:
         return f"<p>{view.empty_text}.</p>"
     items = "".join(
-        f"<li>{escape(entry.title)} ({escape(entry.withdrawn)})</li>"
+        f"<li>{escape(entry.owner + entry.name)} ({escape(entry.withdrawn)})</li>"
         if entry.withdrawn
-        else f'<li><a href="{escape(entry.repository_url)}">{escape(entry.title)}</a>'
+        else f'<li><a href="{escape(entry.repository_url)}">{escape(entry.owner + entry.name)}</a>'
         f" ({entry.points} {escape(entry.points_label)}, {entry.comments} Kommentare)"
         f' · <a href="{escape(entry.discussion_url)}">{escape(entry.discussion_label)}</a>'
         + "".join(
@@ -181,8 +183,11 @@ def _entry_view(
         url = _web_url(platform.discussion_url(other))  # a forums story names its own
         if url:
             other_discussions.append((_discussion_label(platform, other), url))
+    owner, name = _owner_and_name(project["repository_url"])
     return CommunityEntryView(
         rank=rank,
+        owner=owner,
+        name=name,
         title=story["title"],
         repository_url=None if withdrawn else _web_url(project["repository_url"]),
         project_url=None if withdrawn else _web_url(project["project_url"]),
@@ -202,7 +207,16 @@ def _entry_view(
 
 def _discussion_label(platform: Platform, story: dict) -> str:
     origin = story.get("origin")
-    return f"Diskussion auf {origin['name'] if origin else platform.name}"
+    return f"Diskussion auf {origin['name'] if origin else platform.name}: {story['title']}"
+
+
+def _owner_and_name(repository_url: str) -> tuple[str, str]:
+    """ "alice/" and "tiny-editor"; outside GitHub the forge comes first."""
+    parsed = urlsplit(repository_url)
+    *path, name = [part for part in parsed.path.split("/") if part] or [""]
+    host = (parsed.hostname or "").removeprefix("www.")
+    owner = "".join(f"{part}/" for part in path)
+    return (owner if host == "github.com" else f"{host}/{owner}"), name
 
 
 def _web_url(value) -> str | None:

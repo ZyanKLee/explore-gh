@@ -156,7 +156,7 @@ class TestCommunityView:
         assert week.main.url == "forums/2026/11/16/"
         entry = week.main.entries[0]
         assert (entry.points, entry.points_label) == ("3", "Reaktionen auf Mastodon #rust")
-        assert entry.discussion_label == "Diskussion auf Mastodon #rust"
+        assert entry.discussion_label == "Diskussion auf Mastodon #rust: Tiny Editor 1.0"
         assert entry.discussion_url == "https://fosstodon.org/@a/1"
         assert week.main.empty_text == "Diese Woche nichts gefunden"
         assert entry.other_discussions == []
@@ -182,9 +182,46 @@ class TestCommunityView:
         (week,) = load_community_editions(tmp_path, FORUMS)
 
         assert week.main.entries[0].other_discussions == [
-            ("Diskussion auf Lobsters", "https://lobste.rs/s/2")
+            ("Diskussion auf Lobsters: Tiny Editor 1.0", "https://lobste.rs/s/2")
         ]
         assert "https://lobste.rs/s/2" in community_feed_html(week.main)
+
+    def test_the_repo_is_the_title_and_the_story_names_the_discussion(self, tmp_path):
+        write_json(tmp_path / "2026-11-12.json", community_edition_json())
+
+        (day,) = load_community_editions(tmp_path, HN)
+
+        entry = day.main.entries[0]
+        assert (entry.owner, entry.name) == ("alice/", "tiny-editor")
+        assert entry.discussion_label == "Diskussion auf HN: Tiny Editor 1.0"
+
+    def test_a_repo_outside_github_names_its_forge(self, tmp_path):
+        project = project_json(repo="https://codeberg.org/alice/tiny-editor/")
+        write_json(tmp_path / "2026-11-12.json", community_edition_json(projects=[project]))
+
+        (day,) = load_community_editions(tmp_path, HN)
+
+        entry = day.main.entries[0]
+        assert (entry.owner, entry.name) == ("codeberg.org/alice/", "tiny-editor")
+
+    def test_a_repo_in_a_subgroup_keeps_its_whole_path(self, tmp_path):
+        project = project_json(repo="https://gitlab.com/group/sub/tool")
+        write_json(tmp_path / "2026-11-12.json", community_edition_json(projects=[project]))
+
+        (day,) = load_community_editions(tmp_path, HN)
+
+        assert (day.main.entries[0].owner, day.main.entries[0].name) == (
+            "gitlab.com/group/sub/",
+            "tool",
+        )
+
+    def test_the_feed_names_the_repo_and_links_the_discussion_by_its_title(self, tmp_path):
+        write_json(tmp_path / "2026-11-12.json", community_edition_json())
+
+        html = community_feed_html(load_community_editions(tmp_path, HN)[0].main)
+
+        assert '<a href="https://github.com/alice/tiny-editor">alice/tiny-editor</a>' in html
+        assert ">Diskussion auf HN: Tiny Editor 1.0</a>" in html
 
     def test_hn_entries_carry_the_labels_of_their_platform(self, tmp_path):
         write_json(tmp_path / "2026-11-12.json", community_edition_json())
@@ -192,7 +229,10 @@ class TestCommunityView:
         (day,) = load_community_editions(tmp_path, HN)
 
         entry = day.main.entries[0]
-        assert (entry.points_label, entry.discussion_label) == ("HN-Punkte", "Diskussion auf HN")
+        assert (entry.points_label, entry.discussion_label) == (
+            "HN-Punkte",
+            "Diskussion auf HN: Tiny Editor 1.0",
+        )
         assert day.main.empty_text == "Heute nichts gefunden"
 
     def test_the_stats_count_projects(self, tmp_path):
