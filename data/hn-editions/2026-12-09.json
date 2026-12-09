@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "day": "2026-12-09",
+  "projects": [
+    {
+      "story": {
+        "id": "50818064",
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "points": 588,
+        "comments": 173,
+        "created_at": "2026-12-09T03:30:24+00:00"
+      },
+      "repository_url": "https://github.com/google/anneal",
+      "project_url": "https://github.com/google/anneal",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "rust",
+        "verification"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50814250",
+        "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+        "points": 234,
+        "comments": 73,
+        "created_at": "2026-12-08T20:39:37+00:00"
+      },
+      "repository_url": "https://github.com/cloudflare/cf",
+      "project_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "description": "The agentic CLI for the entire Cloudflare API",
+      "language": "TypeScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf developers.cloudflare.com. Repo und Story teilen „cf“, „cloudflare“.",
+        "Beschreibung: AI-Begriffe „agentic“"
+      ]
+    },
+    {
+      "story": {
+        "id": "50818260",
+        "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+        "url": "https://daemonless.io/",
+        "points": 91,
+        "comments": 8,
+        "created_at": "2026-12-09T04:05:02+00:00"
+      },
+      "repository_url": "https://github.com/daemonless/daemonless",
+      "project_url": "https://daemonless.io/",
+      "description": "Native FreeBSD OCI container images - documentation and scripts",
+      "language": "Python",
+      "license_id": "BSD-2-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "documentation",
+        "freebsd",
+        "oci-image",
+        "podman"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf daemonless.io. Repo und Story teilen „daemonless“.",
+        "README: 6-mal AI-Begriffe („ai“, „agent“, „mcp“)"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50805459",
+        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+        "url": "https://carol-lyh.github.io/Jeveration/",
+        "points": 171,
+        "comments": 27,
+        "created_at": "2026-12-08T07:54:20+00:00"
+      },
+      "repository_url": "https://github.com/Carol-lyh/Jeveration",
+      "project_url": "https://carol-lyh.github.io/Jeveration/",
+      "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "dense-prediction",
+        "image-generation",
+        "image-to-image",
+        "pytorch",
+        "text-to-image",
+        "vision-language-model"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf carol-lyh.github.io. Repo und Story teilen „carol“, „carollyh“, „jeveration“, „lyh“.",
+        "Topics: AI-Begriffe „image generation“, „text to image“, „language model“",
+        "README: 10-mal AI-Begriffe („huggingface“, „text to image“, „language model“, „hugging face“)"
+      ]
+    }
+  ]
+}
