@@ -1,0 +1,288 @@
+{
+  "format_version": 1,
+  "day": "2026-12-10",
+  "projects": [
+    {
+      "story": {
+        "id": "50827147",
+        "title": "GPUI Has Its Own Repository",
+        "url": "https://zed.dev/blog/gpui-own-repository",
+        "points": 286,
+        "comments": 92,
+        "created_at": "2026-12-09T19:05:35+00:00"
+      },
+      "repository_url": "https://github.com/zed-industries/gpui",
+      "project_url": "https://zed.dev/blog/gpui-own-repository",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf zed.dev. Repo und Story teilen „gpui“, „zed“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50822639",
+        "title": "SwiftCrossUI",
+        "url": "https://swiftcrossui.dev",
+        "points": 225,
+        "comments": 85,
+        "created_at": "2026-12-09T13:57:57+00:00"
+      },
+      "repository_url": "https://github.com/moreSwift/swift-cross-ui",
+      "project_url": "https://swiftcrossui.dev",
+      "description": "A cross-platform declarative UI framework, inspired by SwiftUI.",
+      "language": "Swift",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "appkit",
+        "declarative-ui",
+        "gtk",
+        "ios",
+        "linux",
+        "macos",
+        "open-source",
+        "swift",
+        "uikit",
+        "windows",
+        "winui3"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf swiftcrossui.dev. Repo und Story teilen „swiftcrossui“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50837317",
+        "title": "Unpatched Critical Vulnerabilities in Orjson",
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+        "points": 130,
+        "comments": 22,
+        "created_at": "2026-12-10T12:32:16+00:00"
+      },
+      "repository_url": "https://github.com/trailofbits/meteorjson",
+      "project_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "description": "Efficient JSON parsing library",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.trailofbits.com. Repo und Story teilen „trailofbits“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50818487",
+        "title": "SQLite 3.55.0",
+        "url": "https://www.sqlite.org/changes.html",
+        "points": 83,
+        "comments": 6,
+        "created_at": "2026-12-09T04:42:14+00:00"
+      },
+      "repository_url": "https://github.com/sqlite/sqlite",
+      "project_url": "https://www.sqlite.org/changes.html",
+      "description": "Official Git mirror of the SQLite source tree",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf sqlite.org. Repo und Story teilen „sqlite“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50834275",
+        "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+        "url": "https://github.com/apple-aiml-research/ml-simplefold",
+        "points": 66,
+        "comments": 0,
+        "created_at": "2026-12-10T06:20:01+00:00"
+      },
+      "repository_url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "project_url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "description": "",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 5-mal AI-Begriffe („hugging face“, „language model“)"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50823377",
+        "title": "Theta – A foundation model trained on neural network weights directly",
+        "url": "https://weightspacelabs.ai/theta/",
+        "points": 590,
+        "comments": 193,
+        "created_at": "2026-12-09T14:59:58+00:00"
+      },
+      "repository_url": "https://github.com/weightspacelabs/theta",
+      "project_url": "https://weightspacelabs.ai/theta/",
+      "description": "Theta - a foundation model of neural networks",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "hugginface",
+        "latent-space",
+        "transformers",
+        "weight-space-learning",
+        "weight-space-programming"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf weightspacelabs.ai. Repo und Story teilen „theta“, „weightspacelabs“.",
+        "Beschreibung: AI-Begriffe „foundation model“",
+        "README: 30-mal AI-Begriffe („foundation model“, „ai“, „huggingface“, „hugging face“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50829167",
+        "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+        "url": "https://olo-desktop.com/",
+        "points": 540,
+        "comments": 264,
+        "created_at": "2026-12-09T21:29:44+00:00"
+      },
+      "repository_url": "https://github.com/benmyles/olo",
+      "project_url": "https://olo-desktop.com/",
+      "description": "Olo is a desktop for Linux in the spirit of BeOS. It's written in Rust, runs on Wayland, and every part of it, from the window server to the apps, is native and built on one shared kit.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "beos",
+        "coding-agents",
+        "desktop-environment",
+        "fedora",
+        "gui-toolkit",
+        "haiku",
+        "linux",
+        "rust",
+        "smithay",
+        "tiling-window-manager",
+        "wayland",
+        "wayland-compositor",
+        "window-manager"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf olo-desktop.com. Repo und Story teilen „olo“.",
+        "Topics: AI-Begriffe „ai agent“, „coding agent“",
+        "README: 149-mal AI-Begriffe („coding agent“, „agent“, „ai“, „claude“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50832741",
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "points": 309,
+        "comments": 191,
+        "created_at": "2026-12-10T02:39:35+00:00"
+      },
+      "repository_url": "https://github.com/facebookresearch/universal-brain",
+      "project_url": "https://github.com/facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "language": "Jupyter Notebook",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Beschreibung: AI-Begriffe „foundation model“",
+        "README: 11-mal AI-Begriffe („foundation model“, „hugging face“, „huggingface“, „llama“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50835970",
+        "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+        "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+        "points": 81,
+        "comments": 18,
+        "created_at": "2026-12-10T10:04:07+00:00"
+      },
+      "repository_url": "https://github.com/ClickHouse/ClickHouse",
+      "project_url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "language": "C++",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "analytics",
+        "big-data",
+        "clickhouse",
+        "cloud-native",
+        "cpp",
+        "database",
+        "dbms",
+        "distributed",
+        "embedded",
+        "hacktoberfest",
+        "lakehouse",
+        "mpp",
+        "olap",
+        "rust",
+        "self-hosted",
+        "sql"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf clickhouse.com. Repo und Story teilen „clickhouse“.",
+        "Topics: AI-Begriffe „ai“",
+        "README: 11-mal AI-Begriffe („ai“, „agent“)"
+      ]
+    }
+  ]
+}
