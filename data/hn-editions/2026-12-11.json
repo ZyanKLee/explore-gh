@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "day": "2026-12-11",
+  "projects": [],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50849320",
+        "title": "How to Make Real Pixel Art Games with AI",
+        "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+        "points": 233,
+        "comments": 150,
+        "created_at": "2026-12-11T06:19:26+00:00"
+      },
+      "repository_url": "https://github.com/KennethJAllen/proper-pixel-art",
+      "project_url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "description": "Fixes AI pixel art images, video, or sprite web uploads",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "computer-vision",
+        "game-dev",
+        "generative-ai",
+        "generative-art",
+        "image-processing",
+        "pixel-art",
+        "python",
+        "sprites"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf mopan.ai. Repo und Story teilen „art“, „pixel“.",
+        "Topics: AI-Begriffe „generative ai“",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 11-mal AI-Begriffe („hugging face“, „huggingface“, „gpt“, „openai“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50842741",
+        "title": "Dexter-1-0.8B – fastest open source computer use VLA",
+        "url": "https://steelmanlabs.com/blog/dexter-1-08b",
+        "points": 55,
+        "comments": 7,
+        "created_at": "2026-12-10T19:14:01+00:00"
+      },
+      "repository_url": "https://github.com/Steelman-Labs/dexter",
+      "project_url": "https://steelmanlabs.com/blog/dexter-1-08b",
+      "description": "Steelman Labs Dexter-1: a visual-language-action model for computer use",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agents",
+        "gui",
+        "vla-model"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf steelmanlabs.com. Repo und Story teilen „dexter“, „steelmanlabs“.",
+        "Topics: AI-Begriffe „agent“",
+        "README: 16-mal AI-Begriffe („hugging face“, „huggingface“, „agent“, „mcp“ …)"
+      ]
+    }
+  ]
+}
