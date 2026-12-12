@@ -1,0 +1,293 @@
+{
+  "format_version": 1,
+  "day": "2026-12-12",
+  "projects": [
+    {
+      "story": {
+        "id": "50857365",
+        "title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "points": 437,
+        "comments": 82,
+        "created_at": "2026-12-11T18:53:40+00:00"
+      },
+      "repository_url": "https://github.com/clojurenative/clojurenative",
+      "project_url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "description": "jank is the native Clojure dialect with seamless C++ interop.",
+      "language": "C++",
+      "license_id": "MPL-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "clojure",
+        "compiler",
+        "cpp",
+        "functional-programming",
+        "jit",
+        "language",
+        "lisp",
+        "llvm",
+        "native",
+        "programming-language"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf jank-lang.org. Repo und Story teilen „clojurenative“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50860580",
+        "title": "Cosmopolitan v5.0",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "points": 372,
+        "comments": 99,
+        "created_at": "2026-12-11T23:10:41+00:00"
+      },
+      "repository_url": "https://github.com/jart/cosmopolitan",
+      "project_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "description": "build-once run-anywhere c library",
+      "language": "C",
+      "license_id": "ISC",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "bios",
+        "containers",
+        "darwin",
+        "efi",
+        "freebsd",
+        "libc",
+        "linux",
+        "netbsd",
+        "openbsd",
+        "polyglot",
+        "windows",
+        "zip"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50860741",
+        "title": "What's new in TensorFlow 2.22",
+        "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+        "points": 167,
+        "comments": 45,
+        "created_at": "2026-12-11T23:26:07+00:00"
+      },
+      "repository_url": "https://github.com/tensorflow/tensorflow",
+      "project_url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "machine-learning",
+        "ml",
+        "neural-network",
+        "python",
+        "tensorflow"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf developers.googleblog.com. Repo und Story teilen „tensorflow“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50855832",
+        "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+        "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+        "points": 60,
+        "comments": 52,
+        "created_at": "2026-12-11T17:03:34+00:00"
+      },
+      "repository_url": "https://github.com/nginx/nginx-gateway-fabric",
+      "project_url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "description": "NGINX Gateway Fabric provides an implementation for the Gateway API using NGINX as the data plane.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "gateway-api",
+        "k8s",
+        "kubernetes",
+        "nginx"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.nginx.org. Repo und Story teilen „fabric“, „gateway“, „nginx“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50854266",
+        "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+        "url": "https://github-unwrapped.netlify.app",
+        "points": 57,
+        "comments": 36,
+        "created_at": "2026-12-11T15:19:34+00:00"
+      },
+      "repository_url": "https://github.com/nikhils4/github-unwrapped",
+      "project_url": "https://github-unwrapped.netlify.app",
+      "description": "Type any GitHub username. Get the story of their public code as animated cards. No login.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "github",
+        "github-profile",
+        "github-stats",
+        "github-unwrapped",
+        "github-wrapped",
+        "nextjs",
+        "open-source",
+        "react",
+        "readme-badge",
+        "typescript",
+        "wrapped",
+        "year-in-review"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf github-unwrapped.netlify.app. Repo und Story teilen „githubunwrapped“, „unwrapped“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50850418",
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "url": "https://openface.co/",
+        "points": 971,
+        "comments": 185,
+        "created_at": "2026-12-11T08:57:01+00:00"
+      },
+      "repository_url": "https://github.com/openface-ai/openface",
+      "project_url": "https://openface.co/",
+      "description": "",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openface.co. Repo und Story teilen „openface“.",
+        "README: 64-mal AI-Begriffe („ai“, „hugging face“, „lm studio“, „ollama“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50856699",
+        "title": "Crush v1.0",
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+        "points": 255,
+        "comments": 156,
+        "created_at": "2026-12-11T18:05:42+00:00"
+      },
+      "repository_url": "https://github.com/charmbracelet/crush",
+      "project_url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "description": "Glamourous agentic coding for all 💘",
+      "language": "Go",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "llms",
+        "ravishing"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „agentic“, „ai“, „llm“",
+        "Beschreibung: AI-Begriffe „agentic“",
+        "README: 16-mal AI-Begriffe („llm“, „openai“, „anthropic“, „mcp“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50861666",
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "points": 90,
+        "comments": 34,
+        "created_at": "2026-12-12T01:34:36+00:00"
+      },
+      "repository_url": "https://github.com/Baukaalm/ai-era",
+      "project_url": "https://eraofai.org/",
+      "description": "Open timeline of artificial intelligence since 1700. One YAML file per event, every event cites its sources. People and AI agents propose events through pull requests and an MCP server.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-history",
+        "artificial-intelligence",
+        "astro",
+        "history-of-computing",
+        "llms-txt",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "open-data",
+        "timeline"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf eraofai.org. Repo und Story teilen „era“.",
+        "Topics: AI-Begriffe „ai“, „llm“, „mcp“",
+        "Name: AI-Begriffe „ai“",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „ai agent“, „mcp“",
+        "README: 19-mal AI-Begriffe („ai“, „ai agent“, „agent“, „mcp“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50864368",
+        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+        "points": 54,
+        "comments": 14,
+        "created_at": "2026-12-12T10:20:18+00:00"
+      },
+      "repository_url": "https://github.com/treeverse/lakeFS-samples",
+      "project_url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "description": "lakefs-samples repository",
+      "language": "Jupyter Notebook",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf lakefs.io. Repo und Story teilen „lakefs“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 13-mal AI-Begriffe („ai agent“, „langchain“, „llm“, „openai“ …)"
+      ]
+    }
+  ]
+}
