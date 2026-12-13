@@ -201,6 +201,27 @@ def test_other_recompilers_emulators_and_dumps_are_no_game_port(overrides):
     assert exclusion is None or exclusion.kind != "game_port"
 
 
+@pytest.mark.parametrize(
+    "overrides",
+    [
+        {"topics": ("roblox", "roblox-studio")},
+        {"description": "A native Linux Roblox Studio, written in Rust"},
+        {"repo": "alice/roblox-tools"},
+    ],
+)
+def test_excluded_topics_are_excluded(overrides):
+    exclusion = exclusion_of(**overrides)
+
+    assert (exclusion.kind, exclusion.reason) == (
+        "excluded_topic",
+        "Unerwünschtes Thema („roblox“)",
+    )
+
+
+def test_a_readme_that_mentions_roblox_is_no_reason():
+    assert exclusion_of(readme=ENGLISH_README + "\nAlso works with Roblox Studio exports.") is None
+
+
 def test_less_than_14_days_of_development_exclude():
     exclusion = exclusion_of(created_at=NOW - timedelta(days=13), pushed_at=NOW)
 

@@ -8,7 +8,6 @@ from explore_gh.domain.momentum import MomentumCalculator
 from explore_gh.domain.owner import OwnerHistory
 from explore_gh.domain.preferences import (
     ConsoleEmulatorCheck,
-    DislikedTopics,
     PlatformPreference,
 )
 from explore_gh.domain.substance import SubstanceCheck
@@ -25,7 +24,6 @@ class Assessor:
             AiAssistanceDetector(),
             PlatformPreference(),
             ConsoleEmulatorCheck(),
-            DislikedTopics(),
         ]
 
     def assess(self, snapshot: Snapshot) -> Assessment:
