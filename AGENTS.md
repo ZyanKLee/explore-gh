@@ -72,12 +72,13 @@ Awesome-Listen bewusst **nicht** verwenden.
   Nennt ein Projekt auch Linux, entfallen die Abzüge.
 - **Emulatoren und Portierungen für Spielkonsolen** (PlayStation, Nintendo, Xbox,
   Dreamcast, alle Generationen): −50 Punkte.
-- **Unerwünschte Themen**: Roblox −50 Punkte.
+- **Unerwünschte Themen**: Roblox wird ausgeschlossen (bis 13.12.2026: −50 Punkte, das
+  reichte an Tagen mit weniger als 20 Repos nicht).
 - **Ausschlüsse**: Forks, archivierte Repos, Spiegel, Repos ohne eigentlichen Code
   (Linksammlungen, Tutorials, Material zur Vorbereitung auf Bewerbungsgespräche,
   Dotfiles, Prompt-Sammlungen), Köder für Schadsoftware, Anzeichen für Raubkopie
   (freigeschaltete Premium-Funktionen, Konsolen-Jailbreaks, Stream-Add-ons), Ports und
-  Recompiles von Konsolenspielen und Kryptowährungen. Dazu
+  Recompiles von Konsolenspielen, unerwünschte Themen und Kryptowährungen. Dazu
   Kopien: dasselbe Projekt unter mehreren Besitzern (gleicher Name, gleiche
   Beschreibung, gleiche Beschreibung und Topics oder gleiches README). Sind sie fast
   gleichzeitig angelegt, fliegen alle raus. Ist eines

@@ -3,7 +3,6 @@ from builders import make_snapshot
 
 from explore_gh.domain.preferences import (
     ConsoleEmulatorCheck,
-    DislikedTopics,
     PlatformPreference,
 )
 
@@ -56,14 +55,3 @@ class TestConsoleEmulatorCheck:
     @pytest.mark.parametrize("description", ["A terminal emulator", "Remap your Xbox controller"])
     def test_an_emulator_or_a_console_alone_costs_nothing(self, description):
         assert ConsoleEmulatorCheck().signals(make_snapshot(description=description)) == ()
-
-
-class TestDislikedTopics:
-    def test_roblox_costs_50_points(self):
-        (signal,) = DislikedTopics().signals(make_snapshot(topics=("roblox",)))
-
-        assert (signal.kind, signal.weight) == ("disliked_topic", -50)
-        assert signal.reason == "Unerwünschtes Thema: „roblox“"
-
-    def test_other_topics_cost_nothing(self):
-        assert DislikedTopics().signals(make_snapshot()) == ()

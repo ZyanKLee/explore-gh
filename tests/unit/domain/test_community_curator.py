@@ -215,3 +215,9 @@ class TestReview:
         (shown,) = curate(project("a/x")).main
 
         assert not any(reason.startswith("Gegengelesen") for reason in shown.reasons)
+
+
+def test_an_excluded_topic_keeps_a_project_out_of_the_community_lists_too():
+    edition = curate(project("a/x", topics=("roblox",)), project("b/y", language="Go"))
+
+    assert urls(edition.main) == ["https://github.com/b/y"]

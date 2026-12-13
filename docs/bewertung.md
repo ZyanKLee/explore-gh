@@ -18,7 +18,6 @@ Assessor.assess(snapshot) → Assessment
                            AiAssistanceDetector   AI-Mithilfe
                            PlatformPreference     Linux, Windows, Apple
                            ConsoleEmulatorCheck   Emulatoren für Spielkonsolen
-                           DislikedTopics         unerwünschte Themen
                            AiFocusClassifier      AI-Begriffe (Gewicht 0)
   3. Ausschluss prüfen     ExclusionPolicy        erster Treffer gilt
 Danach, über alle Repos des Tages:
@@ -57,6 +56,7 @@ In dieser Reihenfolge. Der erste Treffer bestimmt den Grund.
 | `no_readme` | Es gibt kein README. |
 | `language` | Weder deutsch noch englisch (siehe unten) |
 | `game_port` | Port oder Recompile eines Konsolenspiels (siehe unten) |
+| `excluded_topic` | Unerwünschtes Thema in Name, Beschreibung oder Topics (`EXCLUDED_TOPICS`, zurzeit `roblox`). Ein neues Thema ist eine Zeile. Bis 13.12.2026 kostete es 50 Punkte; das reichte an Tagen mit weniger als 20 Repos nicht, `snapgent-connector` (18.11.) und `rustudio` (4.12.) erschienen. Das README zählt nicht. |
 | `crypto` | Kryptowährungen: `crypto`, `cryptocurrency`, `cryptocurrencies`, `bitcoin`, `ethereum`, `solana`, `web3`, `defi`, `nft`, `blockchain`, `memecoin`, `altcoin`, `stablecoin`, `airdrop`, `trading bot`, `smart contract`, `binance`, `hyperliquid`, `tornado cash`. Nicht `cryptography`, `token` oder `wallet`. |
 | `young` | Weniger als 14 Tage Entwicklung (siehe unten) |
 | `low_momentum` | Weniger als 60 neue Sterne in 14 Tagen |
@@ -359,7 +359,6 @@ Führt zur Abwertung, nie zum Ausschluss.
 | `apple` | nennt macOS oder iOS: `macos`, `mac`, `osx`, `os x`, `ios`, `ipados`, `iphone`, `ipad`, `watchos`, `tvos`, `visionos`, `apple silicon`, `apple`, `icloud` | −10 |
 | `linux` | nennt Linux: `linux`, `wayland`, `gnome`, `kde`, `systemd`, `ubuntu`, `debian`, `fedora`, `archlinux`, `arch linux`, `nixos`, `hyprland` | +20 |
 | `console_emulator` | nennt einen Emulator **und** eine Spielkonsole | −50 |
-| `disliked_topic` | nennt ein unerwünschtes Thema (`DISLIKED_TOPICS`, zurzeit `roblox`) | −50 je Thema |
 
 - **Linux hebt die Abzüge auf.** Ein Projekt für alle drei Plattformen bekommt +20.
   macOS und iOS zusammen geben nur einen Abzug.
@@ -371,7 +370,8 @@ Führt zur Abwertung, nie zum Ausschluss.
   `3ds`, `xbox`, `dreamcast`. Ein Terminal-Emulator oder eine App für den Xbox-Controller
   bekommt keinen Abzug. Portierungen, die nur den Namen des Spiels nennen, fallen durch.
   Sie fängt das Gegenlesen ab (`game_port`, siehe `ausgabe.md`) und nimmt sie ganz heraus.
-- Ein neues unerwünschtes Thema ist eine Zeile in `DISLIKED_TOPICS`.
+- **Unerwünschte Themen** sind seit 13.12.2026 kein Abzug mehr, sondern ein Ausschluss
+  (`excluded_topic`, siehe „Ausschlüsse“).
 - **Schwäche:** Die Programmiersprache (Swift, PowerShell) zählt nicht als Hinweis auf
   die Plattform.
 

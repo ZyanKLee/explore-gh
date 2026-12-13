@@ -1,4 +1,4 @@
-"""The owner's taste: platforms, emulators of game consoles and disliked topics.
+"""The owner's taste: platforms and emulators of game consoles.
 
 All three look at name, description and topics only. A README names every platform it
 installs on and every console a project merely mentions. See docs/bewertung.md.
@@ -90,11 +90,6 @@ CONSOLE_TERMS = TermList(
     ]
 )
 
-# term -> points taken off. A new line here is all a new topic needs.
-DISLIKED_TOPICS = {
-    "roblox": 50.0,
-}
-
 
 def _labels(snapshot: Snapshot) -> str:
     return labels(snapshot.repo.name, snapshot.description, snapshot.topics)
@@ -133,19 +128,4 @@ class ConsoleEmulatorCheck:
                 -CONSOLE_EMULATOR_PENALTY,
                 f"Emulator für Spielkonsolen ({quoted(emulators + consoles)})",
             ),
-        )
-
-
-class DislikedTopics:
-    """One signal per disliked topic the repo names."""
-
-    def __init__(self):
-        self._terms = {topic: TermList([topic]) for topic in DISLIKED_TOPICS}
-
-    def signals(self, snapshot: Snapshot) -> tuple[Signal, ...]:
-        text = _labels(snapshot)
-        return tuple(
-            Signal("disliked_topic", -DISLIKED_TOPICS[topic], f"Unerwünschtes Thema: „{topic}“")
-            for topic, terms in self._terms.items()
-            if terms.find(text)
         )

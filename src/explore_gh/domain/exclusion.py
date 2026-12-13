@@ -109,6 +109,14 @@ DUMP_TERMS = TermList(
 WHOLE_CONSOLE_EMULATOR = TermList(["emulator", "emulation"])
 # In a README "ps1" is mostly a PowerShell script.
 README_CONSOLE_TERMS = CONSOLE_TERMS.without("ps1")
+# Topics the owner does not want to see at all, in name, description or topics. A new
+# topic is a new line. Until 2026-12-13 they cost 50 points, which was not enough on days
+# with fewer than 20 repos: two Roblox repos appeared.
+EXCLUDED_TOPICS = TermList(
+    [
+        "roblox",
+    ]
+)
 CRYPTO_TERMS = TermList(
     [
         "crypto",
@@ -197,6 +205,8 @@ class ExclusionPolicy:
             return Exclusion("Kein README", "no_readme")
         if reason := foreign_language(description, readme or ""):
             return Exclusion(reason, "language")
+        if found := EXCLUDED_TOPICS.distinct(text):
+            return Exclusion(f"Unerwünschtes Thema ({quoted(found)})", "excluded_topic")
         if found := CRYPTO_TERMS.distinct(text):
             return Exclusion(f"Kryptowährungen („{found[0]}“)", "crypto")
         return None
