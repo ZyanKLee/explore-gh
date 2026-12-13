@@ -108,7 +108,12 @@ def test_a_foreign_language_is_excluded():
 
 @pytest.mark.parametrize(
     "overrides",
-    [{"description": "A Bitcoin wallet"}, {"topics": ("web3",)}, {"repo": "alice/nft-tools"}],
+    [
+        {"description": "A Bitcoin wallet"},
+        {"topics": ("web3",)},
+        {"repo": "alice/nft-tools"},
+        {"description": "A Python rewrite of Tornado Cash Classic"},
+    ],
 )
 def test_cryptocurrencies_are_excluded(overrides):
     assert exclusion_of(**overrides).kind == "crypto"
@@ -154,6 +159,46 @@ def test_the_reason_of_piracy_names_the_term():
 )
 def test_jailbreaks_without_a_console_and_paid_plans_are_no_piracy(overrides):
     assert exclusion_of(**overrides) is None
+
+
+@pytest.mark.parametrize(
+    "overrides",
+    [
+        {"description": "Static recompilation of Mario Kart World (Nintendo Switch 2) to PC"},
+        {"description": "Native PC port of Resistance: Fall of Man (PS3)"},
+        {"repo": "alice/gtav-recomp", "description": "GTA V for Xbox 360 on Linux"},
+        {
+            "description": "",
+            "topics": (),
+            "readme": ENGLISH_README + "\n\nYou need your own dump of the Xbox Series game.",
+        },
+    ],
+)
+def test_ports_and_recompiles_of_console_games_are_excluded(overrides):
+    assert exclusion_of(**overrides).kind == "game_port"
+
+
+def test_the_reason_of_a_game_port_names_the_terms():
+    reason = exclusion_of(description="Native PC port of Resistance (PS3)").reason
+
+    assert reason == "Portierung oder Recompile eines Konsolenspiels („pc port“, „ps3“)"
+
+
+@pytest.mark.parametrize(
+    "overrides",
+    [
+        {"description": "Static recompilation of x86 apps to Apple Silicon"},
+        {
+            "description": "An original Xbox emulator",
+            "readme": ENGLISH_README + " Use your own dump.",
+        },
+        {"description": "A heap dump analyzer", "readme": ENGLISH_README + " Run setup.ps1 first."},
+    ],
+)
+def test_other_recompilers_emulators_and_dumps_are_no_game_port(overrides):
+    exclusion = exclusion_of(**overrides)
+
+    assert exclusion is None or exclusion.kind != "game_port"
 
 
 def test_less_than_14_days_of_development_exclude():

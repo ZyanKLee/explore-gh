@@ -155,9 +155,9 @@ Die Seite zeigt sie aufklappbar, daneben die Punkte der Plattform.
 Wie bei der GitHub-Liste (siehe `ausgabe.md`, „Gegenlesen“), mit denselben Kategorien,
 demselben Prompt und denselben festen Sätzen auf der Seite:
 
-- Copilot liest nur die Projekte, die gezeigt würden, höchstens 40 je Ausgabe, in bis zu 5
-  Runden. Was es herausnimmt, macht Platz; das Nachrückende wird in der nächsten Runde
-  gelesen.
+- Copilot liest nur die Projekte, die gezeigt würden, höchstens 40 je Ausgabe, in bis zu
+  10 Runden. Was es herausnimmt, macht Platz; das Nachrückende wird in der nächsten Runde
+  gelesen. Sind die Runden aufgebraucht, erscheint nur, was gelesen wurde.
 - Es kann ein Projekt herausnehmen oder aus der Hauptliste in die AI-Sektion verschieben,
   nie umgekehrt. Den Rang bestimmen weiter die Punkte der Plattform.
 - **Was es sieht:** je Projekt die Adresse des Repos, den Titel der Story, Beschreibung,

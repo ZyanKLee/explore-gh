@@ -41,6 +41,7 @@ class CollectCommunityEdition:
         limit: int | None = None,
         withdrawals: Sequence[Withdrawal] = (),
         reviewer: CommunityReviewer | None = None,
+        max_review_rounds: int = MAX_REVIEW_ROUNDS,
     ):
         self._platform = platform
         self._stories = story_source
@@ -50,6 +51,7 @@ class CollectCommunityEdition:
         self._limit = limit
         self._withdrawals = withdrawals
         self._reviewer = reviewer
+        self._max_review_rounds = max_review_rounds
 
     def run(self) -> CommunityEdition:
         """The edition of today, or of this week's Monday for a weekly list.
@@ -76,8 +78,12 @@ class CollectCommunityEdition:
                 candidates.append(project)
 
         past = self._editions.since(today - timedelta(days=COOLDOWN_DAYS))
-        reviews = self._review(today, candidates, past) if self._reviewer else {}
-        edition = self._curate(today, candidates, past, reviews)
+        reviews: dict[str, Review] = {}
+        read_only: set[str] | None = None
+        if self._reviewer:
+            reviews, read_only = self._review(today, candidates, past)
+        shown_from = [c for c in candidates if read_only is None or c.key in read_only]
+        edition = self._curate(today, shown_from, past, reviews)
         try:
             self._editions.save(edition)
         except AlreadyPublished:
@@ -96,15 +102,17 @@ class CollectCommunityEdition:
             self._platform, day, candidates, past, self._withdrawals, reviews
         )
 
-    def _review(self, day, candidates, past) -> dict[str, Review]:
+    def _review(self, day, candidates, past) -> tuple[dict[str, Review], set[str] | None]:
         """Lets the reviewer read the projects that would be shown, and only those.
 
         A project it takes out makes room for the next one, read in the next round. Without
-        an answer the edition appears without review: better than no edition.
+        an answer the edition appears without review: better than no edition. If the rounds
+        run out, the second value names the projects read: only they may appear.
         """
         asked: set[str] = set()
         found: dict[str, Review] = {}
-        for _ in range(MAX_REVIEW_ROUNDS):
+        read_only: set[str] | None = None
+        for _ in range(self._max_review_rounds):
             edition = self._curate(day, candidates, past, found)
             pending = [p for p in edition.main + edition.ai if p.key not in asked]
             if not pending:
@@ -129,6 +137,16 @@ class CollectCommunityEdition:
                         "%s: %s in die AI-Sektion verschoben: %s",
                         REVIEWER_NAME, project.repository_url, review.reason,
                     )  # fmt: skip
+        else:  # the rounds ran out: what moved up last was never read
+            edition = self._curate(day, candidates, past, found)
+            if unread := [
+                p.repository_url for p in edition.main + edition.ai if p.key not in asked
+            ]:
+                read_only = asked
+                log.warning(
+                    "Gegenlesen: Runden aufgebraucht, %d Projekte nicht gelesen und weggelassen: %s",
+                    len(unread), ", ".join(unread),
+                )  # fmt: skip
         if found:
             log.info("%s-Gegenlesen: %d gelesen", self._platform.name, len(found))
-        return found
+        return found, read_only
