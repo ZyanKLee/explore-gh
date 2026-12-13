@@ -9,7 +9,7 @@ from collections.abc import Sequence
 from explore_gh.domain.language import foreign_language
 from explore_gh.domain.model import GROWTH_WINDOW_DAYS, Exclusion, Snapshot
 from explore_gh.domain.preferences import CONSOLE_TERMS
-from explore_gh.domain.text import TermList, labels, number
+from explore_gh.domain.text import TermList, labels, number, quoted
 
 MIN_STARS_GAINED = 60
 # Between the creation of the repo and its last push, both as GitHub recorded them.
@@ -76,6 +76,39 @@ PIRACY_TERMS = TermList(
 # A jailbreak counts only together with a game console, and only in the labels: jailbreaks
 # of phones are no piracy, and a README may just mention the scene.
 JAILBREAK_TERMS = TermList(["jailbreak", "jailbroken"])
+# Ports and recompiles of console games (since 2026-12-13). Until then only the review
+# caught them, 16 to 28 a day; the ones that moved up after the last round appeared unread.
+PORT_TERMS = TermList(
+    [
+        "recomp",
+        "recompilation",
+        "recompiled",
+        "static recompilation",
+        "decompilation",
+        "decompiled",
+        "decomp",
+        "native port",
+        "pc port",
+        "unofficial port",
+    ]
+)
+DUMP_TERMS = TermList(
+    [
+        "your own dump",
+        "own dump",
+        "your dump",
+        "game dump",
+        "bring your own rom",
+        "your own rom",
+        "your own copy of the game",
+        "prod keys",
+        "title keys",
+    ]
+)
+# A whole console's emulator keeps its penalty in preferences.py instead.
+WHOLE_CONSOLE_EMULATOR = TermList(["emulator", "emulation"])
+# In a README "ps1" is mostly a PowerShell script.
+README_CONSOLE_TERMS = CONSOLE_TERMS.without("ps1")
 CRYPTO_TERMS = TermList(
     [
         "crypto",
@@ -96,6 +129,7 @@ CRYPTO_TERMS = TermList(
         "smart contract",
         "binance",
         "hyperliquid",
+        "tornado cash",
     ]
 )
 
@@ -155,6 +189,10 @@ class ExclusionPolicy:
             return _piracy(found[0])
         if (found := JAILBREAK_TERMS.distinct(text)) and (consoles := CONSOLE_TERMS.distinct(text)):
             return _piracy(f"{consoles[0]} {found[0]}")
+        if found := _game_port(text, readme or ""):
+            return Exclusion(
+                f"Portierung oder Recompile eines Konsolenspiels ({quoted(found)})", "game_port"
+            )
         if readme is not None and not readme.strip():
             return Exclusion("Kein README", "no_readme")
         if reason := foreign_language(description, readme or ""):
@@ -166,3 +204,17 @@ class ExclusionPolicy:
 
 def _piracy(term: str) -> Exclusion:
     return Exclusion(f"Anzeichen für Raubkopie oder Umgehung von Kopierschutz („{term}“)", "piracy")
+
+
+def _game_port(labels_text: str, readme: str) -> list[str]:
+    """A port term in the labels, or a dump in labels or README without an emulator in the
+    labels, together with a console anywhere. Empty: no game port."""
+    consoles = CONSOLE_TERMS.distinct(labels_text) or README_CONSOLE_TERMS.distinct(readme)
+    if not consoles:
+        return []
+    if ports := PORT_TERMS.distinct(labels_text):
+        return [ports[0], consoles[0]]
+    dumps = DUMP_TERMS.distinct(labels_text + " . " + readme)
+    if dumps and not WHOLE_CONSOLE_EMULATOR.distinct(labels_text):
+        return [dumps[0], consoles[0]]
+    return []

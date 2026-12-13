@@ -106,7 +106,7 @@ def test_a_withdrawn_project_is_left_out():
 
 
 class TestReview:
-    def collect(self, reviewer, *names, platform=HN):
+    def collect(self, reviewer, *names, platform=HN, **options):
         stories = [make_story(str(i), platform, points=500 - i) for i in range(len(names))]
         projects = {  # four per language: the variety rule lets 20 through
             str(i): replace(project_for(story, name), language=f"Lang{i // 4}")
@@ -119,7 +119,19 @@ class TestReview:
             InMemoryEditionStore(),
             FixedClock(),
             reviewer=reviewer,
+            **options,
         ).run()
+
+    def test_when_the_rounds_run_out_only_what_was_read_appears(self):
+        names = [f"o{i}/r" for i in range(21)]
+        reviewer = FakeReviewer({"https://github.com/o0/r": "game_port"})
+
+        edition = self.collect(reviewer, *names, max_review_rounds=1)
+
+        assert len(reviewer.rounds) == 1
+        urls = [p.repository_url for p in edition.main]
+        assert "https://github.com/o20/r" not in urls  # moved up, but never read
+        assert len(urls) == 19
 
     def test_only_the_projects_that_would_be_shown_are_read(self):
         reviewer = FakeReviewer()

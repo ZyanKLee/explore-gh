@@ -25,7 +25,7 @@ from explore_gh.domain.review import REVIEWER_NAME, Review, reviewed
 from explore_gh.domain.withdrawal import Withdrawal, withdrawn
 
 # Each round reads what moved up for the repos the round before took out.
-MAX_REVIEW_ROUNDS = 5
+MAX_REVIEW_ROUNDS = 10
 
 log = logging.getLogger(__name__)
 
@@ -42,6 +42,7 @@ class PublishEdition:
         ignore_cooldown: bool = False,
         allow_incomplete: bool = False,
         withdrawals: Sequence[Withdrawal] = (),
+        max_review_rounds: int = MAX_REVIEW_ROUNDS,
     ):
         self._snapshots = snapshot_store
         self._status = status_store
@@ -52,6 +53,7 @@ class PublishEdition:
         self._ignore_cooldown = ignore_cooldown
         self._allow_incomplete = allow_incomplete
         self._withdrawals = withdrawals
+        self._max_review_rounds = max_review_rounds
         self._curator = EditionCurator()
 
     def run(self, day: date) -> Edition:
@@ -74,9 +76,11 @@ class PublishEdition:
             else self._editions.since(day - timedelta(days=COOLDOWN_DAYS))
         )
         reviews: dict[RepoId, Review] = {}
+        read_only: set[RepoId] | None = None
         if self._reviewer is not None:
-            assessments, reviews = self._review(day, assessments, past)
-        edition = self._curator.curate(day, assessments, past)
+            assessments, reviews, read_only = self._review(day, assessments, past)
+        shown_from = [a for a in assessments if read_only is None or a.repo in read_only]
+        edition = self._curator.curate(day, shown_from, past)
 
         ranks = edition.ranks()
         records = [
@@ -95,16 +99,19 @@ class PublishEdition:
 
     def _review(
         self, day: date, assessments: list[Assessment], past: Sequence[Edition]
-    ) -> tuple[list[Assessment], dict[RepoId, Review]]:
+    ) -> tuple[list[Assessment], dict[RepoId, Review], set[RepoId] | None]:
         """Lets the reviewer read the repos that would be shown, and only those.
 
         A repo it takes out makes room for the next one, which is read in the next round.
         Without an answer the Edition appears without review: better than no Edition.
+        If the rounds run out, the third value names the repos read: only they may appear.
+        Otherwise it is None.
         """
         asked: set[RepoId] = set()
         found: dict[RepoId, Review] = {}
         moved = removed = 0
-        for _ in range(MAX_REVIEW_ROUNDS):
+        read_only: set[RepoId] | None = None
+        for _ in range(self._max_review_rounds):
             shown = set(self._curator.curate(day, assessments, past).ranks())
             pending = [a.snapshot for a in assessments if a.repo in shown - asked]
             if not pending:
@@ -133,12 +140,20 @@ class PublishEdition:
                         REVIEWER_NAME, now.repo, reviews[now.repo].reason,
                     )  # fmt: skip
             assessments = after
+        else:  # the rounds ran out: what moved up last was never read
+            shown = set(self._curator.curate(day, assessments, past).ranks())
+            if unread := shown - asked:
+                read_only = asked
+                log.warning(
+                    "Gegenlesen: Runden aufgebraucht, %d Repos nicht gelesen und weggelassen: %s",
+                    len(unread), ", ".join(sorted(map(str, unread))),
+                )  # fmt: skip
         if found:
             log.info(
                 "Gegenlesen: %d gelesen, %d in die AI-Sektion verschoben, %d herausgenommen",
                 len(found), moved, removed,
             )  # fmt: skip
-        return assessments, found
+        return assessments, found, read_only
 
     def _refuse_incomplete_collection(self, day: date) -> None:
         status = self._status.load(day)

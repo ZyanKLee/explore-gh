@@ -71,9 +71,8 @@ auf HN: …“), in den Foren ebenso jede weitere Diskussion; aufklappbar die Be
 geht es in der Diskussion um ein anderes Thema, und das Projekt wird nur erwähnt. Die Liste
 soll sich auf das Projekt richten.
 
-**Zurückgezogen** (`data/withdrawn.json`, siehe `ausgabe.md`): Name oder Titel ohne Link,
-darunter rot „Zurückgezogen am 20.11.2026: …“; kein Link zu Homepage oder Projektseite.
-Im Feed nur Name und Vermerk.
+**Zurückgezogen** (`data/withdrawn.json`, siehe `ausgabe.md`): Das Repo fehlt auf Seite
+und Feed ganz, ohne Hinweis; die Einträge darunter rücken auf.
 
 ## Texte und Zahlen
 

@@ -76,8 +76,8 @@ Awesome-Listen bewusst **nicht** verwenden.
 - **Ausschlüsse**: Forks, archivierte Repos, Spiegel, Repos ohne eigentlichen Code
   (Linksammlungen, Tutorials, Material zur Vorbereitung auf Bewerbungsgespräche,
   Dotfiles, Prompt-Sammlungen), Köder für Schadsoftware, Anzeichen für Raubkopie
-  (freigeschaltete Premium-Funktionen, Konsolen-Jailbreaks, Stream-Add-ons) und
-  Kryptowährungen. Dazu
+  (freigeschaltete Premium-Funktionen, Konsolen-Jailbreaks, Stream-Add-ons), Ports und
+  Recompiles von Konsolenspielen und Kryptowährungen. Dazu
   Kopien: dasselbe Projekt unter mehreren Besitzern (gleicher Name, gleiche
   Beschreibung, gleiche Beschreibung und Topics oder gleiches README). Sind sie fast
   gleichzeitig angelegt, fliegen alle raus. Ist eines
@@ -119,11 +119,13 @@ Awesome-Listen bewusst **nicht** verwenden.
   („nur ein Player“, „bring your own dump“) zählen nicht, der Zweck entscheidet. Und sie
   kann ein Repo mit AI als Thema aus der Hauptliste in die AI-Sektion verschieben, nie
   umgekehrt. Den Rang bestimmt sie nicht. Im Zweifel bleibt alles, wie die Regeln es
-  sagen. Fällt Copilot aus, erscheint die Ausgabe ohne Gegenlesen. GitHub Models ist seit
+  sagen. Fällt Copilot aus, erscheint die Ausgabe ohne Gegenlesen. Reichen die Runden
+  nicht, erscheint nur, was Copilot gelesen hat. GitHub Models ist seit
   dem 30.07.2026 eingestellt und keine Alternative.
 - **Zurückziehen**: Ausgaben bleiben unveränderlich. Ein Repo, das nicht hätte
-  erscheinen dürfen, trägt der Inhaber in `data/withdrawn.json` ein. Die Seite zeigt es
-  dann ohne Link und mit Begründung, neue Ausgaben nie wieder.
+  erscheinen dürfen, trägt der Inhaber in `data/withdrawn.json` ein. Die Seite lässt es
+  dann ohne Hinweis weg, die Einträge darunter rücken auf, neue Ausgaben zeigen es nie
+  wieder.
 - **Kein Feedback- oder Personalisierungsmechanismus**, um Interessensblasen zu vermeiden.
 
 ## Domain-Driven Design
@@ -169,7 +171,7 @@ Code und Bezeichner sind auf Englisch, das Glossar verbindet sie mit den deutsch
 | AI-Thema | `AiFocus` | Repo existiert für den Einsatz von AI und kommt in die AI-Sektion |
 | AI-Mithilfe | `AiAssistance` | Hinweise auf AI-geschriebenen Code, führt nur zur Abwertung |
 | Ausschluss | `Exclusion` | Grund, ein Repo ganz zu entfernen |
-| Rückzug | `Withdrawal`, `withdrawn` | Vom Inhaber nach der Veröffentlichung zurückgenommenes Repo: auf der Seite ohne Link, in neuen Ausgaben ausgeschlossen |
+| Rückzug | `Withdrawal`, `withdrawn` | Vom Inhaber nach der Veröffentlichung zurückgenommenes Repo: verschwindet ohne Hinweis von der Seite, in neuen Ausgaben ausgeschlossen |
 | Kopie | `CopyCheck` | Dasselbe Projekt unter mehreren Besitzern, erkannt an Name, Beschreibung, Topics oder README. Braucht alle Repos eines Tages, nicht nur eine Momentaufnahme. |
 | Substanz | `SubstanceCheck` | Hinweise auf echte Arbeit und echtes Interesse: Team, Kontinuität, Issues. Dazu die Gegenprobe zu gekauften Sternen. |
 | Vorgeschichte des Besitzers | `OwnerHistory` | Alter des Besitzerkontos und Mitwirkung an anderen Projekten. Wertet auf, fehlt bei Wegwerfkonten. |

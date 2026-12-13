@@ -56,12 +56,35 @@ In dieser Reihenfolge. Der erste Treffer bestimmt den Grund.
 | `piracy` | Anzeichen für Raubkopie oder Umgehung von Kopierschutz, in Name, Beschreibung, Topics oder README: `pro unlocked`, `premium unlocked`, `premium features unlocked`, `unlocked premium`, `unlock premium`, `goldhen`, `cloudstream extension`, `stremio add-on`, `stremio addon`, `fake psn`. Dazu `jailbreak` oder `jailbroken` zusammen mit einer Spielkonsole, nur in Name, Beschreibung und Topics (siehe unten). |
 | `no_readme` | Es gibt kein README. |
 | `language` | Weder deutsch noch englisch (siehe unten) |
-| `crypto` | Kryptowährungen: `crypto`, `cryptocurrency`, `cryptocurrencies`, `bitcoin`, `ethereum`, `solana`, `web3`, `defi`, `nft`, `blockchain`, `memecoin`, `altcoin`, `stablecoin`, `airdrop`, `trading bot`, `smart contract`, `binance`, `hyperliquid`. Nicht `cryptography`, `token` oder `wallet`. |
+| `game_port` | Port oder Recompile eines Konsolenspiels (siehe unten) |
+| `crypto` | Kryptowährungen: `crypto`, `cryptocurrency`, `cryptocurrencies`, `bitcoin`, `ethereum`, `solana`, `web3`, `defi`, `nft`, `blockchain`, `memecoin`, `altcoin`, `stablecoin`, `airdrop`, `trading bot`, `smart contract`, `binance`, `hyperliquid`, `tornado cash`. Nicht `cryptography`, `token` oder `wallet`. |
 | `young` | Weniger als 14 Tage Entwicklung (siehe unten) |
 | `low_momentum` | Weniger als 60 neue Sterne in 14 Tagen |
 | `copy` | Kopie eines Repos eines anderen Besitzers (siehe unten) |
 | `review` | Vom Gegenlesen herausgenommen (siehe `ausgabe.md`) |
 | `withdrawn` | Vom Inhaber zurückgezogen, steht in `data/withdrawn.json` (siehe `ausgabe.md`) |
+
+### Ports und Recompiles (`game_port`, seit 13.12.2026)
+
+Bis dahin erkannte sie nur das Gegenlesen. Copilot nahm täglich 16 bis 28 heraus, und was
+nach der letzten Runde nachrückte, erschien ungelesen (siehe `ausgabe.md`). Die Regel
+nimmt sie vorher heraus und lässt Copilot Runden für anderes.
+
+- **Port-Begriff** in Name, Beschreibung oder Topics: `recomp`, `recompilation`,
+  `recompiled`, `static recompilation`, `decompilation`, `decompiled`, `decomp`,
+  `native port`, `pc port`, `unofficial port`; **oder ein Dump** in Name, Beschreibung,
+  Topics oder README: `your own dump`, `own dump`, `your dump`, `game dump`,
+  `bring your own rom`, `your own rom`, `your own copy of the game`, `prod keys`,
+  `title keys`, dann aber nur ohne `emulator`/`emulation` in Name, Beschreibung und Topics.
+- **Und** eine Spielkonsole (Liste wie bei `console_emulator`) in Name, Beschreibung,
+  Topics oder README. Im README zählt `ps1` nicht: Dort ist es meist ein PowerShell-Skript.
+- **Emulatoren ganzer Konsolen** bleiben bei ihrem Abzug von 50 Punkten.
+- **Wirkung:** Unter den 1230 Einträgen aller Listen vom 13.11. bis 13.12.2026 träfe die
+  Regel 38. Bis auf `4lwayz/portwatch-vi` (ein Tracker, ob GTA VI schon auf dem PC läuft)
+  sind alle Ports oder Recompiles. Ports von PC-Spielen (`ttom795/Oblivion_Android`)
+  erkennt sie nicht; die bleiben dem Gegenlesen. In der Beispielsammlung schließt sie 7
+  von 102 Repos aus. 6 davon hatte der Inhaber am 12.11.2026 noch mit „ok“ beurteilt, vor
+  seiner Entscheidung vom 18.11.2026, Spiele-Ports nicht mehr zu zeigen.
 
 ### Raubkopie (`piracy`, seit 20.11.2026)
 

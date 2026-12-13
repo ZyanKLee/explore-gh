@@ -21,11 +21,14 @@ class TermList:
     """
 
     def __init__(self, terms: Iterable[str], unless_in: Iterable[str] = ()):
+        self._terms = list(terms)
+        self._unless_in_phrases = list(unless_in)
         self._unless_in = [
-            re.compile(rf"(?<![a-z0-9]){_spaced(phrase)}s?(?![a-z0-9])") for phrase in unless_in
+            re.compile(rf"(?<![a-z0-9]){_spaced(phrase)}s?(?![a-z0-9])")
+            for phrase in self._unless_in_phrases
         ]
         # longer terms first, so that "ai agent" is found before "ai"
-        ordered = sorted(set(terms), key=lambda term: (-len(term), term))
+        ordered = sorted(set(self._terms), key=lambda term: (-len(term), term))
         alternatives = "|".join(_spaced(term) for term in ordered)
         self._pattern = re.compile(rf"(?<![a-z0-9])({alternatives})s?(?![a-z0-9])")
 
@@ -38,6 +41,10 @@ class TermList:
 
     def distinct(self, text: str) -> list[str]:
         return list(dict.fromkeys(self.find(text)))
+
+    def without(self, *terms: str) -> "TermList":
+        """The same list without these terms."""
+        return TermList([t for t in self._terms if t not in terms], self._unless_in_phrases)
 
 
 def _spaced(term: str) -> str:

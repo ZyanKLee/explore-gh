@@ -163,6 +163,32 @@ class TestReview:
         assert names(edition.main) == ["a/x"]
         assert reviewed_entries(edition) == (0, 1)
 
+    def test_when_the_rounds_run_out_only_what_was_read_appears(self, caplog):
+        snapshots = [repo(f"o{i}/r", gained=1000 - i, primary_language=f"L{i}") for i in range(21)]
+        world = World(*snapshots)
+        reviewer = FakeReviewer({"o0/r": "game_port"})
+
+        with caplog.at_level(logging.INFO):
+            edition = world.publish(reviewer=reviewer, max_review_rounds=1)
+
+        assert reviewer.rounds == [[f"o{i}/r" for i in range(20)]]
+        assert "o20/r" not in names(edition.main)  # moved up, but never read
+        assert len(edition.main) == 19
+        assert "1 Repos nicht gelesen und weggelassen" in caplog.text
+
+    def test_ten_rounds_by_default(self):
+        snapshots = [repo(f"o{i}/r", gained=1000 - i, primary_language=f"L{i}") for i in range(31)]
+        # every round takes out the one that moved up: a chain of ten
+        taken_out = {f"o{i}/r": "game_port" for i in [0, *range(20, 29)]}
+        reviewer = FakeReviewer(taken_out)
+
+        edition = World(*snapshots).publish(reviewer=reviewer)
+
+        assert len(reviewer.rounds) == 10
+        assert reviewer.rounds[-1] == ["o28/r"]
+        assert "o29/r" not in names(edition.main)
+        assert len(edition.main) == 19
+
     def test_a_repo_the_reviewer_says_nothing_about_stays_unread(self):
         world = World(repo("a/x"))
 

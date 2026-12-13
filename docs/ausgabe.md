@@ -97,13 +97,18 @@ AI-Sektion verschieben, nie umgekehrt.
 
 Die genauen Texte stehen in `domain/review.py` (`REVIEW_CATEGORIES`, `REVIEW_GUIDE`).
 
-**Ablauf in Runden** (höchstens 5, `MAX_REVIEW_ROUNDS`):
+**Ablauf in Runden** (höchstens 10, `MAX_REVIEW_ROUNDS`; bis 13.12.2026: 5):
 
 1. Der Kurator wählt wie immer aus, höchstens 40 Repos.
 2. Der Reviewer liest die davon, die er noch nicht gelesen hat. Er bekommt **nur diese**,
    nie die ganze Sammlung.
 3. Nimmt er eines heraus oder verschiebt er eines, rückt ein anderes nach. Das wird in der
    nächsten Runde gelesen.
+4. **Sind die Runden aufgebraucht, erscheint nur, was gelesen wurde** (seit 13.12.2026).
+   Die Ausgabe ist dann kürzer; das Protokoll nennt die weggelassenen Repos. Zuvor
+   erschien, was nach der letzten Runde nachgerückt war, ungelesen: vom 16.11. bis
+   13.12.2026 an 15 Tagen 37 Repos, fast alle Spiele-Ports. Copilot nahm damals täglich
+   16 bis 28 Ports heraus, und jeder Platz ging an den nächsten.
 
 **Folgen:**
 
@@ -175,13 +180,23 @@ er es von Hand in `data/withdrawn.json` ein:
 }
 ```
 
-- **Auf der Seite** behält das Repo seinen Platz in den alten Ausgaben, aber ohne Link
-  zum Repo und zur Homepage oder Projektseite. Statt dessen steht dort „Zurückgezogen am
-  20.11.2026: …“. Ebenso in den Feeds. Das gilt für alle Listen, auch HN und Foren.
+- **Auf der Seite** verschwindet das Repo aus allen Ausgaben und Feeds, ohne Hinweis. Die
+  Einträge darunter rücken auf. Das gilt für alle Listen, auch HN und Foren. Die
+  gespeicherten Ausgaben bleiben unverändert; nur die Seite lässt das Repo weg. Bis
+  13.12.2026 stand es noch mit dem Vermerk „Zurückgezogen am …“ und ohne Link da; das
+  lenkte mehr Aufmerksamkeit darauf als nötig. Der Grund steht nur noch in
+  `data/withdrawn.json`.
 - **Neue Ausgaben** zeigen das Repo nie wieder (Ausschluss `withdrawn`), auch nicht nach
   Ablauf der Sperre und auch nicht in den HN- und Foren-Listen.
 - Groß- und Kleinschreibung und ein Schrägstrich am Ende der Adresse zählen nicht.
 - Eine Änderung der Datei baut die Website neu (`site.yml`).
+- **Zweite Durchsicht** am 13.12.2026: alle 1230 Einträge aller Listen, diesmal mit dem
+  ganzen README. Zurückgezogen wurden 47 Ports und Recompiles fremder Spiele samt
+  Werkzeugen nur dafür, zwei Angriffswerkzeuge (`LoaderVille`, `nukerat`), `Graft`
+  (Tweaks für entschlüsselte iOS-Apps), `IPVIO-Stream` (IPTV für Xtream- und
+  Stalker-Portale), `LarpCode` und `suno2api-go` (umgehen Grenzen von AI-Diensten),
+  `Wupp` (öffnet WhatsApp-Einmalansichten), `tornadocash-redux` (Krypto-Mixer),
+  `borland-reborn` (zurückgewonnener Quellcode fremder Programme) und `VIctory-xmem`.
 - **Anlass:** Die Durchsicht aller 408 Einträge vom 13. bis 20.11.2026 nach deutschem
   Recht. Zurückgezogen wurden die vier eindeutigen Fälle: `Elvlin/exvius-offline`
   (verteilt Spieldaten, §§ 16, 19a, 106 UrhG), `sherazi5110/stream-goat` (Player für
