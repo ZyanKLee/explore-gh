@@ -254,12 +254,23 @@ class TestCommunityLists:
         assert re.search(r'aria-current="page">Trending auf GitHub', page("archiv/index.html"))
 
 
-def test_a_withdrawn_repo_keeps_its_place_but_loses_its_links(site):
+def test_a_withdrawn_repo_disappears_and_the_others_move_up(site):
     write_edition(
         site.data,
-        edition_json(main=[entry_json("alice/tiny-editor", homepage="https://x.example")]),
+        edition_json(
+            main=[
+                entry_json("alice/tiny-editor", rank=1, homepage="https://x.example"),
+                entry_json("bob/other-tool", rank=2),
+            ]
+        ),
     )
-    write_community_edition(site.data, "hn", community_edition_json())
+    write_community_edition(
+        site.data,
+        "hn",
+        community_edition_json(
+            projects=[project_json(), project_json("Other", "https://github.com/bob/other-tool")]
+        ),
+    )
     write_json(
         site.data / "withdrawn.json",
         {
@@ -275,16 +286,13 @@ def test_a_withdrawn_repo_keeps_its_place_but_loses_its_links(site):
     )
     page = site()
 
-    for path, name in [
-        ("index.html", "tiny-editor"),
-        ("feed.xml", "tiny-editor"),
-        ("hn/index.html", "tiny-editor"),
-        ("hn/feed.xml", "tiny-editor"),
-    ]:
+    for path in ("index.html", "feed.xml", "hn/index.html", "hn/feed.xml"):
         html = page(path)
-        assert name in html, path
-        assert 'href="https://github.com/alice/tiny-editor' not in html, path
-        assert "Zurückgezogen am 21.11.2026: Verteilt fremde Spieldaten" in html, path
+        assert "tiny-editor" not in html, path
+        assert "Zurückgezogen" not in html and "Spieldaten" not in html, path
+        assert "other-tool" in html, path
+    for path in ("index.html", "hn/index.html"):
+        assert "Warum Platz 1?" in page(path) and "Warum Platz 2?" not in page(path), path
     assert "x.example" not in page("index.html")
 
 

@@ -123,8 +123,9 @@ Awesome-Listen bewusst **nicht** verwenden.
   nicht, erscheint nur, was Copilot gelesen hat. GitHub Models ist seit
   dem 30.07.2026 eingestellt und keine Alternative.
 - **Zurückziehen**: Ausgaben bleiben unveränderlich. Ein Repo, das nicht hätte
-  erscheinen dürfen, trägt der Inhaber in `data/withdrawn.json` ein. Die Seite zeigt es
-  dann ohne Link und mit Begründung, neue Ausgaben nie wieder.
+  erscheinen dürfen, trägt der Inhaber in `data/withdrawn.json` ein. Die Seite lässt es
+  dann ohne Hinweis weg, die Einträge darunter rücken auf, neue Ausgaben zeigen es nie
+  wieder.
 - **Kein Feedback- oder Personalisierungsmechanismus**, um Interessensblasen zu vermeiden.
 
 ## Domain-Driven Design
@@ -170,7 +171,7 @@ Code und Bezeichner sind auf Englisch, das Glossar verbindet sie mit den deutsch
 | AI-Thema | `AiFocus` | Repo existiert für den Einsatz von AI und kommt in die AI-Sektion |
 | AI-Mithilfe | `AiAssistance` | Hinweise auf AI-geschriebenen Code, führt nur zur Abwertung |
 | Ausschluss | `Exclusion` | Grund, ein Repo ganz zu entfernen |
-| Rückzug | `Withdrawal`, `withdrawn` | Vom Inhaber nach der Veröffentlichung zurückgenommenes Repo: auf der Seite ohne Link, in neuen Ausgaben ausgeschlossen |
+| Rückzug | `Withdrawal`, `withdrawn` | Vom Inhaber nach der Veröffentlichung zurückgenommenes Repo: verschwindet ohne Hinweis von der Seite, in neuen Ausgaben ausgeschlossen |
 | Kopie | `CopyCheck` | Dasselbe Projekt unter mehreren Besitzern, erkannt an Name, Beschreibung, Topics oder README. Braucht alle Repos eines Tages, nicht nur eine Momentaufnahme. |
 | Substanz | `SubstanceCheck` | Hinweise auf echte Arbeit und echtes Interesse: Team, Kontinuität, Issues. Dazu die Gegenprobe zu gekauften Sternen. |
 | Vorgeschichte des Besitzers | `OwnerHistory` | Alter des Besitzerkontos und Mitwirkung an anderen Projekten. Wertet auf, fehlt bei Wegwerfkonten. |

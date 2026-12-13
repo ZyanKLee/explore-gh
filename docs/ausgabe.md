@@ -180,9 +180,12 @@ er es von Hand in `data/withdrawn.json` ein:
 }
 ```
 
-- **Auf der Seite** behält das Repo seinen Platz in den alten Ausgaben, aber ohne Link
-  zum Repo und zur Homepage oder Projektseite. Statt dessen steht dort „Zurückgezogen am
-  20.11.2026: …“. Ebenso in den Feeds. Das gilt für alle Listen, auch HN und Foren.
+- **Auf der Seite** verschwindet das Repo aus allen Ausgaben und Feeds, ohne Hinweis. Die
+  Einträge darunter rücken auf. Das gilt für alle Listen, auch HN und Foren. Die
+  gespeicherten Ausgaben bleiben unverändert; nur die Seite lässt das Repo weg. Bis
+  13.12.2026 stand es noch mit dem Vermerk „Zurückgezogen am …“ und ohne Link da; das
+  lenkte mehr Aufmerksamkeit darauf als nötig. Der Grund steht nur noch in
+  `data/withdrawn.json`.
 - **Neue Ausgaben** zeigen das Repo nie wieder (Ausschluss `withdrawn`), auch nicht nach
   Ablauf der Sperre und auch nicht in den HN- und Foren-Listen.
 - Groß- und Kleinschreibung und ein Schrägstrich am Ende der Adresse zählen nicht.
