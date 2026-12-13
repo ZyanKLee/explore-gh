@@ -161,7 +161,8 @@ demselben Prompt und denselben festen Sätzen auf der Seite:
 - Es kann ein Projekt herausnehmen oder aus der Hauptliste in die AI-Sektion verschieben,
   nie umgekehrt. Den Rang bestimmen weiter die Punkte der Plattform.
 - **Was es sieht:** je Projekt die Adresse des Repos, den Titel der Story, Beschreibung,
-  Topics, Sprache, Lizenz und die ersten 3000 Zeichen des README. Sterne und Alter
+  Topics, Sprache, Lizenz, die ersten 3000 Zeichen des README und die Hinweise aus dem Rest
+  (`readme_hints`, siehe `ausgabe.md`). Sterne und Alter
   fehlen, weil nicht jede Forge sie liefert. Der Prompt sagt, dass auch der Titel der
   Story von Fremden stammt.
 - **Fällt Copilot aus**, erscheint die Ausgabe ohne Gegenlesen. Das Protokoll des Laufs

@@ -10,6 +10,7 @@ import dataclasses
 from dataclasses import dataclass
 
 from explore_gh.domain.model import Assessment, Exclusion, Section, Signal
+from explore_gh.domain.text import TermList
 
 REVIEWER_NAME = "Copilot"
 AI_FOCUS_CATEGORY = "ai_focus"
@@ -92,6 +93,38 @@ REVIEW_GUIDE: dict[str, str] = {
         "Testwerkzeuge für eigene oder beauftragte Systeme, Scraper ohne solche Umgehung."
     ),
 }
+
+
+# Words that make a line of the README worth showing to the reviewer, wherever it stands.
+# The reviewer reads only the start of a README; what a repo is for may come much later:
+# lobomfz/VIctory-xmem named the Xbox at character 5506 and the licence bypass at 53898.
+HINT_TERMS = TermList(
+    [
+        "xbox", "playstation", "ps3", "ps4", "ps5", "psp", "nintendo", "switch 2",
+        "switch game", "wii", "3ds", "console", "dump", "rom", "emulator", "emulation",
+        "recompilation", "recompiled", "decompilation", "decompiled", "game files",
+        "prod keys", "title keys", "licence query", "license query", "licence check",
+        "license check", "license verification", "as owned", "activation", "crack",
+        "cracked", "keygen", "jailbreak", "jailbroken", "drm", "widevine", "playready",
+        "fairplay", "premium", "unlocked", "bypass", "captcha", "turnstile", "cheat",
+        "piracy", "pirated",
+    ]
+)  # fmt: skip
+MAX_HINTS = 12
+MAX_HINT_CHARS = 300
+
+
+def readme_hints(readme: str, after: int) -> list[str]:
+    """Lines past the first `after` characters that name one of HINT_TERMS: few, short,
+    each once."""
+    hints: list[str] = []
+    for line in readme[after:].splitlines():
+        line = " ".join(line.split())[:MAX_HINT_CHARS]
+        if line and line not in hints and HINT_TERMS.find(line):
+            hints.append(line)
+            if len(hints) == MAX_HINTS:
+                break
+    return hints
 
 
 # The fixed sentences of the page. The model's own words never appear there.

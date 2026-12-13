@@ -192,3 +192,15 @@ class TestCommunityProjects:
         copilot = FakeCopilot(answer(("https://github.com/someone/else", "malware", "x")))
 
         assert CopilotReviewer(copilot).review_projects([make_project()]) == {}
+
+
+def test_the_prompt_carries_telling_lines_from_the_rest_of_the_readme():
+    readme = "R" * 4000 + "\nIt runs a game made for the Xbox Series consoles.\n"
+
+    for text in (
+        prompt([make_snapshot(readme=readme)]),
+        project_prompt([make_project(readme=readme)]),
+    ):
+        data = json.loads(text[text.rindex("\n[") :])
+        assert data[0]["readme_hints"] == ["It runs a game made for the Xbox Series consoles."]
+        assert '"readme_hints"' in text[: text.rindex("\n[")]  # the instructions explain them
