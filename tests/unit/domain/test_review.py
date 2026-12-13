@@ -2,7 +2,13 @@ import pytest
 from builders import make_assessment
 
 from explore_gh.domain.model import Exclusion, Section
-from explore_gh.domain.review import REVIEW_CATEGORIES, REVIEW_GUIDE, Review, reviewed
+from explore_gh.domain.review import (
+    REVIEW_CATEGORIES,
+    REVIEW_GUIDE,
+    Review,
+    readme_hints,
+    reviewed,
+)
 
 
 def test_ok_keeps_the_repo_and_marks_it_as_read():
@@ -85,3 +91,42 @@ def test_evasion_names_bot_protection_limits_and_fake_activity():
     for sign in ("Captcha", "Turnstile", "Gratis", "Geräte-ID", "Spielzeit"):
         assert sign in guide
     assert "Werbeblocker" in guide  # what it is not
+
+
+class TestReadmeHints:
+    START = "# Tool\n\n" + "Install it and run it. " * 200  # past what the excerpt shows
+
+    def test_lines_with_telling_words_from_the_rest_of_the_readme(self):
+        readme = (
+            self.START
+            + "\nVIctory lets a PC run a game made for the Xbox Series consoles.\n"
+            + "Set FPS=60 for smoother frames.\n"
+            + "| `DLC=1` | Answer the title's licence query as owned |\n"
+        )
+
+        assert readme_hints(readme, after=3000) == [
+            "VIctory lets a PC run a game made for the Xbox Series consoles.",
+            "| `DLC=1` | Answer the title's licence query as owned |",
+        ]
+
+    def test_the_start_shown_anyway_gives_no_hints(self):
+        assert readme_hints("Runs your own dump of the game.\n", after=3000) == []
+
+    def test_an_ordinary_readme_gives_no_hints(self):
+        assert (
+            readme_hints(self.START + "\nMIT licensed. Pull requests welcome.\n", after=3000) == []
+        )
+
+    def test_hints_are_few_short_and_without_repeats(self):
+        line = "Put your game dump in the folder. " * 20
+        readme = (
+            self.START
+            + "\n"
+            + (line + "\n") * 3
+            + "".join(f"Dump number {i} for the PS5.\n" for i in range(30))
+        )
+
+        hints = readme_hints(readme, after=3000)
+
+        assert len(hints) == len(set(hints)) <= 12
+        assert all(len(hint) <= 300 for hint in hints)

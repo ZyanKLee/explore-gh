@@ -141,6 +141,14 @@ Die genauen Texte stehen in `domain/review.py` (`REVIEW_CATEGORIES`, `REVIEW_GUI
 - **Was es sieht:** je Repo Name, Beschreibung, Topics, Sprache, Sterne, Forks, Alter von
   Repo und Besitzerkonto und die ersten 3000 Zeichen des README (bis 20.11.2026: 1500;
   „Pro unlocked“ stand bei `loki-patches` erst dahinter). 10 Repos je Aufruf.
+- **Hinweise aus dem Rest des README** (`readme_hints`, seit 13.12.2026): bis zu 12 Zeilen
+  nach den ersten 3000 Zeichen, die ein Wort aus `HINT_TERMS` nennen (Xbox, PS5, Dump,
+  Emulator, Recompilation, Lizenzabfrage, „as owned“, Jailbreak, DRM, Captcha …), je
+  höchstens 300 Zeichen. Anlass: `lobomfz/VIctory-xmem` stand am 13.12.2026 auf Platz 1.
+  Beschreibung und Topics waren leer, die ersten 3000 Zeichen nur Abzeichen und
+  Danksagungen. „Xbox Series consoles“ stand bei Zeichen 5506, die beantwortete
+  Lizenzabfrage bei 53.898. In der Beispielsammlung bekommen 60 von 102 Repos keinen
+  Hinweis, viele vor allem Ports, Recomps und Köder.
 - **Fremde Texte im Prompt:** Ein README kann versuchen, das Modell zu überreden. Der
   Prompt warnt davor. Gelingt es trotzdem, bleibt das Repo, wie die Regeln es sagen. Der
   Text des Modells erscheint nie auf der Seite, nur die festen Sätze oben.

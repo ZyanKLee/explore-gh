@@ -20,6 +20,11 @@
       "repository_url": "https://github.com/lokesh-sparrow/loki-patches",
       "day": "2026-11-20",
       "reason": "Schaltet kostenpflichtige Funktionen fremder Apps frei."
+    },
+    {
+      "repository_url": "https://github.com/lobomfz/VIctory-xmem",
+      "day": "2026-12-13",
+      "reason": "Bringt ein Spiel der Xbox Series auf den PC und beantwortet die Lizenzabfragen für Zusatzinhalte als gekauft."
     }
   ]
 }
