@@ -1,0 +1,200 @@
+{
+  "format_version": 1,
+  "day": "2026-12-13",
+  "projects": [
+    {
+      "story": {
+        "id": "50872936",
+        "title": "RScode: A VSCode Clone in Rust",
+        "url": "https://github.com/rokartur/rscode",
+        "points": 145,
+        "comments": 121,
+        "created_at": "2026-12-13T04:45:00+00:00"
+      },
+      "repository_url": "https://github.com/rokartur/rscode",
+      "project_url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 12-mal AI-Begriffe („ai“, „ai agent“, „subagent“, „claude“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50868134",
+        "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "url": "https://github.com/tuct/alpstuga-esphome",
+        "points": 113,
+        "comments": 46,
+        "created_at": "2026-12-12T18:35:46+00:00"
+      },
+      "repository_url": "https://github.com/tuct/alpstuga-esphome",
+      "project_url": "https://github.com/tuct/alpstuga-esphome",
+      "description": "IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "air-quality",
+        "alpstuga",
+        "co2-sensor",
+        "esp32-c3",
+        "esphome",
+        "home-assistant",
+        "home-automation",
+        "i2c",
+        "ikea",
+        "matter",
+        "sen63c",
+        "sensirion",
+        "thread",
+        "xiao-esp32c3"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50870327",
+        "title": "BMDS – Bare Metal Do Stuff",
+        "url": "https://github.com/jthwho/bmds",
+        "points": 113,
+        "comments": 25,
+        "created_at": "2026-12-12T22:17:45+00:00"
+      },
+      "repository_url": "https://github.com/jthwho/bmds",
+      "project_url": "https://github.com/jthwho/bmds",
+      "description": "BMDS (Bare Metal Do Stuff): a small DOS-like operating system for the ESP32-P4, on the Olimex ESP32-P4-PC",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50872481",
+        "title": "SSH-only operating system for the Macintosh SE",
+        "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+        "points": 58,
+        "comments": 13,
+        "created_at": "2026-12-13T03:11:46+00:00"
+      },
+      "repository_url": "https://github.com/naruse/SSH-OS",
+      "project_url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "description": "An operating system for the Macintosh SE, written from scratch: a real SSH client and terminal on an 8 MHz 68000, started from a BlueSCSI. No Mac OS underneath.",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "68000",
+        "bluescsi",
+        "m68k",
+        "macintosh",
+        "macintosh-se",
+        "operating-system",
+        "retrocomputing",
+        "ssh"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tinkerdifferent.com. Repo und Story teilen „ssh“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50873021",
+        "title": "OriDomi – fold the DOM like paper",
+        "url": "https://oridomi.dmotz.net/",
+        "points": 56,
+        "comments": 6,
+        "created_at": "2026-12-13T05:05:25+00:00"
+      },
+      "repository_url": "https://github.com/dmotz/oriDomi",
+      "project_url": "https://oridomi.dmotz.net/",
+      "description": "🪭 Fold up DOM elements like paper",
+      "language": "CoffeeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "animation",
+        "coffeescript",
+        "javascript",
+        "jquery",
+        "origami"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf oridomi.dmotz.net. Repo und Story teilen „dmotz“, „oridomi“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50865101",
+        "title": "Show HN: No Slop UI",
+        "url": "https://no-slop-ui.dev/",
+        "points": 191,
+        "comments": 129,
+        "created_at": "2026-12-12T12:34:40+00:00"
+      },
+      "repository_url": "https://github.com/LeoStehlik/no-slop-ui",
+      "project_url": "https://no-slop-ui.dev/",
+      "description": "Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "ai-generated-ui",
+        "ai-ui",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-review",
+        "design-systems",
+        "developer-tools",
+        "frontend",
+        "frontend-ai",
+        "frontend-design",
+        "no-slop-ui",
+        "openclaw",
+        "ui-design",
+        "ui-review",
+        "usability"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf no-slop-ui.dev. Repo und Story teilen „noslopui“, „slop“.",
+        "Topics: AI-Begriffe „agent skill“, „ai agent“, „ai“, „claude“ …",
+        "Beschreibung: AI-Begriffe „ai“, „codex“, „claude“",
+        "README: 31-mal AI-Begriffe („codex“, „claude“, „ai“, „coding agent“ …)"
+      ]
+    }
+  ]
+}
