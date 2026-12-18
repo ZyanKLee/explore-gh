@@ -1,0 +1,865 @@
+{
+  "format_version": 1,
+  "day": "2026-12-14",
+  "projects": [
+    {
+      "story": {
+        "id": "dghvwf",
+        "title": "jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "discussion_url": "https://lobste.rs/s/dghvwf",
+        "points": 157,
+        "comments": 23,
+        "created_at": "2026-12-11T12:09:58.861000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/clojurenative/clojurenative",
+      "project_url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "description": "jank is the native Clojure dialect with seamless C++ interop.",
+      "language": "C++",
+      "license_id": "MPL-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "clojure",
+        "compiler",
+        "cpp",
+        "functional-programming",
+        "jit",
+        "language",
+        "lisp",
+        "llvm",
+        "native",
+        "programming-language"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf jank-lang.org. Repo und Story teilen „clojurenative“.",
+        "157 Punkte auf Lobsters, das 15,7-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "60887082",
+        "title": "PrimeJPEG is an open source JPEG2000 codec in Rust",
+        "url": "https://lemmy.ml/api/v3/image_proxy?url=https%3A%2F%2Flemmy.world%2Fpictrs%2Fimage%2Fde90e33f-6cfa-4147-84ad-4a48630389ea.png",
+        "discussion_url": "https://lemmy.world/post/55718147",
+        "points": 223,
+        "comments": 29,
+        "created_at": "2026-12-15T15:02:33.809486+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/alam00000/PrimeJPEG",
+      "project_url": "https://lemmy.ml/api/v3/image_proxy?url=https%3A%2F%2Flemmy.world%2Fpictrs%2Fimage%2Fde90e33f-6cfa-4147-84ad-4a48630389ea.png",
+      "description": "A fast, memory safe JPEG 2000 codec in Rust",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "jpeg",
+        "jpeg-decoder",
+        "jpeg-encoder",
+        "jpeg-xl",
+        "jpeg2000",
+        "jpegxl",
+        "open-source",
+        "openjpeg",
+        "openjpeg-library",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „primejpeg“.",
+        "223 Punkte auf Lemmy c/opensource@lemmy.ml, das 14,9-Fache der Schwelle von 15."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "bmza6p",
+        "title": "Zellij: Our position on Rex and Superlogical",
+        "url": "https://zellij.dev/news/rex-closed-source",
+        "discussion_url": "https://lobste.rs/s/bmza6p",
+        "points": 142,
+        "comments": 72,
+        "created_at": "2026-12-11T20:55:44.367000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/zellij-org/zellij",
+      "project_url": "https://zellij.dev/news/rex-closed-source",
+      "description": "A terminal workspace with batteries included",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "multiplexer",
+        "terminal",
+        "workspace"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf zellij.dev. Repo und Story teilen „zellij“.",
+        "142 Punkte auf Lobsters, das 14,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "60697348",
+        "title": "New fonts for coding and terminals: Nordwand Mono and OpenMono",
+        "url": "https://discuss.tchncs.de/pictrs/image/8eda5bb4-099f-4839-8d26-e1d48c9a8db0.webp",
+        "discussion_url": "https://discuss.tchncs.de/post/72318553",
+        "points": 132,
+        "comments": 44,
+        "created_at": "2026-12-11T22:08:10.821828+00:00",
+        "origin": {
+          "name": "Lemmy c/programming",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/tywr/Nordwand-Mono",
+      "project_url": "https://discuss.tchncs.de/pictrs/image/8eda5bb4-099f-4839-8d26-e1d48c9a8db0.webp",
+      "description": "A compact monospace neo-grotesque font designed for developers (and adventurers).",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "monospace-font"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „mono“, „nordwand“.",
+        "132 Punkte auf Lemmy c/programming, das 8,8-Fache der Schwelle von 15."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "60781038",
+        "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+        "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+        "discussion_url": "https://lemmy.world/post/55618177",
+        "points": 130,
+        "comments": 11,
+        "created_at": "2026-12-13T14:17:37.456266+00:00",
+        "origin": {
+          "name": "Lemmy c/programming",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/sqlite/sqlite",
+      "project_url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "description": "Official Git mirror of the SQLite source tree",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf theregister.com. Repo und Story teilen „sqlite“.",
+        "130 Punkte auf Lemmy c/programming, das 8,7-Fache der Schwelle von 15.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "dybvkn",
+        "title": "libexpat and Sorona.xyz are not on the same team",
+        "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+        "discussion_url": "https://lobste.rs/s/dybvkn",
+        "points": 75,
+        "comments": 17,
+        "created_at": "2026-12-10T07:45:45.169000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/libexpat/libexpat",
+      "project_url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+      "description": ":herb: Fast streaming XML parser written in C99 with >90% test coverage; moved from SourceForge to GitHub",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "c99",
+        "expat",
+        "expat-xml-parser",
+        "library",
+        "siphash",
+        "streaming-parser",
+        "xml",
+        "xml-parser",
+        "xml-parser-library",
+        "xml-parsing"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.hartwork.org. Repo und Story teilen „libexpat“.",
+        "75 Punkte auf Lobsters, das 7,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "ovxbaa",
+        "title": "Unpatched critical vulnerabilities in orjson",
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+        "discussion_url": "https://lobste.rs/s/ovxbaa",
+        "points": 59,
+        "comments": 19,
+        "created_at": "2026-12-10T09:16:49.271000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/trailofbits/meteorjson",
+      "project_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "description": "Efficient JSON parsing library",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.trailofbits.com. Repo und Story teilen „trailofbits“.",
+        "59 Punkte auf Lobsters, das 5,9-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://tutut.delire.party/@bnjbvr/117768881172712526",
+        "title": "le monde : *brûle* pendant ce temps, quelqu'un : *traduit Rust en chti, et que ça s'appelle chrouille* https:// github.c",
+        "url": "",
+        "discussion_url": "https://tutut.delire.party/@bnjbvr/117768881172712526",
+        "points": 25,
+        "comments": 2,
+        "created_at": "2026-12-11T17:35:15+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/XNinety9/chrouille",
+      "project_url": "https://github.com/XNinety9/chrouille",
+      "description": "Rust, mais in ch'ti (fork de rouille)",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „chrouille“.",
+        "25 Reaktionen auf Mastodon #rust, das 5,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "60950877",
+        "title": "Meet Portable Markdown, a New Open-Source Alternative to PDF",
+        "url": "https://linuxiac.com/meet-portable-markdown-a-new-open-source-alternative-to-pdf/",
+        "discussion_url": "https://piefed.ca/c/opensource@lemmy.ml/p/1133152/portable-markdown-wants-the-same-pages-on-every-computer",
+        "points": 74,
+        "comments": 26,
+        "created_at": "2026-12-16T18:55:13.663046+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/portable-markdown/pmd-rs",
+      "project_url": "https://linuxiac.com/meet-portable-markdown-a-new-open-source-alternative-to-pdf/",
+      "description": "The reference implementation of Portable Markdown (PMD) in Rust",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf linuxiac.com. Repo und Story teilen „markdown“, „portable“.",
+        "74 Punkte auf Lemmy c/opensource@lemmy.ml, das 4,9-Fache der Schwelle von 15."
+      ]
+    },
+    {
+      "story": {
+        "id": "ag8brs",
+        "title": "I Already Had OpenSSH",
+        "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+        "discussion_url": "https://lobste.rs/s/ag8brs",
+        "points": 48,
+        "comments": 9,
+        "created_at": "2026-12-15T03:23:00.552000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/openssh/openssh-portable",
+      "project_url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "description": "Portable OpenSSH",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "cryptography",
+        "file-sharing",
+        "keychain",
+        "login",
+        "security"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf it-notes.dragas.net. Repo und Story teilen „openssh“.",
+        "48 Punkte auf Lobsters, das 4,8-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "ya5mq2",
+        "title": "Miser: an economical Common Lisp",
+        "url": "https://www.stylewarning.com/posts/miser/",
+        "discussion_url": "https://lobste.rs/s/ya5mq2",
+        "points": 42,
+        "comments": 7,
+        "created_at": "2026-12-12T11:16:35.583000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/coalton-lang/miser",
+      "project_url": "https://www.stylewarning.com/posts/miser/",
+      "description": "An economical implementation of ANSI Common Lisp.",
+      "language": "Common Lisp",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "common-lisp"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf stylewarning.com. Repo und Story teilen „miser“.",
+        "42 Punkte auf Lobsters, das 4,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "rqretg",
+        "title": "Advent of NT 4",
+        "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+        "discussion_url": "https://lobste.rs/s/rqretg",
+        "points": 37,
+        "comments": 3,
+        "created_at": "2026-12-12T13:49:52.730000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/RussellDash332/advent-of-code",
+      "project_url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "description": "Collection of my Advent of Code repositories from 2015-2026 - 548/548 stars ⭐",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "advent-of-code",
+        "advent-of-code-2015",
+        "advent-of-code-2016",
+        "advent-of-code-2017",
+        "advent-of-code-2018",
+        "advent-of-code-2019",
+        "advent-of-code-2020",
+        "advent-of-code-2021",
+        "advent-of-code-2022",
+        "advent-of-code-2023",
+        "advent-of-code-2024",
+        "advent-of-code-2026",
+        "advent-of-code-python",
+        "advent-of-code-python3",
+        "adventofcode",
+        "aoc"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf movq.de. Repo und Story teilen „advent“.",
+        "37 Punkte auf Lobsters, das 3,7-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "pm98lt",
+        "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+        "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+        "discussion_url": "https://lobste.rs/s/pm98lt",
+        "points": 23,
+        "comments": 0,
+        "created_at": "2026-12-16T05:27:40.701000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/robur-coop/albatross",
+      "project_url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+      "description": "Albatross: orchestrate and manage MirageOS unikernels with Solo5",
+      "language": "OCaml",
+      "license_id": "ISC",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "deployment",
+        "mirageos",
+        "ocaml",
+        "orchestration",
+        "provisioning",
+        "security",
+        "unikernel",
+        "virtual-machine"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.robur.coop. Repo und Story teilen „coop“, „robur“.",
+        "23 Punkte auf Lobsters, das 2,3-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://social.linux.pizza/@harrysentonbury/117779892976481530",
+        "title": "this is an interesting repo - Fuck Data Brokers dot py. it is a bit like \"deleteMe\" or \"incogni\". \"One Python file. No d",
+        "url": "",
+        "discussion_url": "https://social.linux.pizza/@harrysentonbury/117779892976481530",
+        "points": 9,
+        "comments": 2,
+        "created_at": "2026-12-13T16:15:42+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "project_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „brokers“, „data“.",
+        "9 Reaktionen auf Mastodon #foss, das 1,8-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics (Nebenfunktion): AI-Begriffe „mcp“",
+        "README: 23-mal AI-Begriffe („agent“, „ai“, „gpt“, „mcp“)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "cqd9nn",
+        "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
+        "url": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
+        "discussion_url": "https://lobste.rs/s/cqd9nn",
+        "points": 15,
+        "comments": 1,
+        "created_at": "2026-12-13T14:19:31.248000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/puzpuzpuz/xsync",
+      "project_url": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
+      "description": "Concurrent data structures for Go",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf puzpuzpuz.dev. Repo und Story teilen „puzpuzpuz“, „xsync“.",
+        "15 Punkte auf Lobsters, das 1,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "60966047",
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "discussion_url": "https://lemmy.today/post/65069849",
+        "points": 20,
+        "comments": 5,
+        "created_at": "2026-12-17T01:24:42.126549+00:00",
+        "origin": {
+          "name": "Lemmy c/programming",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/torvalds/linux",
+      "project_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "description": "Linux kernel source tree",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf thehackernews.com. Repo und Story teilen „linux“.",
+        "20 Punkte auf Lemmy c/programming, das 1,3-Fache der Schwelle von 15.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 8-mal AI-Begriffe („ai“, „llm“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "8g76cz",
+        "title": "I built an alternative DB ranking",
+        "url": "https://brandur.org/fragments/db-rankings",
+        "discussion_url": "https://lobste.rs/s/8g76cz",
+        "points": 12,
+        "comments": 3,
+        "created_at": "2026-12-15T19:51:07.453000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/brandur/sorg",
+      "project_url": "https://brandur.org/fragments/db-rankings",
+      "description": "A Go-based static site generator that compiles brandur.org.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf brandur.org. Repo und Story teilen „brandur“.",
+        "12 Punkte auf Lobsters, das 1,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mas.to/@dxsrc/117778272279178359",
+        "title": "Why Not Rewrite ESLint in Rust?, by @ nzakas ( @ eslint ): https:// github.com/eslint/eslint/discu ssions/21626?ref=dxsr",
+        "url": "",
+        "discussion_url": "https://mas.to/@dxsrc/117778272279178359",
+        "points": 6,
+        "comments": 0,
+        "created_at": "2026-12-13T09:23:32+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/eslint/eslint",
+      "project_url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ecmascript",
+        "eslint",
+        "javascript",
+        "linter",
+        "static-code-analysis"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „eslint“.",
+        "6 Reaktionen auf Mastodon #rust, das 1,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "nn74rz",
+        "title": "Termina: a lightweight Warp-style terminal",
+        "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+        "discussion_url": "https://lobste.rs/s/nn74rz",
+        "points": 11,
+        "comments": 4,
+        "created_at": "2026-12-16T14:35:15.872000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/Lyra-Language/termina",
+      "project_url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "description": "A terminal written in Lyra",
+      "language": "Shell",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf lyra-website.avrame.workers.dev. Repo und Story teilen „lyra“, „termina“.",
+        "11 Punkte auf Lobsters, das 1,1-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "oqhqk9",
+        "title": "Finding bugs in DuckDB with property-based testing",
+        "url": "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/",
+        "discussion_url": "https://lobste.rs/s/oqhqk9",
+        "points": 11,
+        "comments": 0,
+        "created_at": "2026-12-11T18:27:10.225000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/duckdb/duckdb",
+      "project_url": "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/",
+      "description": "DuckDB is a high-performance analytical database system",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "analytics",
+        "database",
+        "embedded-database",
+        "olap",
+        "sql"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf wyounas.github.io. Repo und Story teilen „duckdb“.",
+        "11 Punkte auf Lobsters, das 1,1-Fache der Schwelle von 10."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "https://hachyderm.io/@ducks/117791283319472721",
+        "title": "\"Rewrite it in Rust\" used to be a meme. AI is making it an increasingly reasonable engineering experiment. So I built tw",
+        "url": "",
+        "discussion_url": "https://hachyderm.io/@ducks/117791283319472721",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-15T16:32:25+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/ducks/rewrite-in-rust",
+      "project_url": "https://github.com/ducks/rewrite-in-rust",
+      "description": "An agent skill tree and evidence-driven workflow for Rust migrations",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „rewrite“, „rust“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Beschreibung: AI-Begriffe „agent skill“",
+        "README: 20-mal AI-Begriffe („agent“, „coding agent“)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@camilleroux/117783370751207162",
+        "title": "Meta : un outil en Rust qui fait traiter vos repos Git indépendants comme un monorepo. Un fichier .meta.yaml déclare vos",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@camilleroux/117783370751207162",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-14T07:00:09+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/gitkb/meta",
+      "project_url": "https://github.com/gitkb/meta",
+      "description": "Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-skill",
+        "agentic-workflow",
+        "distributed-systems",
+        "git",
+        "meta",
+        "monorepo",
+        "productivity",
+        "repo",
+        "repository",
+        "repository-management",
+        "software-tools",
+        "version-control"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „meta“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „agent skill“, „agentic“",
+        "README: 50-mal AI-Begriffe („ai agent“, „coding agent“, „agent skill“, „agent“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@CuratedHackerNews/117764999349143497",
+        "title": "pi_agent_rust – Native AI coding agent CLI written in Rust https:// github.com/Dicklesworthstone/p i_agent_rust # ai # g",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@CuratedHackerNews/117764999349143497",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-11T01:08:04+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "project_url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "description": "High-performance AI coding agent CLI written in Rust with zero unsafe code",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „agent“, „dicklesworthstone“, „rust“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „ai agent“",
+        "Name: AI-Begriffe „agent“",
+        "Beschreibung: AI-Begriffe „ai“, „coding agent“",
+        "README: 410-mal AI-Begriffe („agent“, „ai“, „coding agent“, „multi agent“ …)"
+      ],
+      "found_in_post": true
+    }
+  ]
+}

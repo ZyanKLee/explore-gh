@@ -1,0 +1,501 @@
+{
+  "format_version": 1,
+  "day": "2026-12-18",
+  "projects": [
+    {
+      "story": {
+        "id": "50917360",
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "url": "https://cloud-lab-lovis.vercel.app",
+        "points": 488,
+        "comments": 96,
+        "created_at": "2026-12-16T10:14:21+00:00"
+      },
+      "repository_url": "https://github.com/lovisdotio/cloud-lab",
+      "project_url": "https://cloud-lab-lovis.vercel.app",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf cloud-lab-lovis.vercel.app. Repo und Story teilen „cloud“, „lab“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50923985",
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "points": 424,
+        "comments": 104,
+        "created_at": "2026-12-16T18:45:47+00:00"
+      },
+      "repository_url": "https://github.com/redis/redis",
+      "project_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cache",
+        "caching",
+        "database",
+        "distributed-systems",
+        "in-memory",
+        "in-memory-database",
+        "json",
+        "key-value",
+        "key-value-store",
+        "message-broker",
+        "message-queue",
+        "no-sql",
+        "nosql",
+        "open-source",
+        "real-time",
+        "realtime",
+        "redis",
+        "time-series",
+        "vector-databases",
+        "vector-search"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf redis.io. Repo und Story teilen „redis“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 14-mal AI-Begriffe („genai“, „ai“, „langgraph“, „llm“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50928992",
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "points": 291,
+        "comments": 93,
+        "created_at": "2026-12-17T01:12:08+00:00"
+      },
+      "repository_url": "https://github.com/pgbouncer/pgbouncer",
+      "project_url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "description": "lightweight connection pooler for PostgreSQL",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "postgresql"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf pgbouncer.org. Repo und Story teilen „pgbouncer“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50937027",
+        "title": "USB Lidar",
+        "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+        "points": 219,
+        "comments": 51,
+        "created_at": "2026-12-17T15:17:25+00:00"
+      },
+      "repository_url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "project_url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "kicad",
+        "lidar",
+        "vl53l9",
+        "vl53l9cx"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50938897",
+        "title": "Go 1.28 Release Candidate is released",
+        "url": "https://go.dev/doc/go1.28",
+        "points": 204,
+        "comments": 79,
+        "created_at": "2026-12-17T17:08:18+00:00"
+      },
+      "repository_url": "https://github.com/golang/go",
+      "project_url": "https://go.dev/doc/go1.28",
+      "description": "The Go programming language",
+      "language": "Go",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "go",
+        "golang",
+        "language",
+        "programming-language"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf go.dev. Repo und Story teilen „go“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50917420",
+        "title": "Pwned Rewind: Your Data Breach History in Review",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+        "points": 122,
+        "comments": 25,
+        "created_at": "2026-12-16T10:19:51+00:00"
+      },
+      "repository_url": "https://github.com/HaveIBeenPwned/Rewind",
+      "project_url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "description": "An engaging look back over your historical breaches",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf troyhunt.com. Repo und Story teilen „rewind“.",
+        "README: 16-mal AI-Begriffe („copilot“, „gpt“, „agent“, „anthropic“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50922922",
+        "title": "LoomNano: Three tiny transformers you can train from scratch",
+        "url": "https://github.com/kaicianflone/LoomNano",
+        "points": 104,
+        "comments": 12,
+        "created_at": "2026-12-16T17:40:07+00:00"
+      },
+      "repository_url": "https://github.com/kaicianflone/LoomNano",
+      "project_url": "https://github.com/kaicianflone/LoomNano",
+      "description": "Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo.",
+      "language": "HTML",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 20-mal AI-Begriffe („llama“, „huggingface“, „gpt“, „openai“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50944081",
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed",
+        "points": 67,
+        "comments": 20,
+        "created_at": "2026-12-17T22:46:15+00:00"
+      },
+      "repository_url": "https://github.com/FedNazar/KittenRed",
+      "project_url": "https://github.com/FedNazar/KittenRed",
+      "description": "A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only)",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "avx",
+        "avx2",
+        "compress",
+        "compression",
+        "compression-algorithm",
+        "compression-library",
+        "compressor",
+        "fast-decompression",
+        "lz4",
+        "lz77",
+        "lz77-compression",
+        "lz77-compression-algorithm",
+        "lzss",
+        "lzss-codec-algorithm",
+        "lzss-compression-decompression",
+        "simd",
+        "simd-intrinsics",
+        "simd-programming",
+        "sse2",
+        "zlib"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50936289",
+        "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+        "url": "https://openii.gs/",
+        "points": 58,
+        "comments": 19,
+        "created_at": "2026-12-17T14:31:16+00:00"
+      },
+      "repository_url": "https://github.com/cshepherd/openii",
+      "project_url": "https://openii.gs/",
+      "description": "99.9% compatible, Open Source / MIT Licensed Apple IIe Enhanced ROM",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openii.gs. Repo und Story teilen „openii“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50946046",
+        "title": "GCC, Clang and Rust string sorting is quadratically slow",
+        "url": "https://github.com/tczajka/slow-sort",
+        "points": 54,
+        "comments": 21,
+        "created_at": "2026-12-18T02:14:33+00:00"
+      },
+      "repository_url": "https://github.com/tczajka/slow-sort",
+      "project_url": "https://github.com/tczajka/slow-sort",
+      "description": "Bad inputs to sorting routines",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50936753",
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "points": 918,
+        "comments": 536,
+        "created_at": "2026-12-17T15:01:06+00:00"
+      },
+      "repository_url": "https://github.com/anomalyco/opencode",
+      "project_url": "https://opencode.ai/changelog/v2.6.0",
+      "description": "The open source coding agent.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf opencode.ai. Repo und Story teilen „opencode“.",
+        "Beschreibung: AI-Begriffe „coding agent“",
+        "README: 18-mal AI-Begriffe („ai“, „coding agent“, „agent“, „subagent“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50920909",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "points": 599,
+        "comments": 155,
+        "created_at": "2026-12-16T15:19:06+00:00"
+      },
+      "repository_url": "https://github.com/saadkamal/opensky",
+      "project_url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „ai agent“, „chatgpt“, „codex“, „agent“ …",
+        "Beschreibung: AI-Begriffe „openai“, „chatgpt“, „ollama“",
+        "README: 136-mal AI-Begriffe („chatgpt“, „ai“, „openai“, „agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50925648",
+        "title": "Muse Ember 1.1",
+        "url": "https://dev.meta.ai/models/muse-ember",
+        "points": 226,
+        "comments": 91,
+        "created_at": "2026-12-16T20:31:53+00:00"
+      },
+      "repository_url": "https://github.com/meta-llama/llama",
+      "project_url": "https://dev.meta.ai/models/muse-ember",
+      "description": "Inference code for Llama models",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf dev.meta.ai. Repo und Story teilen „meta“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Name: AI-Begriffe „llama“",
+        "Beschreibung: AI-Begriffe „llama“",
+        "README: 84-mal AI-Begriffe („llama“, „foundation model“, „agentic“, „large language model“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50924467",
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "points": 175,
+        "comments": 128,
+        "created_at": "2026-12-16T19:15:05+00:00"
+      },
+      "repository_url": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+      "project_url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "description": "Lean proofs of statements published by Levent Alpöge on December 7, attributed to Alpöge, an anonymous collaborator, and Claude",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf math.mit.edu. Repo und Story teilen „alpoge“, „anon“, „claude“.",
+        "Name: AI-Begriffe „claude“",
+        "Beschreibung: AI-Begriffe „claude“",
+        "README: 127-mal AI-Begriffe („claude“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50947359",
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "url": "https://github.com/web-casa/divemakeup",
+        "points": 82,
+        "comments": 40,
+        "created_at": "2026-12-18T05:30:04+00:00"
+      },
+      "repository_url": "https://github.com/web-casa/divemakeup",
+      "project_url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "language": "Go",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „ai agent“, „agent“, „mcp“, „ollama“ …",
+        "Beschreibung: AI-Begriffe „openai“, „qwen“, „ollama“, „mcp“",
+        "README: 39-mal AI-Begriffe („ai“, „openai“, „chatgpt“, „qwen“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50943885",
+        "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+        "url": "https://lukstei.com/dsh-plugins/",
+        "points": 65,
+        "comments": 11,
+        "created_at": "2026-12-17T22:30:17+00:00"
+      },
+      "repository_url": "https://github.com/lukstei/dsh-plugins",
+      "project_url": "https://lukstei.com/dsh-plugins/",
+      "description": "Run several coding agents side by side in DeepSeek Harness, see at a glance which one needs you, and review their changes without leaving the browser.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf lukstei.com. Repo und Story teilen „dsh“, „lukstei“, „plugins“.",
+        "Topics: AI-Begriffe „deepseek“",
+        "Beschreibung: AI-Begriffe „coding agent“, „deepseek“",
+        "README: 22-mal AI-Begriffe („coding agent“, „deepseek“, „ai“, „agent“ …)"
+      ]
+    }
+  ]
+}
