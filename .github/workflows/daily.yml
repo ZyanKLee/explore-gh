@@ -154,7 +154,10 @@ jobs:
             echo "Nichts Neues."
           else
             git commit -m "Ausgaben vom ${{ steps.day.outputs.day }}"
-            # falls während des Laufs jemand etwas ins Repo geschrieben hat
-            git pull --rebase
+            # falls während des Laufs jemand etwas ins Repo geschrieben hat. Hat ein anderer
+            # Lauf dieselbe Ausgabe schon veröffentlicht, bleibt dessen Fassung: Ausgaben sind
+            # unveränderlich. Alles andere aus diesem Lauf, etwa nachgeholte Tage, kommt mit.
+            # Anlass: Am 18.12.2026 ging so ein Lauf samt der Tage 14. bis 17.12. verloren.
+            git pull --rebase -X ours
             git push
           fi

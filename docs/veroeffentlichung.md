@@ -187,6 +187,8 @@ Seite. Der Lauf endet dann rot, damit der Fehler auffällt.
    liest.
 7. **Ins Repo schreiben** (`data/editions/`, `data/history/`, `data/hn-editions/`,
    `data/forums-editions/`) in einem Commit von `github-actions[bot]`.
+   Treffen zwei Läufe aufeinander, gewinnt die Ausgabe, die schon im Repo liegt
+   (`git pull --rebase -X ours`); alles andere dieses Laufs kommt dazu.
 8. **„Website“ startet** danach von selbst (`workflow_run`), auch nach einem teilweise
    gescheiterten Lauf. Nur dieser eine Workflow veröffentlicht.
 
