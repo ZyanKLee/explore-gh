@@ -97,12 +97,25 @@ jobs:
           # der eingebaute Token, nicht COLLECT_TOKEN: Die Copilot-CLI nimmt keine
           # klassischen Personal Access Tokens an
           GITHUB_TOKEN: ${{ github.token }}
+        # Holt auch fehlende Ausgaben der letzten 6 Tage nach, älteste zuerst, solange ihre
+        # Momentaufnahmen noch im Cache liegen (14 Tage). So heilt sich ein Lauf, der zwar
+        # gesammelt, aber nicht ins Repo geschrieben hat. Scheitert ein alter Tag, entsteht
+        # die Ausgabe von heute trotzdem.
         run: |
-          if [ -f "data/editions/${{ steps.day.outputs.day }}.json" ]; then
-            echo "Die Ausgabe vom ${{ steps.day.outputs.day }} gibt es schon."
-          else
-            uv run explore-gh publish --day "${{ steps.day.outputs.day }}" --review --allow-incomplete
-          fi
+          for back in 6 5 4 3 2 1 0; do
+            day=$(date -u -d "${{ steps.day.outputs.day }} -$back days" +%F)
+            if [ -f "data/editions/$day.json" ]; then
+              if [ "$back" = 0 ]; then echo "Die Ausgabe vom $day gibt es schon."; fi
+              continue
+            fi
+            if [ "$back" = 0 ]; then
+              uv run explore-gh publish --day "$day" --review --allow-incomplete
+            elif [ -f "data/snapshots/$day.jsonl.gz" ]; then
+              echo "Hole die Ausgabe vom $day nach."
+              uv run explore-gh publish --day "$day" --review --allow-incomplete \
+                || echo "::warning::Die Ausgabe vom $day ließ sich nicht nachholen."
+            fi
+          done
 
       # --- HN ---
 

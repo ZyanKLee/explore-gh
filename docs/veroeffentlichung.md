@@ -175,7 +175,11 @@ Seite. Der Lauf endet dann rot, damit der Fehler auffällt.
 4. **Copilot-CLI installieren.** Scheitert das, fehlt nur das Gegenlesen.
 5. **GitHub-Ausgabe** mit `publish --review --allow-incomplete`, außer es gibt sie schon.
    Der Schritt bekommt den eingebauten Token des Laufs, weil die Copilot-CLI keine
-   klassischen Tokens annimmt.
+   klassischen Tokens annimmt. **Verpasste Tage** der letzten 6 holt er vorher nach,
+   älteste zuerst, solange ihre Momentaufnahmen im Cache liegen. Anlass: Vom 14. bis
+   17.12.2026 sammelte der Lauf, durfte aber nicht ins Repo schreiben (siehe
+   „Einmalig einrichten“). HN-Ausgaben lassen sich nicht nachholen, die Suche sieht nur
+   die letzten 48 Stunden.
 6. **HN- und Foren-Ausgabe** (`collect-hn --review`, `collect-forums --review`). Die
    Foren-Ausgabe gehört zum Montag; an den übrigen Tagen gibt es sie schon, oder der Lauf
    holt sie nach. `GITHUB_TOKEN` ist hier `COLLECT_TOKEN` für die GitHub-API; die
@@ -195,6 +199,11 @@ Seite. Der Lauf endet dann rot, damit der Fehler auffällt.
   wäre der Ausweg ein Fine-grained Token mit „Copilot Requests“ als
   `COPILOT_GITHUB_TOKEN`.
 - **Pages:** unter *Settings → Pages* als Quelle „GitHub Actions“.
+- **Regeln für `main`:** Verlangt ein Ruleset Pull Requests, muss der tägliche Lauf
+  davon ausgenommen sein, sonst scheitert er beim Schreiben ins Repo
+  („GH013: Changes must be made through a pull request“). Unter *Settings → Rules →
+  Rulesets → default → Bypass list → Add bypass* die App **GitHub Actions** eintragen,
+  Modus „Always“. Alle anderen brauchen weiter einen Pull Request.
 
 ### Bekannte Grenzen
 
