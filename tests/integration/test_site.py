@@ -182,6 +182,47 @@ def test_an_empty_section_and_a_site_without_editions_say_so(site):
     assert "Heute nichts gefunden" in site()("ai/index.html")
 
 
+class TestLegalPages:
+    def test_imprint_and_privacy_policy_are_pages_of_their_own(self, site):
+        write_edition(site.data, edition_json())
+        page = site()
+
+        imprint = page("impressum/index.html")
+        assert "Angaben nach § 5 DDG" in imprint
+        assert "Schwabstraße 36B" in imprint and "70197 Stuttgart" in imprint
+        privacy = page("datenschutz/index.html")
+        assert "Datenschutzerklärung" in privacy
+        assert "GitHub Pages" in privacy and "Data Privacy Framework" in privacy
+
+    @pytest.mark.parametrize(
+        "path", ["index.html", "archiv/index.html", "2026/11/12/index.html", "hn/index.html"]
+    )
+    def test_every_page_links_both_in_its_footer(self, site, path):
+        write_edition(site.data, edition_json())
+        write_community_edition(site.data, "hn", community_edition_json())
+        page = site()
+
+        footer = page(path).split('<footer class="site">')[1]
+        assert "impressum/" in footer
+        assert "datenschutz/" in footer
+
+    def test_the_privacy_policy_explains_plausible_only_where_it_counts(self, site):
+        write_edition(site.data, edition_json())
+
+        counted = site(plausible_script="https://stats.example.org/js/x.js")(
+            "datenschutz/index.html"
+        )
+        assert "Plausible" in counted and "Klicks auf Links zu anderen Websites" in counted
+
+        plain = site()("datenschutz/index.html")
+        assert "Plausible" not in plain
+
+    def test_the_feeds_carry_no_footer_links(self, site):
+        write_edition(site.data, edition_json())
+
+        assert "impressum" not in site()("feed.xml")
+
+
 def test_every_page_links_the_favicon_and_it_is_part_of_the_site(site, tmp_path):
     write_edition(site.data, edition_json())
     page = site()

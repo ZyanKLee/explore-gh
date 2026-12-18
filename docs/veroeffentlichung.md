@@ -46,8 +46,17 @@ Theme → output/
 | `/hn/feed.xml`, `/hn/ai/feed.xml` | Feeds der HN-Liste |
 | `/forums/…` | dasselbe für die Foren, eine Seite je Woche („Woche vom 23. November 2026“) |
 | `/lobsters/…` | das Archiv der täglichen Lobsters-Liste, ohne Link in der Navigation |
+| `/impressum/`, `/datenschutz/` | Impressum und Datenschutzerklärung, verlinkt in der Fußzeile jeder Seite (seit 18.12.2026) |
 
 - Die Hauptliste zeigt nie ein Repo der AI-Sektion und umgekehrt, auch in den Feeds.
+- **Impressum und Datenschutz** stehen als Vorlagen im Theme (`impressum.html`,
+  `datenschutz.html`), die Angaben zum Anbieter einmal in `_anbieter.html`. Übernommen von
+  wcsstuttgart.dance, angepasst an diese Seite: Hosting bei GitHub Pages (USA, EU-US Data
+  Privacy Framework), kein Newsletter, kein YouTube. Den Abschnitt zu Plausible zeigt die
+  Datenschutzerklärung nur, wenn die Seite mit `--plausible` gebaut wird. Er beschreibt,
+  was das Plausible-Skript dieser Seite erfasst (Stand 18.12.2026): Seitenaufrufe, Klicks
+  auf fremde Links samt Adresse, Downloads, Scrolltiefe und Verweildauer. Ändert sich das
+  in den Einstellungen von Plausible, muss der Text mit.
 - Die Hauptnavigation nennt GitHub, HN und die Foren. Alle Seiten einer Plattform markieren
   sie als aktuelle Seite.
 - Jede Tagesseite verlinkt den Tag davor und danach, die andere Sektion desselben Tages

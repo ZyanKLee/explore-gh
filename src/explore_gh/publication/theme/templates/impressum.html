@@ -1,0 +1,23 @@
+{% set current = "legal" %}
+{% extends "base.html" %}
+{% block title %}Impressum – {{ SITENAME }}{% endblock %}
+{% block content %}
+<article class="legal">
+  <h1>Impressum</h1>
+  <p>{{ SITENAME }} ist ein privates Freizeitprojekt. Die Seite zeigt jeden Tag aufstrebende Open-Source-Projekte, ausgewählt nach festen Regeln.</p>
+
+  <h2>Anbieter</h2>
+  <p>Angaben nach § 5 DDG und § 18 Abs. 1 MStV:</p>
+  {% include "_anbieter.html" %}
+  <p>Verantwortlich für journalistisch-redaktionelle Inhalte nach § 18 Abs. 2 MStV: Phillip Stockmann, Anschrift wie oben.</p>
+
+  <h2>Wie die Listen entstehen</h2>
+  <p>Die Listen stellt ein Programm zusammen, nicht ein Mensch: aus öffentlichen Angaben von GitHub, Hacker News, Lobsters, Lemmy und Mastodon, nach Regeln, die bei jedem Eintrag unter „Warum Platz …?“ stehen. Bevor eine Liste erscheint, liest ein Sprachmodell die Einträge gegen und nimmt auffällige heraus. Fehler bleiben trotzdem möglich.</p>
+
+  <h2>Links zu anderen Websites</h2>
+  <p>Jeder Eintrag verlinkt auf das Repository eines fremden Projekts, oft auch auf dessen Website und auf Diskussionen anderer Plattformen. Für deren Inhalte sind die jeweiligen Betreiber verantwortlich. Ich mache sie mir nicht zu eigen und kann die verlinkten Projekte nicht fortlaufend auf Rechtsverletzungen prüfen. Fällt dir ein Problem auf, schreib mir bitte formlos, dann nehme ich den Eintrag zeitnah aus der Liste.</p>
+
+  <h2>Datenschutz</h2>
+  <p>Wie ich mit personenbezogenen Daten umgehe, steht in der <a href="{{ SITEURL }}/datenschutz/">Datenschutzerklärung</a>.</p>
+</article>
+{% endblock %}

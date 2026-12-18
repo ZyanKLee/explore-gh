@@ -153,6 +153,21 @@ def write_list_pages(generator, writer):
             )
 
 
+def write_legal_pages(generator, writer):
+    """Imprint and privacy policy: one page each, linked in every footer."""
+    for name in ("impressum", "datenschutz"):
+        writer.write_file(
+            f"{name}/index.html",
+            generator.get_template(name),
+            generator.context,
+            relative_urls=generator.settings["RELATIVE_URLS"],
+            template_name=name,
+            url=f"{name}/",
+            current="legal",
+        )
+
+
 def register():
     signals.article_generator_pretaxonomy.connect(add_articles)
     signals.article_writer_finalized.connect(write_list_pages)
+    signals.article_writer_finalized.connect(write_legal_pages)
