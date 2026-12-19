@@ -1,0 +1,382 @@
+{
+  "format_version": 1,
+  "day": "2026-12-19",
+  "projects": [
+    {
+      "story": {
+        "id": "50950460",
+        "title": "Everything Is Shit Now",
+        "url": "https://enshittification.peng.ly/",
+        "points": 812,
+        "comments": 483,
+        "created_at": "2026-12-18T12:24:05+00:00"
+      },
+      "repository_url": "https://github.com/NotAFlightRisk/enshittification",
+      "project_url": "https://enshittification.peng.ly/",
+      "description": "💩 Tracking every price rise, new ad format, paywall and API lockdown that big services imposes upon us",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "big-tech",
+        "consumer-rights",
+        "enshittification",
+        "open-data",
+        "price-history",
+        "subscription-prices"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf enshittification.peng.ly. Repo und Story teilen „enshittification“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50953345",
+        "title": "Anthropic's Rattle Language",
+        "url": "https://github.com/anthropics/rattle",
+        "points": 646,
+        "comments": 380,
+        "created_at": "2026-12-18T16:15:01+00:00"
+      },
+      "repository_url": "https://github.com/anthropics/rattle",
+      "project_url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 5-mal AI-Begriffe („llm“, „claude“, „ai“, „agent skill“ …)"
+      ],
+      "other_stories": [
+        {
+          "id": "50958822",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "points": 456,
+          "comments": 107,
+          "created_at": "2026-12-18T23:17:24+00:00"
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "50953208",
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "points": 438,
+        "comments": 198,
+        "created_at": "2026-12-18T16:04:39+00:00"
+      },
+      "repository_url": "https://github.com/DanielLin94144/Full-Duplex-Bench",
+      "project_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "description": "A Benchmark for Evaluating Turn-Taking and Overlap Handling in Full-Duplex Spoken Dialogue Models",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openai.com. Repo und Story teilen „duplex“, „full“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 14-mal AI-Begriffe („language model“, „hugging face“, „huggingface“, „ai“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50946561",
+        "title": "My first hardware project in Shenzhen",
+        "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+        "points": 347,
+        "comments": 139,
+        "created_at": "2026-12-18T03:26:32+00:00"
+      },
+      "repository_url": "https://github.com/thibaultmthh/piaf-plm",
+      "project_url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "description": "Git-based hardware PLM with a 3D viewer, BOM and wiring checks. Includes the Piaf air quality monitor example with KiCad and FreeCAD generators.",
+      "language": "TypeScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf livingmechanisms.com. Repo und Story teilen „piaf“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50957839",
+        "title": "Immich v4.0",
+        "url": "https://immich.app/blog/v4.0.0-release",
+        "points": 291,
+        "comments": 116,
+        "created_at": "2026-12-18T21:51:46+00:00"
+      },
+      "repository_url": "https://github.com/immich-app/walkrs",
+      "project_url": "https://immich.app/blog/v4.0.0-release",
+      "description": "Fast file tree walker for Node.js, built with ripgrep's ignore crate",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf immich.app. Repo und Story teilen „immich“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50951802",
+        "title": "The Future of Libjpeg-Turbo",
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+        "points": 286,
+        "comments": 126,
+        "created_at": "2026-12-18T14:18:32+00:00"
+      },
+      "repository_url": "https://github.com/libjpeg-turbo/libjpeg-turbo",
+      "project_url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "description": "Main libjpeg-turbo repository",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50956647",
+        "title": "Bongo Cat",
+        "url": "https://bongo.cat/",
+        "points": 275,
+        "comments": 43,
+        "created_at": "2026-12-18T20:06:49+00:00"
+      },
+      "repository_url": "https://github.com/Externalizable/bongo.cat",
+      "project_url": "https://bongo.cat/",
+      "description": "Hit the bongos like Bongo Cat!",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "bongo",
+        "bongo-cat",
+        "cat",
+        "meme"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf bongo.cat. Repo und Story teilen „bongo“, „cat“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50960211",
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "points": 206,
+        "comments": 112,
+        "created_at": "2026-12-19T01:31:44+00:00"
+      },
+      "repository_url": "https://github.com/aurora-silicon/linux",
+      "project_url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "description": "Apple Silicon M targeted Linux kernel source tree",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf weirdware.io. Repo und Story teilen „aurora“, „linux“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 8-mal AI-Begriffe („ai“, „llm“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50946994",
+        "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+        "url": "https://www.gr.inc/releases/relic",
+        "points": 144,
+        "comments": 62,
+        "created_at": "2026-12-18T04:32:10+00:00"
+      },
+      "repository_url": "https://github.com/GeneralReasoning/opencode-relic",
+      "project_url": "https://www.gr.inc/releases/relic",
+      "description": "OpenReward web search and fetch for OpenCode",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf gr.inc. Repo und Story teilen „relic“.",
+        "README: 17-mal AI-Begriffe („coding agent“, „ai“, „system prompt“, „agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50941287",
+        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "url": "https://whiteboard.build/",
+        "points": 62,
+        "comments": 34,
+        "created_at": "2026-12-17T19:35:30+00:00"
+      },
+      "repository_url": "https://github.com/devdotfast/whiteboard",
+      "project_url": "https://whiteboard.build/",
+      "description": "open-source canvas for thoughtful software design",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf whiteboard.build. Repo und Story teilen „whiteboard“.",
+        "README: 25-mal AI-Begriffe („agent“, „claude“, „codex“, „coding agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50940790",
+        "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "points": 57,
+        "comments": 6,
+        "created_at": "2026-12-17T19:02:47+00:00"
+      },
+      "repository_url": "https://github.com/nodejs/node",
+      "project_url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "javascript",
+        "js",
+        "linux",
+        "macos",
+        "mit",
+        "node",
+        "nodejs",
+        "runtime",
+        "windows"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf nodejs.org. Repo und Story teilen „node“, „nodejs“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50956530",
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "points": 293,
+        "comments": 91,
+        "created_at": "2026-12-18T19:57:18+00:00"
+      },
+      "repository_url": "https://github.com/V3sr/chonk.cpp",
+      "project_url": "https://github.com/V3sr/chonk.cpp",
+      "description": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Beschreibung: AI-Begriffe „llama“",
+        "README: 14-mal AI-Begriffe („mixture of experts“, „llama“, „gguf“, „huggingface“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50952346",
+        "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+        "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+        "points": 206,
+        "comments": 41,
+        "created_at": "2026-12-18T14:57:47+00:00"
+      },
+      "repository_url": "https://github.com/google-ai-edge/LiteRT-LM",
+      "project_url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "description": "LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.",
+      "language": "C++",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "edge-ai",
+        "on-device-ai",
+        "on-device-llm"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf developers.googleblog.com. Repo und Story teilen „litert“.",
+        "Topics: AI-Begriffe „ai“, „llm“",
+        "Beschreibung: AI-Begriffe „large language model“",
+        "README: 79-mal AI-Begriffe („llm“, „ai“, „qwen“, „huggingface“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50960160",
+        "title": "Muse Video 2",
+        "url": "https://dev.meta.ai/models/muse-video",
+        "points": 105,
+        "comments": 75,
+        "created_at": "2026-12-19T01:23:13+00:00"
+      },
+      "repository_url": "https://github.com/meta-models/meta-model-cookbook",
+      "project_url": "https://dev.meta.ai/models/muse-video",
+      "description": "Developer recipes for Meta Model API — agentic workflows, multi-agent orchestration patterns, and use case examples with cost comparisons. Colab notebooks + standalone Python files.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf dev.meta.ai. Repo und Story teilen „meta“, „models“.",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „agentic“, „multi agent“",
+        "README: 68-mal AI-Begriffe („agent“, „openai“, „anthropic“, „claude“ …)"
+      ]
+    }
+  ]
+}
