@@ -1,0 +1,142 @@
+{
+  "format_version": 1,
+  "day": "2026-12-20",
+  "projects": [
+    {
+      "story": {
+        "id": "50965110",
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "points": 348,
+        "comments": 41,
+        "created_at": "2026-12-19T14:10:05+00:00"
+      },
+      "repository_url": "https://github.com/trypsynth/quin.fyi",
+      "project_url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "description": "My blog",
+      "language": "Liquid",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf quin.fyi. Repo und Story teilen „fyi“, „quin“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50966333",
+        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+        "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+        "points": 332,
+        "comments": 100,
+        "created_at": "2026-12-19T15:58:33+00:00"
+      },
+      "repository_url": "https://github.com/geerlingguy/youtube",
+      "project_url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "description": "YouTube channel repo. Stuff that doesn't fit elsewhere.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "channel",
+        "social-media",
+        "video",
+        "youtube"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf jeffgeerling.com. Repo und Story teilen „youtube“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50970919",
+        "title": "SSHush – a policy-aware SSH agent",
+        "url": "https://sshu.sh/",
+        "points": 72,
+        "comments": 20,
+        "created_at": "2026-12-19T22:27:57+00:00"
+      },
+      "repository_url": "https://github.com/theoephraim/sshush",
+      "project_url": "https://sshu.sh/",
+      "description": "manage ssh keys behind biometric unlock (secure enclave) and smart session logic",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf sshu.sh. Repo und Story teilen „sshush“.",
+        "README: 8-mal AI-Begriffe („ai“, „coding agent“, „ai agent“, „agent“)"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50970379",
+        "title": "Cancel Claude and Keep AI Research Open",
+        "url": "https://dumpclaude.com/",
+        "points": 256,
+        "comments": 61,
+        "created_at": "2026-12-19T21:29:21+00:00"
+      },
+      "repository_url": "https://github.com/anthropics/claude-code-action",
+      "project_url": "https://dumpclaude.com/",
+      "description": "",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf dumpclaude.com. Repo und Story teilen „claude“.",
+        "Name: AI-Begriffe „claude“",
+        "README: 23-mal AI-Begriffe („claude“, „ai“, „anthropic“, „mcp“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50967788",
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "points": 81,
+        "comments": 8,
+        "created_at": "2026-12-19T17:41:33+00:00"
+      },
+      "repository_url": "https://github.com/manifold-security/chicane",
+      "project_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agents",
+        "deception",
+        "envoy",
+        "ext-proc",
+        "honeypot",
+        "proxy",
+        "security"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf manifold.security. Repo und Story teilen „chicane“, „manifold“, „security“.",
+        "Topics: AI-Begriffe „agent“",
+        "Beschreibung: AI-Begriffe „ai“, „agent“",
+        "README: 36-mal AI-Begriffe („ai“, „agent“, „llm“, „ai agent“ …)"
+      ]
+    }
+  ]
+}
