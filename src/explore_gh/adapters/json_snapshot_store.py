@@ -9,7 +9,7 @@ from collections.abc import Sequence
 from datetime import date, datetime
 from pathlib import Path
 
-from explore_gh.adapters.files import day_files
+from explore_gh.adapters.files import day_files, json_lines
 from explore_gh.domain.model import Commit, RepoId, Snapshot, StarHistory
 
 SUFFIX = ".jsonl.gz"
@@ -33,7 +33,7 @@ class JsonSnapshotStore:
         if not path.exists():
             return []
         latest: dict[RepoId, Snapshot] = {}
-        for line in gzip.decompress(path.read_bytes()).decode().splitlines():
+        for line in json_lines(gzip.decompress(path.read_bytes())):
             snapshot = from_json(json.loads(line))
             latest[snapshot.repo] = snapshot
         return list(latest.values())

@@ -33,3 +33,10 @@ def write_new_json(path: Path, data: dict) -> bool:
 
 def read_json(path: Path) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def json_lines(data: bytes) -> list[str]:
+    """The lines of a JSON lines file. Split at newlines only: str.splitlines also splits
+    at U+2028, U+2029 and U+0085, which json.dumps(ensure_ascii=False) leaves in texts.
+    A README with U+2028 broke the daily run of 2026-12-20 that way."""
+    return [line for line in data.decode().split("\n") if line.strip()]

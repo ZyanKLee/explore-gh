@@ -11,7 +11,7 @@ from collections.abc import Sequence
 from datetime import date, datetime
 from pathlib import Path
 
-from explore_gh.adapters.files import day_files
+from explore_gh.adapters.files import day_files, json_lines
 from explore_gh.domain.history import DailyRecord
 from explore_gh.domain.model import RepoId, Section
 
@@ -42,7 +42,7 @@ class JsonDailyRecordStore:
         if not path.exists():
             return []
         records = []
-        for line in gzip.decompress(path.read_bytes()).decode().splitlines():
+        for line in json_lines(gzip.decompress(path.read_bytes())):
             data = json.loads(line)
             if data.get("v") != FORMAT_VERSION:
                 raise ValueError(

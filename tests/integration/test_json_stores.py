@@ -34,6 +34,15 @@ class TestSnapshots:
         assert loaded["a/x"].stars == 2
         assert loaded["b/y"] == make_snapshot("b/y")
 
+    @pytest.mark.parametrize("separator", ["\u2028", "\u2029", "\x85", "\x0c", "\x1c"])
+    def test_texts_with_unicode_line_separators_are_read_back(self, tmp_path, separator):
+        # 2026-12-20: a README with U+2028 broke the whole daily run
+        snapshot = make_snapshot("a/x", description=f"one{separator}two", readme=f"a{separator}b")
+        store = JsonSnapshotStore(tmp_path)
+        store.append(TODAY, [snapshot])
+
+        assert store.load(TODAY) == [snapshot]
+
     def test_the_age_of_the_facts_survives(self, tmp_path):
         store = JsonSnapshotStore(tmp_path)
         store.append(TODAY, [make_snapshot(facts_at=NOW - timedelta(days=2))])
@@ -173,6 +182,12 @@ class TestDailyRecords:
         )  # fmt: skip
         fields.update(changes)
         return DailyRecord(**fields)
+
+    def test_a_language_with_a_unicode_line_separator_is_read_back(self, tmp_path):
+        store = JsonDailyRecordStore(tmp_path)
+        store.save(TODAY, [self.record(language="Odd\u2028Lang")])
+
+        assert store.load(TODAY)[0].language == "Odd\u2028Lang"
 
     def test_records_are_rounded_sorted_and_replaced(self, tmp_path):
         store = JsonDailyRecordStore(tmp_path)
