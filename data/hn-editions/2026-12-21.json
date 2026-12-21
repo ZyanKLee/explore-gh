@@ -1,0 +1,209 @@
+{
+  "format_version": 1,
+  "day": "2026-12-21",
+  "projects": [
+    {
+      "story": {
+        "id": "50979538",
+        "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+        "url": "https://luxir.org/",
+        "points": 151,
+        "comments": 22,
+        "created_at": "2026-12-20T17:54:24+00:00"
+      },
+      "repository_url": "https://github.com/luxir-search/luxir",
+      "project_url": "https://luxir.org/",
+      "description": "search at the speed of light",
+      "language": "C++",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf luxir.org. Repo und Story teilen „luxir“, „search“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50986383",
+        "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+        "url": "https://mitncpulse.dev/",
+        "points": 121,
+        "comments": 66,
+        "created_at": "2026-12-21T05:59:45+00:00"
+      },
+      "repository_url": "https://github.com/nagisanzenin/mitnc-pulse",
+      "project_url": "https://mitncpulse.dev/",
+      "description": "Follow MITNC-1.0 adoption across public GitHub repositories with commit evidence, a searchable dashboard, JSON and RSS.",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf mitncpulse.dev. Repo und Story teilen „mitnc“, „mitncpulse“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "50979374",
+        "title": "Lode Runner 2099 (now with online vs/coop play)",
+        "url": "https://loderunner2099.techpique.com",
+        "points": 91,
+        "comments": 36,
+        "created_at": "2026-12-20T17:41:43+00:00"
+      },
+      "repository_url": "https://github.com/jgbrwn/loderunner2099",
+      "project_url": "https://loderunner2099.techpique.com",
+      "description": "A modern web-based reimagining of the classic Lode Runner game with procedural level generation, multiple themes, and shareable seeds.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "loderunner",
+        "retrogaming"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf loderunner2099.techpique.com. Repo und Story teilen „loderunner2099“."
+      ]
+    },
+    {
+      "story": {
+        "id": "50981562",
+        "title": "Iskierka – programming language for synthetic data generation",
+        "url": "https://github.com/wojfil/iskierka",
+        "points": 81,
+        "comments": 7,
+        "created_at": "2026-12-20T20:53:11+00:00"
+      },
+      "repository_url": "https://github.com/wojfil/iskierka",
+      "project_url": "https://github.com/wojfil/iskierka",
+      "description": "The Iskierka Programming Language",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50979897",
+        "title": "3FS: High Performance Distributed Filesystem",
+        "url": "https://github.com/deepseek-ai/3fs",
+        "points": 282,
+        "comments": 58,
+        "created_at": "2026-12-20T18:22:56+00:00"
+      },
+      "repository_url": "https://github.com/deepseek-ai/3FS",
+      "project_url": "https://github.com/deepseek-ai/3fs",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „ai“",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 8-mal AI-Begriffe („ai“, „llm“, „deepseek“, „chatbot“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50979732",
+        "title": "What models do when humanity disappears",
+        "url": "https://octopus-os.si/experiments/silent-earth/",
+        "points": 102,
+        "comments": 67,
+        "created_at": "2026-12-20T18:09:31+00:00"
+      },
+      "repository_url": "https://github.com/miuuyy/Octopus-SI-OS",
+      "project_url": "https://octopus-os.si/experiments/silent-earth/",
+      "description": "A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-framework",
+        "agentic-os",
+        "ai-agents",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "llm",
+        "macos",
+        "mcp",
+        "operating-system",
+        "research-preview",
+        "rust",
+        "self-modifying"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf octopus-os.si. Repo und Story teilen „octopus“.",
+        "Topics: AI-Begriffe „agent“, „agentic“, „ai agent“, „chatgpt“ …",
+        "Beschreibung: AI-Begriffe „agentic“, „agent“",
+        "README: 39-mal AI-Begriffe („agentic“, „agent“, „codex“, „chatgpt“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "50984249",
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "points": 72,
+        "comments": 7,
+        "created_at": "2026-12-21T01:59:29+00:00"
+      },
+      "repository_url": "https://github.com/FiloSottile/yubikey-agent",
+      "project_url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "description": "yubikey-agent is a seamless ssh-agent for YubiKeys.",
+      "language": "Go",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cryptography",
+        "piv",
+        "smartcard",
+        "ssh",
+        "ssh-agent",
+        "yubikey"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf words.filippo.io. Repo und Story teilen „agent“, „yubikey“.",
+        "Name: AI-Begriffe „agent“",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 45-mal AI-Begriffe („agent“, „ai“)"
+      ]
+    }
+  ]
+}
