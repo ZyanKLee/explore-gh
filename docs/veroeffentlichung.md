@@ -62,6 +62,13 @@ Theme → output/
 - Jede Tagesseite verlinkt den Tag davor und danach, die andere Sektion desselben Tages
   und das Archiv ihrer Plattform.
 - Die Adressen der GitHub-Seiten und -Feeds bleiben, wie sie sind, damit Abos weiterlaufen.
+- **Datum und Kennung eines Feed-Eintrags ändern sich nie.** Veröffentlicht und geändert
+  stehen beide auf 00:00 UTC des Ausgabetags, die Kennung (`id`) folgt aus Tag und Adresse.
+  Nichts davon hängt vom Zeitpunkt des Baus ab, sonst zeigten Feed-Reader alte Tage nach
+  jedem Bau als neu oder geändert. Ein nachgeholter Tag erscheint mit seinem eigenen,
+  älteren Datum. Ein Test sichert das ab. Was sich ändern kann, ist der Inhalt eines alten
+  Eintrags: Ein zurückgezogenes Repo verschwindet auch dort. Reader, die Inhalte
+  vergleichen, können den Eintrag dann als geändert zeigen.
 - Leere Sektion: „Heute nichts gefunden“, in den Foren „Diese Woche nichts gefunden“. Noch keine Ausgabe: „Noch keine Ausgabe“.
 
 ## Ein Eintrag

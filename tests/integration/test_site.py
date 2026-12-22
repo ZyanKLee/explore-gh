@@ -164,6 +164,48 @@ def test_main_and_ai_feed_are_separate_with_one_entry_per_day(site):
     assert "dave/llm" in ai
 
 
+def entry_stamps(feed: str) -> dict[str, tuple[str, str]]:
+    """id -> (published, updated) of each entry of an Atom feed."""
+    return {
+        re.search(r"<id>([^<]*)</id>", entry).group(1): (
+            re.search(r"<published>([^<]*)<", entry).group(1),
+            re.search(r"<updated>([^<]*)<", entry).group(1),
+        )
+        for entry in re.findall(r"<entry>.*?</entry>", feed, re.S)
+    }
+
+
+def test_a_feed_entry_keeps_its_date_and_id_whatever_happens_later(site):
+    """Feed readers mark an entry as new or changed by its id and dates. They come from the
+    day of the edition alone, never from the time of the build."""
+    write_edition(
+        site.data,
+        edition_json("2026-11-12", main=[entry_json("alice/tiny-editor"), entry_json("bob/x")]),
+    )
+    before = entry_stamps(site(site_url="https://example.org")("feed.xml"))
+
+    write_edition(site.data, edition_json("2026-11-13", main=[entry_json("carol/new-tool")]))
+    write_json(
+        site.data / "withdrawn.json",
+        {
+            "format_version": 1,
+            "withdrawals": [
+                {"repository_url": "https://github.com/bob/x", "day": "2026-11-20", "reason": "x"}
+            ],
+        },
+    )
+    after = entry_stamps(site(site_url="https://example.org")("feed.xml"))
+
+    assert before == {
+        "tag:example.org,2026-11-12:/2026/11/12/": (
+            "2026-11-12T00:00:00+00:00",
+            "2026-11-12T00:00:00+00:00",
+        )
+    }
+    assert after.items() >= before.items()
+    assert len(after) == 2
+
+
 def test_feeds_of_a_site_with_an_address_link_in_full_and_pages_stay_relative(site):
     write_edition(site.data, edition_json())
     page = site(site_url="https://example.org/explore/")
