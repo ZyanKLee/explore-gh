@@ -7,11 +7,14 @@ Kept thin on purpose: texts and numbers come from the page models, the theme onl
 
 from dataclasses import dataclass
 from datetime import UTC
+from urllib.parse import urljoin
 
+from feedgenerator import get_tag_uri
 from pelican import signals
 from pelican.contents import Article
 from pelican.urlwrappers import Category
 from pelican.utils import SafeDatetime
+from pelican.writers import Writer
 
 from explore_gh.publication.community_view import (
     PLATFORMS,
@@ -25,6 +28,28 @@ from explore_gh.publication.view import SECTION_TITLES, feed_html, load_github_d
 from explore_gh.publication.withdrawals import load_withdrawn
 
 SECTIONS = ("main", "ai")
+
+# Feed readers know a feed and its entries by their ids, which Pelican derives from the
+# address of the site. The site has moved from here to its own domain; the ids stay, so
+# that readers never show an old entry again as new. Never change this.
+FEED_ID_BASE = "https://zyanklee.github.io/explore-gh/"
+
+
+class StableIdWriter(Writer):
+    """Pelican's writer, with the ids of feeds and entries taken from FEED_ID_BASE."""
+
+    def _create_new_feed(self, feed_type, feed_title, context):
+        feed = super()._create_new_feed(feed_type, feed_title, context)
+        feed.feed["id"] = FEED_ID_BASE
+        return feed
+
+    def _add_item_to_the_feed(self, feed, item):
+        super()._add_item_to_the_feed(feed, item)
+        feed.items[-1]["unique_id"] = get_tag_uri(urljoin(FEED_ID_BASE, item.url), item.date)
+
+
+def stable_id_writer(_pelican):
+    return StableIdWriter
 
 
 @dataclass(frozen=True)
@@ -170,6 +195,7 @@ def write_legal_pages(generator, writer):
 
 
 def register():
+    signals.get_writer.connect(stable_id_writer)
     signals.article_generator_pretaxonomy.connect(add_articles)
     signals.article_writer_finalized.connect(write_list_pages)
     signals.article_writer_finalized.connect(write_legal_pages)

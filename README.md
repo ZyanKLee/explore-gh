@@ -10,7 +10,7 @@ fliegen raus.
 
 Das Ergebnis ist eine statische Website mit Archiven und eigenen Feeds je Liste.
 
-  > [https://zyanklee.github.io/explore-gh/](https://zyanklee.github.io/explore-gh/)
+  > [https://www.argonet.de/](https://www.argonet.de/)
 
 Der Rest dieser Datei beschreibt, wie man die Seite selbst erzeugt und betreibt. Wer nur die
 fertige Seite sehen will, kann den Rest überspringen.

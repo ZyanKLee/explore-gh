@@ -97,7 +97,9 @@ Awesome-Listen bewusst **nicht** verwenden.
   öffentlichen Repos auf GitHub, GitLab und Gitea-/Forgejo-kompatiblen Instanzen
   verfolgt.
 - **Hosting**: GitHub Pages mit GitHub Actions, täglicher Lauf per Cron. Das Repo ist
-  `ZyanKLee/explore-gh`. Die Workflows beschreibt `docs/veroeffentlichung.md`.
+  `ZyanKLee/explore-gh`, die Seite liegt unter `www.argonet.de` (bis 22.12.2026
+  `zyanklee.github.io/explore-gh/`; die Feed-Kennungen behalten diese Adresse). Die
+  Workflows beschreibt `docs/veroeffentlichung.md`.
 - **Token**: klassischer personal access token ohne Scopes (damit ist alles geprüft).
 - **Technik**: Python. Gerendert wird mit Pelican (Jinja2-Vorlagen, eigenes Theme).
   Jeder Tag ist ein Artikel, die AI-Sektion läuft als eigene Kategorie und bekommt
