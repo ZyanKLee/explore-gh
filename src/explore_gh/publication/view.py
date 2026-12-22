@@ -3,7 +3,7 @@
 Publication only knows the JSON format of the editions. See docs/veroeffentlichung.md.
 """
 
-from collections.abc import Set
+from collections.abc import Mapping, Set
 from dataclasses import dataclass
 from datetime import date, datetime
 from html import escape
@@ -80,13 +80,16 @@ class GitHubDay:
         return long_date(self.day)
 
 
-def load_github_days(directory: Path, withdrawn: Set[str] = frozenset()) -> list[GitHubDay]:
-    """All days of the GitHub list, oldest first, without the `withdrawn` repos."""
+def load_github_days(
+    directory: Path, withdrawn: Set[str] = frozenset(), homepages: Mapping[str, str] = {}
+) -> list[GitHubDay]:
+    """All days of the GitHub list, oldest first, without the `withdrawn` repos and with
+    the corrected `homepages` (url_key -> address)."""
     return [
         GitHubDay(
             day=date.fromisoformat(edition["day"]),
-            main=section_view(edition, "main", withdrawn),
-            ai=section_view(edition, "ai", withdrawn),
+            main=section_view(edition, "main", withdrawn, homepages),
+            ai=section_view(edition, "ai", withdrawn, homepages),
         )
         for edition in load_edition_files(directory, "GitHub-Ausgabe")
     ]
@@ -96,7 +99,12 @@ def section_url(day: date, section: str) -> str:
     return f"{SECTION_PREFIXES[section]}{day:%Y/%m/%d}/"
 
 
-def section_view(edition: dict, section: str, withdrawn: Set[str] = frozenset()) -> SectionView:
+def section_view(
+    edition: dict,
+    section: str,
+    withdrawn: Set[str] = frozenset(),
+    homepages: Mapping[str, str] = {},
+) -> SectionView:
     """A withdrawn repo is left out, and those below it move up."""
     day = date.fromisoformat(edition["day"])
     stats = edition["stats"]
@@ -112,7 +120,7 @@ def section_view(edition: dict, section: str, withdrawn: Set[str] = frozenset())
             f"{number(stats['ai_focused'])} als AI-Thema eingestuft"
         ),
         entries=[
-            _entry_view(entry, rank, day, gained_days)
+            _entry_view(entry, rank, day, gained_days, homepages.get(url_key(entry["url"])))
             for rank, entry in enumerate(
                 (e for e in edition["sections"][section] if url_key(e["url"]) not in withdrawn),
                 start=1,
@@ -146,13 +154,15 @@ def feed_html(view: SectionView) -> str:
     return f"<ol>{items}</ol>"
 
 
-def _entry_view(entry: dict, rank: int, day: date, gained_days: int) -> EntryView:
+def _entry_view(
+    entry: dict, rank: int, day: date, gained_days: int, corrected_homepage: str | None = None
+) -> EntryView:
     return EntryView(
         rank=rank,
         repo=entry["repo"],
         url=entry["url"],
         description=entry["description"],
-        homepage=web_url(entry["homepage"]),
+        homepage=web_url(corrected_homepage or entry["homepage"]),
         language=entry["language"],
         license=shown_license(entry["license"]),
         topics=tuple(entry["topics"]),

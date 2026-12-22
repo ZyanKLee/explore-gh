@@ -1,5 +1,6 @@
 """The built site: pages, navigation, feeds and safety."""
 
+import json
 import re
 
 import pytest
@@ -335,6 +336,50 @@ def test_a_withdrawn_repo_disappears_and_the_others_move_up(site):
     for path in ("index.html", "hn/index.html"):
         assert "Warum Platz 1?" in page(path) and "Warum Platz 2?" not in page(path), path
     assert "x.example" not in page("index.html")
+
+
+def test_a_corrected_homepage_replaces_the_stored_one_on_the_page_only(site):
+    stored = edition_json(main=[entry_json("alice/tiny-editor", homepage="https://old.example/x")])
+    path = write_edition(site.data, stored)
+    write_json(
+        site.data / "corrections.json",
+        {
+            "format_version": 1,
+            "homepages": [
+                {
+                    "repository_url": "https://github.com/Alice/tiny-editor/",
+                    "homepage": "https://new.example/",
+                    "day": "2026-12-22",
+                    "reason": "Der Betreiber hat die Website gewechselt.",
+                }
+            ],
+        },
+    )
+    page = site()("index.html")
+
+    assert 'href="https://new.example/"' in page
+    assert "old.example" not in page
+    assert json.loads(path.read_text(encoding="utf-8")) == stored  # the edition stays
+
+
+def test_a_corrected_homepage_must_be_a_web_address(site):
+    write_edition(site.data, edition_json(main=[entry_json("alice/tiny-editor", homepage=None)]))
+    write_json(
+        site.data / "corrections.json",
+        {
+            "format_version": 1,
+            "homepages": [
+                {
+                    "repository_url": "https://github.com/alice/tiny-editor",
+                    "homepage": "javascript:alert(1)",
+                    "day": "2026-12-22",
+                    "reason": "x",
+                }
+            ],
+        },
+    )
+
+    assert "javascript:" not in site()("index.html")
 
 
 def test_a_community_entry_is_headed_by_its_repo_not_by_the_story(site):

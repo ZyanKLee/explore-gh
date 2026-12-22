@@ -40,6 +40,7 @@ def build_site(
                 "LOBSTERS_EDITIONS_PATH": str(data_dir / "lobsters-editions"),
                 "FORUMS_EDITIONS_PATH": str(data_dir / "forums-editions"),
                 "WITHDRAWN_PATH": str(data_dir / "withdrawn.json"),
+                "CORRECTIONS_PATH": str(data_dir / "corrections.json"),
                 "SITENAME": SITE_NAME,
                 "PLAUSIBLE_SCRIPT": plausible_script,
                 "SITEURL": (site_url or "").rstrip("/"),

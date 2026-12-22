@@ -83,6 +83,12 @@ soll sich auf das Projekt richten.
 **Zurückgezogen** (`data/withdrawn.json`, siehe `ausgabe.md`): Das Repo fehlt auf Seite
 und Feed ganz, ohne Hinweis; die Einträge darunter rücken auf.
 
+**Korrekturen** (`data/corrections.json`): Ist eine Angabe in einer alten Ausgabe überholt,
+etwa weil die Projektwebsite umgezogen ist, trägt der Inhaber die neue Adresse dort ein.
+Die Seite zeigt dann sie statt der gespeicherten, die Ausgabe selbst bleibt unverändert.
+Bisher gibt es Korrekturen nur für die Projektwebsite der GitHub-Liste; HN und Foren
+verlinken das Repo direkt. Nur `http`- und `https`-Adressen werden verlinkt.
+
 ## Texte und Zahlen
 
 | Was | Form |
