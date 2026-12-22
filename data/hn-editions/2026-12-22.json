@@ -1,0 +1,295 @@
+{
+  "format_version": 1,
+  "day": "2026-12-22",
+  "projects": [
+    {
+      "story": {
+        "id": "50990681",
+        "title": "OpenAI Voyager",
+        "url": "https://openai.com/index/voyager/",
+        "points": 624,
+        "comments": 410,
+        "created_at": "2026-12-21T13:58:01+00:00"
+      },
+      "repository_url": "https://github.com/openai/jillclimb",
+      "project_url": "https://openai.com/index/voyager/",
+      "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openai.com. Repo und Story teilen „openai“.",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    },
+    {
+      "story": {
+        "id": "50988234",
+        "title": "Working on Servo and improving the web platform for everyone",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "points": 445,
+        "comments": 148,
+        "created_at": "2026-12-21T09:47:28+00:00"
+      },
+      "repository_url": "https://github.com/web-platform-tests/wpt",
+      "project_url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "description": "Test suites for Web platform specs — including WHATWG, W3C, and others",
+      "language": "HTML",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blink",
+        "browser",
+        "dom",
+        "firefox",
+        "gecko",
+        "google-chrome",
+        "html",
+        "javascript",
+        "microsoft-edge",
+        "opera",
+        "safari",
+        "test-automation",
+        "test-runner",
+        "testing",
+        "w3c",
+        "web-development",
+        "web-standards",
+        "webkit",
+        "whatwg"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blogs.igalia.com. Repo und Story teilen „platform“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 6-mal AI-Begriffe („ai“, „llm“)",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    },
+    {
+      "story": {
+        "id": "50994523",
+        "title": "Git 2.98",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "points": 224,
+        "comments": 77,
+        "created_at": "2026-12-21T18:24:44+00:00"
+      },
+      "repository_url": "https://github.com/git/git",
+      "project_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "hacktoberfest",
+        "shell"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.github.com. Repo und Story teilen „git“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    },
+    {
+      "story": {
+        "id": "50999318",
+        "title": "Apple Container (2025)",
+        "url": "https://github.com/apple/container",
+        "points": 213,
+        "comments": 45,
+        "created_at": "2026-12-21T23:42:42+00:00"
+      },
+      "repository_url": "https://github.com/apple/container",
+      "project_url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+      "language": "Swift",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    },
+    {
+      "story": {
+        "id": "50982424",
+        "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+        "url": "https://github.com/vjeux/slean",
+        "points": 61,
+        "comments": 24,
+        "created_at": "2026-12-20T22:13:35+00:00"
+      },
+      "repository_url": "https://github.com/vjeux/slean",
+      "project_url": "https://github.com/vjeux/slean",
+      "description": "A faster, drop-in Lean 4 toolchain across every version — it just works.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "compiler",
+        "formal-verification",
+        "lean4",
+        "rust",
+        "theorem-proving"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 9-mal AI-Begriffe („agent“, „ai“, „coding agent“)",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "50993391",
+        "title": "Pi Roam",
+        "url": "https://pi.dev/roam",
+        "points": 824,
+        "comments": 230,
+        "created_at": "2026-12-21T17:05:56+00:00"
+      },
+      "repository_url": "https://github.com/earendil-works/pi",
+      "project_url": "https://pi.dev/roam",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf pi.dev. Repo und Story teilen „pi“.",
+        "Beschreibung: AI-Begriffe „ai agent“, „llm“, „agent“, „coding agent“",
+        "README: 54-mal AI-Begriffe („coding agent“, „agent“, „ai“, „llm“ …)",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    },
+    {
+      "story": {
+        "id": "50996047",
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "points": 741,
+        "comments": 248,
+        "created_at": "2026-12-21T19:52:37+00:00"
+      },
+      "repository_url": "https://github.com/MonliH/commontraces",
+      "project_url": "https://commontraces.org/",
+      "description": "Contribute your agent logs to accelerate open-source LLM development.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf commontraces.org. Repo und Story teilen „commontraces“.",
+        "Beschreibung: AI-Begriffe „agent“, „llm“",
+        "README: 60-mal AI-Begriffe („agent“, „llm“, „coding agent“, „ai“ …)",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    },
+    {
+      "story": {
+        "id": "50997015",
+        "title": "GNM – Google's new open-source 3D digital human head engine",
+        "url": "https://google.github.io/GNM/",
+        "points": 147,
+        "comments": 20,
+        "created_at": "2026-12-21T20:41:55+00:00"
+      },
+      "repository_url": "https://github.com/google/GNM",
+      "project_url": "https://google.github.io/GNM/",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf google.github.io. Repo und Story teilen „gnm“, „google“.",
+        "Gegengelesen von Copilot: AI als Thema"
+      ]
+    },
+    {
+      "story": {
+        "id": "50989370",
+        "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+        "url": "https://actionmeshv2.rsabathier.com/",
+        "points": 145,
+        "comments": 28,
+        "created_at": "2026-12-21T12:01:44+00:00"
+      },
+      "repository_url": "https://github.com/facebookresearch/actionmeshv2",
+      "project_url": "https://actionmeshv2.rsabathier.com/",
+      "description": "A fast model to generate animated meshes or animated 3D Gaussians from video",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf actionmeshv2.rsabathier.com. Repo und Story teilen „actionmeshv2“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 19-mal AI-Begriffe („huggingface“, „hugging face“, „diffusion model“, „ai“ …)",
+        "Gegengelesen von Copilot: AI als Thema"
+      ]
+    },
+    {
+      "story": {
+        "id": "51001491",
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "url": "https://github.com/day50-dev/unrefuse",
+        "points": 75,
+        "comments": 7,
+        "created_at": "2026-12-22T03:39:25+00:00"
+      },
+      "repository_url": "https://github.com/day50-dev/unrefuse",
+      "project_url": "https://github.com/day50-dev/unrefuse",
+      "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Beschreibung: AI-Begriffe „claude“",
+        "README: 20-mal AI-Begriffe („llm“, „deepseek“, „claude“, „anthropic“ …)",
+        "Gegengelesen von Copilot: unauffällig"
+      ]
+    }
+  ]
+}
