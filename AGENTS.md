@@ -126,7 +126,8 @@ Awesome-Listen bewusst **nicht** verwenden.
 - **Zurückziehen**: Ausgaben bleiben unveränderlich. Ein Repo, das nicht hätte
   erscheinen dürfen, trägt der Inhaber in `data/withdrawn.json` ein. Die Seite lässt es
   dann ohne Hinweis weg, die Einträge darunter rücken auf, neue Ausgaben zeigen es nie
-  wieder.
+  wieder. Eine überholte Projektwebsite korrigiert er in `data/corrections.json`, die
+  Seite zeigt dann die neue Adresse (Issue #20).
 - **Kein Feedback- oder Personalisierungsmechanismus**, um Interessensblasen zu vermeiden.
 
 ## Domain-Driven Design

@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "homepages": [
+    {
+      "repository_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "homepage": "https://databrokers.dev/",
+      "day": "2026-12-22",
+      "reason": "Projektwebsite umgezogen, die alte Adresse wirbt für einen Bezahldienst (Issue #20)."
+    }
+  ]
+}

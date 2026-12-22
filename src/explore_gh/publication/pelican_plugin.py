@@ -20,6 +20,7 @@ from explore_gh.publication.community_view import (
     section_heading,
     section_url,
 )
+from explore_gh.publication.corrections import load_homepages
 from explore_gh.publication.view import SECTION_TITLES, feed_html, load_github_days
 from explore_gh.publication.withdrawals import load_withdrawn
 
@@ -46,11 +47,12 @@ class PageList:
 
 def _lists(settings) -> list[PageList]:
     withdrawn = load_withdrawn(settings.get("WITHDRAWN_PATH"))
+    homepages = load_homepages(settings.get("CORRECTIONS_PATH"))
     lists = [
         PageList(
             slug="github",
             name="GitHub",
-            days=list(reversed(load_github_days(settings["EDITIONS_PATH"], withdrawn))),
+            days=list(reversed(load_github_days(settings["EDITIONS_PATH"], withdrawn, homepages))),
             article_template="article",
             feed_html=feed_html,
             headings=SECTION_TITLES,

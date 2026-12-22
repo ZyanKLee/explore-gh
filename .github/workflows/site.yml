@@ -22,6 +22,7 @@ on:
       - "data/lobsters-editions/**"
       - "data/forums-editions/**"
       - "data/withdrawn.json"
+      - "data/corrections.json"
       - ".github/workflows/site.yml"
   workflow_dispatch:
 
