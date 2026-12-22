@@ -222,7 +222,14 @@ Seite. Der Lauf endet dann rot, damit der Fehler auffällt.
   über den eingebauten Token auf das Copilot-Abo des Repo-Besitzers ab. Fiele das aus,
   wäre der Ausweg ein Fine-grained Token mit „Copilot Requests“ als
   `COPILOT_GITHUB_TOKEN`.
-- **Pages:** unter *Settings → Pages* als Quelle „GitHub Actions“.
+- **Pages:** unter *Settings → Pages* als Quelle „GitHub Actions“, eigene Domain
+  `www.argonet.de` mit „Enforce HTTPS“. Eine `CNAME`-Datei braucht es beim Veröffentlichen
+  über Actions nicht. Die Adresse der Seite liefert `actions/configure-pages`, der Code
+  kennt sie nicht. Die alte Adresse `zyanklee.github.io/explore-gh/` und `argonet.de`
+  leitet GitHub dauerhaft (301) weiter, Abos laufen also weiter.
+- **Kennungen der Feeds:** Sie bleiben auf der alten Adresse
+  (`FEED_ID_BASE` im Pelican-Plugin), sonst zeigten Feed-Reader nach dem Umzug alle
+  Einträge als neu. Nie ändern, auch nicht bei einem weiteren Umzug.
 - **Regeln für `main`:** Verlangt ein Ruleset Pull Requests, muss der tägliche Lauf
   davon ausgenommen sein, sonst scheitert er beim Schreiben ins Repo
   („GH013: Changes must be made through a pull request“). Unter *Settings → Rules →

@@ -198,13 +198,24 @@ def test_a_feed_entry_keeps_its_date_and_id_whatever_happens_later(site):
     after = entry_stamps(site(site_url="https://example.org")("feed.xml"))
 
     assert before == {
-        "tag:example.org,2026-11-12:/2026/11/12/": (
+        "tag:zyanklee.github.io,2026-11-12:/explore-gh/2026/11/12/": (
             "2026-11-12T00:00:00+00:00",
             "2026-11-12T00:00:00+00:00",
         )
     }
     assert after.items() >= before.items()
     assert len(after) == 2
+
+
+def test_feed_ids_keep_the_first_address_of_the_site_after_a_move(site):
+    """The site moved from zyanklee.github.io/explore-gh to its own domain. Readers that
+    know an entry by its id must not see it again as new."""
+    write_edition(site.data, edition_json("2026-11-12", main=[entry_json("alice/tiny-editor")]))
+    feed = site(site_url="https://www.argonet.de")("feed.xml")
+
+    assert "<id>https://zyanklee.github.io/explore-gh/</id>" in feed
+    assert "<id>tag:zyanklee.github.io,2026-11-12:/explore-gh/2026/11/12/</id>" in feed
+    assert 'href="https://www.argonet.de/2026/11/12/"' in feed
 
 
 def test_feeds_of_a_site_with_an_address_link_in_full_and_pages_stay_relative(site):
