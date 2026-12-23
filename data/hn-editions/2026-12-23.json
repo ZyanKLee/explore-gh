@@ -1,0 +1,264 @@
+{
+  "format_version": 1,
+  "day": "2026-12-23",
+  "projects": [
+    {
+      "story": {
+        "id": "51006486",
+        "title": "Linux on Apple Silicon M1-M6",
+        "url": "https://aurorasilicon.org/",
+        "points": 836,
+        "comments": 684,
+        "created_at": "2026-12-22T13:38:26+00:00"
+      },
+      "repository_url": "https://github.com/aurora-silicon/aurora-installer",
+      "project_url": "https://aurorasilicon.org/",
+      "description": "Aurora Silicon installer for Linux",
+      "language": "Swift",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf aurorasilicon.org. Repo und Story teilen „aurorasilicon“, „silicon“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51013015",
+        "title": "The Blood programming language",
+        "url": "https://github.com/anomalyco/blood",
+        "points": 480,
+        "comments": 247,
+        "created_at": "2026-12-22T20:37:35+00:00"
+      },
+      "repository_url": "https://github.com/anomalyco/blood",
+      "project_url": "https://github.com/anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51018472",
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+        "points": 177,
+        "comments": 13,
+        "created_at": "2026-12-23T04:44:21+00:00"
+      },
+      "repository_url": "https://github.com/utmapp/UTM",
+      "project_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "description": "Virtual machines for iOS and macOS",
+      "language": "Swift",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "apple",
+        "emulation",
+        "ios",
+        "jailbreak",
+        "macos",
+        "qemu",
+        "utm",
+        "virtual-machines",
+        "vm"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51004507",
+        "title": "A Little Gift: Inboxctl",
+        "url": "https://xlii.space/eng/little-gift-inboxctl/",
+        "points": 137,
+        "comments": 53,
+        "created_at": "2026-12-22T10:27:33+00:00"
+      },
+      "repository_url": "https://github.com/exlee/inboxctl",
+      "project_url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "description": "Keyboard-driven email client for macOS. License: MIT-NoClaude",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf xlii.space. Repo und Story teilen „inboxctl“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 5-mal AI-Begriffe („ai agent“, „mcp“, „anthropic“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51016887",
+        "title": "Tiny Hat Linux – the new distro for old computers",
+        "url": "https://github.com/xyproto/tinyhat",
+        "points": 85,
+        "comments": 32,
+        "created_at": "2026-12-23T01:16:36+00:00"
+      },
+      "repository_url": "https://github.com/xyproto/tinyhat",
+      "project_url": "https://github.com/xyproto/tinyhat",
+      "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS, SNES, C64, NES, TIC80, ZX Spectrum, Sega etc. games, for demoscene dev, for old x86 PCs with < 512M RAM. Fits on a 1G USB stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game dev in C, Assembly and Lua.",
+      "language": "C",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "arcchlinux",
+        "demoscene",
+        "educational",
+        "game-development",
+        "gamedev",
+        "linux",
+        "linux-custom-image",
+        "linux-distribution",
+        "linux-distro",
+        "liveboot",
+        "raspberry-pi",
+        "raspberry-pi-3",
+        "raspberry-pi-4",
+        "raspberry-pi-5",
+        "retrogamedev",
+        "retrogaming"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "50991945",
+        "title": "Next.js now supports Go route handlers",
+        "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+        "points": 51,
+        "comments": 19,
+        "created_at": "2026-12-21T15:26:51+00:00"
+      },
+      "repository_url": "https://github.com/vercel/next.js",
+      "project_url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+      "description": "The React Framework",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blog",
+        "browser",
+        "compiler",
+        "components",
+        "hybrid",
+        "nextjs",
+        "node",
+        "react",
+        "server-rendering",
+        "ssg",
+        "static",
+        "static-site-generator",
+        "universal",
+        "vercel"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf nextjs.org. Repo und Story teilen „next“, „nextjs“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51016989",
+        "title": "2027 will be a pivotal year for Rust",
+        "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "points": 50,
+        "comments": 29,
+        "created_at": "2026-12-23T01:28:56+00:00"
+      },
+      "repository_url": "https://github.com/NVIDIA/cuda-rust",
+      "project_url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "async",
+        "compiler-backend",
+        "cuda",
+        "gpu",
+        "heterogeneous-computing",
+        "high-performance-computing",
+        "nvidia",
+        "programming-languages",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf smallcultfollowing.com. Repo und Story teilen „rust“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51009503",
+        "title": "You probably want to train your own decision model",
+        "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+        "points": 185,
+        "comments": 41,
+        "created_at": "2026-12-22T16:53:20+00:00"
+      },
+      "repository_url": "https://github.com/Gradiated/grad",
+      "project_url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "fine-tuning",
+        "llm",
+        "lora",
+        "machine-learning",
+        "mlops",
+        "post-training",
+        "training"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf gradiated.com. Repo und Story teilen „gradiated“.",
+        "Topics: AI-Begriffe „ai“, „llm“",
+        "README: 29-mal AI-Begriffe („qwen“, „vllm“, „agent“, „hugging face“ …)"
+      ]
+    }
+  ]
+}

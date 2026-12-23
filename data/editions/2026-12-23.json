@@ -1,0 +1,3187 @@
+{
+  "format_version": 1,
+  "day": "2026-12-23",
+  "growth_window_days": 14,
+  "stats": {
+    "assessed": 2911,
+    "excluded": 2643,
+    "ai_focused": 142
+  },
+  "sections": {
+    "main": [
+      {
+        "rank": 1,
+        "repo": "Setups-Works/getfoss",
+        "url": "https://github.com/Setups-Works/getfoss",
+        "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+        "homepage": "https://getfoss.space",
+        "language": "TypeScript",
+        "topics": [
+          "app-store",
+          "foss",
+          "github-api",
+          "nextjs",
+          "open-source"
+        ],
+        "stars": 1039,
+        "stars_gained": 987,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          46,
+          6,
+          0,
+          1,
+          2,
+          4,
+          1,
+          95,
+          277,
+          38,
+          39,
+          117,
+          69,
+          102,
+          90,
+          85,
+          67
+        ],
+        "created_at": "2026-12-07T05:56:17Z",
+        "pushed_at": "2026-12-23T04:58:22Z",
+        "license": "MIT",
+        "forks": 63,
+        "active_authors": 3,
+        "score": 84.87742581009567,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 59.127425810095666,
+            "reason": "+987 Sterne in 14 Tagen bei 1.039 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "3 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 11 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 0.75,
+            "reason": "Besitzerkonto besteht seit 3 Monaten"
+          },
+          {
+            "kind": "ai_commits",
+            "weight": -5.0,
+            "reason": "33% der letzten Commits mit AI-Beteiligung (30 von 90)"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "linux",
+            "weight": 20.0,
+            "reason": "Für Linux („linux“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "repo": "georgewoodall82/lv-studio",
+        "url": "https://github.com/georgewoodall82/lv-studio",
+        "description": "Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents",
+        "homepage": "https://georgewoodall82.github.io/lv-studio/",
+        "language": "Rust",
+        "topics": [
+          "egui",
+          "embedded",
+          "gui",
+          "lvgl",
+          "mcp",
+          "rust",
+          "ui-designer"
+        ],
+        "stars": 87,
+        "stars_gained": 85,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          7,
+          12,
+          0,
+          10,
+          18,
+          21,
+          0,
+          7,
+          5,
+          2,
+          2,
+          1,
+          0
+        ],
+        "created_at": "2026-12-06T18:18:58Z",
+        "pushed_at": "2026-12-22T12:33:06Z",
+        "license": "MIT",
+        "forks": 3,
+        "active_authors": 4,
+        "score": 67.36531680660656,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 38.36531680660656,
+            "reason": "+85 Sterne in 14 Tagen bei 87 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "4 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "continuity",
+            "weight": 5.0,
+            "reason": "Commits in 4 verschiedenen Wochen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 3 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 7 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 4.0,
+            "reason": "Besitzer wirkt an 4 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics (Nebenfunktion): AI-Begriffe „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung (Nebenfunktion): AI-Begriffe „mcp“, „ai agent“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 12-mal AI-Begriffe („mcp“, „ai agent“, „ai“, „agent“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "repo": "hronro/nativewarden",
+        "url": "https://github.com/hronro/nativewarden",
+        "description": "",
+        "homepage": null,
+        "language": "Rust",
+        "topics": [],
+        "stars": 161,
+        "stars_gained": 161,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          31,
+          77,
+          2,
+          26,
+          19,
+          6
+        ],
+        "created_at": "2026-11-28T05:45:15Z",
+        "pushed_at": "2026-12-23T08:23:49Z",
+        "license": "GPL-3.0",
+        "forks": 6,
+        "active_authors": 1,
+        "score": 67.136517520637,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 44.13651752063699,
+            "reason": "+161 Sterne in 14 Tagen bei 161 insgesamt"
+          },
+          {
+            "kind": "continuity",
+            "weight": 5.0,
+            "reason": "Commits in 4 verschiedenen Wochen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 5 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 25 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 11 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 3.0,
+            "reason": "Besitzer wirkt an 3 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "repo": "atoonk/teraplane",
+        "url": "https://github.com/atoonk/teraplane",
+        "description": "A programmable data plane, written in Go",
+        "homepage": "https://teraplane.mintlify.site",
+        "language": "Go",
+        "topics": [],
+        "stars": 187,
+        "stars_gained": 186,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          24,
+          81,
+          38,
+          25,
+          3,
+          1,
+          2,
+          0,
+          7,
+          3,
+          1,
+          1
+        ],
+        "created_at": "2026-12-07T01:18:37Z",
+        "pushed_at": "2026-12-23T05:27:12Z",
+        "license": "Apache-2.0",
+        "forks": 12,
+        "active_authors": 3,
+        "score": 64.32949537654451,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 45.32949537654451,
+            "reason": "+186 Sterne in 14 Tagen bei 187 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "3 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 12 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 1.0,
+            "reason": "Besitzer wirkt an 1 anderen Projekt mit"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "repo": "Modmee/modmee-character-editor",
+        "url": "https://github.com/Modmee/modmee-character-editor",
+        "description": "In-game character editor for GTA VI: body sliders with the game's own names, size, bounce, clothes fit and whole looks. Press F5. A VISE plugin.",
+        "homepage": null,
+        "language": "C++",
+        "topics": [
+          "character-creator",
+          "character-editor",
+          "gta-vi",
+          "gta6",
+          "gta6-mods",
+          "mod",
+          "modding",
+          "vise",
+          "vise-plugin"
+        ],
+        "stars": 235,
+        "stars_gained": 209,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          16,
+          15,
+          12,
+          13,
+          29,
+          11,
+          44,
+          4,
+          15,
+          12,
+          13,
+          8,
+          10,
+          13,
+          10
+        ],
+        "created_at": "2026-12-08T05:02:25Z",
+        "pushed_at": "2026-12-23T05:10:43Z",
+        "license": "GPL-3.0",
+        "forks": 19,
+        "active_authors": 6,
+        "score": 61.08182875026387,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 45.08182875026387,
+            "reason": "+209 Sterne in 14 Tagen bei 235 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 8.0,
+            "reason": "6 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 73 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 15 Tage alt"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "repo": "5wi5wi/RBU-Rust-Bulk-Uninstaller",
+        "url": "https://github.com/5wi5wi/RBU-Rust-Bulk-Uninstaller",
+        "description": "Bulk-uninstall Windows software, clean up what is left, and keep the machine fast.",
+        "homepage": null,
+        "language": "Rust",
+        "topics": [
+          "uninstall",
+          "uninstall-tool",
+          "uninstall-utility",
+          "uninstaller",
+          "uninstaller-script",
+          "uninstaller-tool",
+          "cli",
+          "rust",
+          "rust-cli"
+        ],
+        "stars": 136,
+        "stars_gained": 134,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          9,
+          1,
+          2,
+          3,
+          1,
+          0,
+          2,
+          1,
+          1,
+          2,
+          1,
+          11,
+          97,
+          3
+        ],
+        "created_at": "2026-12-06T16:06:07Z",
+        "pushed_at": "2026-12-23T00:45:16Z",
+        "license": "Apache-2.0",
+        "forks": 7,
+        "active_authors": 1,
+        "score": 57.38511191785823,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 42.38511191785823,
+            "reason": "+134 Sterne in 14 Tagen bei 136 insgesamt"
+          },
+          {
+            "kind": "continuity",
+            "weight": 5.0,
+            "reason": "Commits in 4 verschiedenen Wochen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 3 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 5 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 2.0,
+            "reason": "Besitzer wirkt an 2 anderen Projekten mit"
+          },
+          {
+            "kind": "windows",
+            "weight": -10.0,
+            "reason": "Für Windows („windows“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "repo": "LAP87/OpenDJI",
+        "url": "https://github.com/LAP87/OpenDJI",
+        "description": "Open research, UI mods and internal analog video SDR for DJI Goggles 2 (G2, Pigeon), Goggles 3 and Goggles N3 (G3/N3, Sparrow2). ADB root tooling for G3/N3.",
+        "homepage": null,
+        "language": "C",
+        "topics": [],
+        "stars": 353,
+        "stars_gained": 114,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          172,
+          3,
+          64,
+          31,
+          17,
+          11,
+          6,
+          14,
+          7,
+          5,
+          3,
+          4,
+          5,
+          2,
+          7,
+          1,
+          1
+        ],
+        "created_at": "2026-12-07T09:00:05Z",
+        "pushed_at": "2026-12-23T07:39:21Z",
+        "license": "MIT",
+        "forks": 86,
+        "active_authors": 4,
+        "score": 57.25810010481129,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 32.25810010481129,
+            "reason": "+114 Sterne in 14 Tagen bei 353 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "4 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 12 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 12 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 10 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "repo": "M-Abozaid/airusb",
+        "url": "https://github.com/M-Abozaid/airusb",
+        "description": "Share a USB printer, scanner or flash drive over Wi-Fi with an ESP32-S3 (USB/IP, ESPHome). 400-700 KB/s.  https://www.youtube.com/shorts/Lf9IfXzM9x8",
+        "homepage": null,
+        "language": "C++",
+        "topics": [
+          "esp32-s3",
+          "esphome",
+          "printer",
+          "usb-over-ip",
+          "usbip"
+        ],
+        "stars": 240,
+        "stars_gained": 116,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          23,
+          10,
+          49,
+          2,
+          29,
+          27,
+          19,
+          11,
+          11,
+          8,
+          8,
+          6,
+          7,
+          5,
+          2,
+          2,
+          5,
+          1,
+          4
+        ],
+        "created_at": "2026-12-04T15:52:55Z",
+        "pushed_at": "2026-12-22T06:40:14Z",
+        "license": "GPL-3.0",
+        "forks": 26,
+        "active_authors": 2,
+        "score": 56.434641620012115,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 34.997141620012115,
+            "reason": "+116 Sterne in 14 Tagen bei 240 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "continuity",
+            "weight": 5.0,
+            "reason": "Commits in 4 verschiedenen Wochen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 18 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 10 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 5 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_commits",
+            "weight": -6.5625,
+            "reason": "44% der letzten Commits mit AI-Beteiligung (7 von 16)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "repo": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+        "homepage": null,
+        "language": "C++",
+        "topics": [],
+        "stars": 8306,
+        "stars_gained": 1987,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          268,
+          514,
+          1570,
+          1115,
+          512,
+          790,
+          559,
+          991,
+          555,
+          206,
+          107,
+          103,
+          138,
+          104,
+          40,
+          44,
+          174,
+          130,
+          119,
+          80,
+          79,
+          108
+        ],
+        "created_at": "2026-12-02T08:36:55Z",
+        "pushed_at": "2026-12-20T17:05:09Z",
+        "license": "Apache-2.0",
+        "forks": 534,
+        "active_authors": 5,
+        "score": 55.11366157705224,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 49.11366157705224,
+            "reason": "+1.987 Sterne in 14 Tagen bei 8.306 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 8.0,
+            "reason": "5 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 85 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 21 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 4 Jahren"
+          },
+          {
+            "kind": "windows",
+            "weight": -10.0,
+            "reason": "Für Windows („windows“)"
+          },
+          {
+            "kind": "apple",
+            "weight": -10.0,
+            "reason": "Für macOS oder iOS („mac“, „macos“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "repo": "FireBurn/Vino",
+        "url": "https://github.com/FireBurn/Vino",
+        "description": "Rust DRM driver for DisplayLink DL3 docks (some components withheld)",
+        "homepage": "https://vino.fireburn.co.uk",
+        "language": "Rust",
+        "topics": [],
+        "stars": 246,
+        "stars_gained": 90,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          19,
+          57,
+          61,
+          1,
+          18,
+          18,
+          8,
+          3,
+          3,
+          5,
+          1,
+          0,
+          2,
+          1,
+          1,
+          21,
+          15,
+          9,
+          3
+        ],
+        "created_at": "2026-12-04T12:02:17Z",
+        "pushed_at": "2026-12-21T16:58:40Z",
+        "license": null,
+        "forks": 45,
+        "active_authors": 1,
+        "score": 54.36282465694113,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 31.36282465694113,
+            "reason": "+90 Sterne in 14 Tagen bei 246 insgesamt"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 4 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 18 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 17 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 22 anderen Projekten mit"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "repo": "jbl2024/interfaces",
+        "url": "https://github.com/jbl2024/interfaces",
+        "description": "",
+        "homepage": null,
+        "language": "HTML",
+        "topics": [],
+        "stars": 100,
+        "stars_gained": 100,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          29,
+          40,
+          10,
+          6,
+          0,
+          4,
+          4,
+          7
+        ],
+        "created_at": "2026-12-08T10:05:48Z",
+        "pushed_at": "2026-12-22T10:40:04Z",
+        "license": "MIT",
+        "forks": 11,
+        "active_authors": 1,
+        "score": 50.0,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 40.0,
+            "reason": "+100 Sterne in 14 Tagen bei 100 insgesamt"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 14 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 17 Jahren"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "repo": "versodv/noexcuse-fg",
+        "url": "https://github.com/versodv/noexcuse-fg",
+        "description": "NoExcuse-FG — ML Frame Generation (2×–6×) for RDNA 4, 3, and 2",
+        "homepage": "https://github.com/versodv/noexcuse-fg/releases/latest",
+        "language": "C++",
+        "topics": [
+          "directx-12",
+          "frame-generation",
+          "fsr4",
+          "rdna",
+          "rdna2",
+          "rdna3",
+          "rdna3-5",
+          "rdna4",
+          "amd",
+          "amd-radeon",
+          "dx12",
+          "fidelityfx",
+          "frame-pacing",
+          "fsr",
+          "mfg",
+          "multi-frame-generation",
+          "rx-6000",
+          "rx-9000",
+          "windows",
+          "rx-7000"
+        ],
+        "stars": 84,
+        "stars_gained": 83,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          39,
+          40,
+          1
+        ],
+        "created_at": "2026-11-29T19:33:30Z",
+        "pushed_at": "2026-12-22T23:47:14Z",
+        "license": "NOASSERTION",
+        "forks": 4,
+        "active_authors": 1,
+        "score": 46.266988997124216,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 38.266988997124216,
+            "reason": "+83 Sterne in 14 Tagen bei 84 insgesamt"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 4 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 23 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 6 Jahren"
+          },
+          {
+            "kind": "windows",
+            "weight": -10.0,
+            "reason": "Für Windows („windows“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "repo": "JaxeMaster/Jaxe",
+        "url": "https://github.com/JaxeMaster/Jaxe",
+        "description": "",
+        "homepage": null,
+        "language": "HLSL",
+        "topics": [],
+        "stars": 95,
+        "stars_gained": 73,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          4,
+          5,
+          4,
+          6,
+          7,
+          6,
+          4,
+          2,
+          4,
+          6,
+          10,
+          4,
+          0,
+          6,
+          3,
+          3,
+          12
+        ],
+        "created_at": "2026-12-06T13:32:48Z",
+        "pushed_at": "2026-12-22T09:44:10Z",
+        "license": "GPL-3.0",
+        "forks": 15,
+        "active_authors": 5,
+        "score": 40.8670476317496,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 34.9670476317496,
+            "reason": "+73 Sterne in 14 Tagen bei 95 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 8.0,
+            "reason": "5 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "ai_commits",
+            "weight": -2.1,
+            "reason": "14% der letzten Commits mit AI-Beteiligung (14 von 100)"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: .agents, AGENTS.md, CLAUDE.md"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "repo": "Kuddev/reimv",
+        "url": "https://github.com/Kuddev/reimv",
+        "description": "ReimV — Cross-platform vphone & iOS / Darwin ARM64 virtualization workbench (Go + Mujica + FastQVM)",
+        "homepage": "https://reimv.ketty.ccwu.cc",
+        "language": "Go",
+        "topics": [
+          "arm64",
+          "darwin",
+          "ios",
+          "ipa",
+          "mcp",
+          "qemu",
+          "virtualization",
+          "vphone",
+          "windows",
+          "reimv"
+        ],
+        "stars": 94,
+        "stars_gained": 94,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          49,
+          35,
+          8
+        ],
+        "created_at": "2026-12-04T01:39:47Z",
+        "pushed_at": "2026-12-22T08:53:04Z",
+        "license": "Apache-2.0",
+        "forks": 16,
+        "active_authors": 1,
+        "score": 23.96255707199397,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 39.46255707199397,
+            "reason": "+94 Sterne in 14 Tagen bei 94 insgesamt"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 19 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 1.5,
+            "reason": "Besitzerkonto besteht seit 6 Monaten"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 3.0,
+            "reason": "Besitzer wirkt an 3 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "windows",
+            "weight": -10.0,
+            "reason": "Für Windows („windows“)"
+          },
+          {
+            "kind": "apple",
+            "weight": -10.0,
+            "reason": "Für macOS oder iOS („ios“)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics (Nebenfunktion): AI-Begriffe „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 7-mal AI-Begriffe („ai“, „mcp“, „agent“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "rank": 1,
+        "repo": "anshpay/simbox",
+        "url": "https://github.com/anshpay/simbox",
+        "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+        "homepage": null,
+        "language": "Python",
+        "topics": [
+          "apple",
+          "devtools",
+          "ios-simulator",
+          "kvm",
+          "linux",
+          "macos",
+          "qemu",
+          "swift",
+          "swiftui",
+          "vulkan",
+          "x86sim",
+          "xcode"
+        ],
+        "stars": 3756,
+        "stars_gained": 3756,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          975,
+          779,
+          983,
+          345,
+          233,
+          149,
+          73,
+          53,
+          59,
+          33,
+          26,
+          18,
+          19,
+          11
+        ],
+        "created_at": "2026-12-08T11:49:20Z",
+        "pushed_at": "2026-12-23T06:38:30Z",
+        "license": "MIT",
+        "forks": 342,
+        "active_authors": 2,
+        "score": 112.49451167188147,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 71.49451167188147,
+            "reason": "+3.756 Sterne in 14 Tagen bei 3.756 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 10 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 14 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 7.0,
+            "reason": "Besitzerkonto besteht seit 2 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 4.0,
+            "reason": "Besitzer wirkt an 4 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md, CLAUDE.md"
+          },
+          {
+            "kind": "linux",
+            "weight": 20.0,
+            "reason": "Für Linux („linux“)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 76-mal AI-Begriffe („ai“, „coding agent“, „agent“, „claude“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "repo": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "homepage": null,
+        "language": "Rust",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ],
+        "stars": 36417,
+        "stars_gained": 21361,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2064,
+          4001,
+          2127,
+          2131,
+          1432,
+          1426,
+          69,
+          1806,
+          1990,
+          1262,
+          763,
+          3643,
+          3163,
+          2305,
+          1207,
+          1134,
+          1183,
+          872,
+          864,
+          1173,
+          982,
+          820
+        ],
+        "created_at": "2026-12-02T18:09:07Z",
+        "pushed_at": "2026-12-23T03:53:00Z",
+        "license": "GPL-3.0",
+        "forks": 2789,
+        "active_authors": 7,
+        "score": 96.95576719662023,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 76.45576719662023,
+            "reason": "+21.361 Sterne in 14 Tagen bei 36.417 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 8.0,
+            "reason": "7 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 19 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 20 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 2.5,
+            "reason": "Besitzerkonto besteht seit 10 Monaten"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 15 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „ai agent“, „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „ai agent“, „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 46-mal AI-Begriffe („ai agent“, „mcp“, „agent“, „agent skill“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "repo": "doorlessai/explainer-video",
+        "url": "https://github.com/doorlessai/explainer-video",
+        "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+        "homepage": "https://doorlessai.github.io/explainer-video/",
+        "language": "HTML",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "code-animation",
+          "codex",
+          "explainer-video",
+          "faceless-youtube",
+          "google-antigravity",
+          "motion-graphics",
+          "threejs",
+          "webgl",
+          "claude-skills",
+          "codex-skill",
+          "cursor",
+          "data-visualization",
+          "manim",
+          "mcp-server",
+          "product-launch",
+          "remotion",
+          "video-generation",
+          "youtube-automation"
+        ],
+        "stars": 5558,
+        "stars_gained": 5367,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          76,
+          64,
+          49,
+          40,
+          26,
+          72,
+          159,
+          75,
+          1172,
+          623,
+          562,
+          435,
+          362,
+          351,
+          608,
+          530,
+          352
+        ],
+        "created_at": "2026-12-06T11:32:02Z",
+        "pushed_at": "2026-12-20T11:53:42Z",
+        "license": "MIT",
+        "forks": 887,
+        "active_authors": 3,
+        "score": 83.94817057842268,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 73.94817057842268,
+            "reason": "+5.367 Sterne in 14 Tagen bei 5.558 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "3 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 4 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „agent skill“, „claude“, „codex“, „mcp“ …"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung (Nebenfunktion): AI-Begriffe „ai“, „claude“, „codex“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 36-mal AI-Begriffe („ai“, „claude“, „codex“, „llm“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "repo": "DeadInternetStudios/unslop-godot",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot",
+        "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+        "homepage": "https://deadinternet.com/",
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agent-skills",
+          "ai-code-review",
+          "claude-code-skill",
+          "code-review",
+          "codex-skill",
+          "cursor-ai",
+          "debugging",
+          "game-testing",
+          "gamedev",
+          "gamedev-tools",
+          "gdscript",
+          "github-actions",
+          "godot",
+          "godot-4",
+          "godot-engine",
+          "godot4",
+          "linter",
+          "mcp-server",
+          "static-analysis"
+        ],
+        "stars": 1349,
+        "stars_gained": 1350,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          388,
+          0,
+          2,
+          952,
+          6,
+          0,
+          1,
+          1
+        ],
+        "created_at": "2026-12-03T14:50:15Z",
+        "pushed_at": "2026-12-20T22:56:15Z",
+        "license": "MIT",
+        "forks": 22,
+        "active_authors": 2,
+        "score": 82.60667536990013,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 62.606675369900124,
+            "reason": "+1.350 Sterne in 14 Tagen bei 1.349 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 19 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 3 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 113 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: .agents, .claude, .cursor"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „agent skill“, „ai agent“, „ai“, „claude“ …"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung (Nebenfunktion): AI-Begriffe „codex“, „claude“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 31-mal AI-Begriffe („ai“, „codex“, „claude“, „agent“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "repo": "chen9965/shift",
+        "url": "https://github.com/chen9965/shift",
+        "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+        "homepage": null,
+        "language": "JavaScript",
+        "topics": [
+          "agent-harness",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "coding-agent",
+          "deepseek",
+          "developer-tools",
+          "git-worktree",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "multi-agent",
+          "opencode",
+          "parallel-processing",
+          "swe-bench",
+          "typescript"
+        ],
+        "stars": 1409,
+        "stars_gained": 1408,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          967,
+          0,
+          423,
+          0,
+          18
+        ],
+        "created_at": "2026-11-30T17:27:36Z",
+        "pushed_at": "2026-12-22T18:46:06Z",
+        "license": "MIT",
+        "forks": 200,
+        "active_authors": 2,
+        "score": 81.9608779310678,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 62.9608779310678,
+            "reason": "+1.408 Sterne in 14 Tagen bei 1.409 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 22 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 3 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 4.0,
+            "reason": "Besitzer wirkt an 4 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „agent“, „ai agent“, „claude“, „codex“ …"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „coding agent“, „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 66-mal AI-Begriffe („coding agent“, „claude“, „codex“, „mcp“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "repo": "papapitufo/atlas",
+        "url": "https://github.com/papapitufo/atlas",
+        "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+        "homepage": null,
+        "language": "JavaScript",
+        "topics": [
+          "architecture",
+          "claude-code",
+          "claude-code-plugin",
+          "codebase-map",
+          "git-history",
+          "visualization"
+        ],
+        "stars": 967,
+        "stars_gained": 967,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          262,
+          251,
+          152,
+          65,
+          90,
+          38,
+          12,
+          20,
+          19,
+          7,
+          7,
+          20,
+          15,
+          9
+        ],
+        "created_at": "2026-12-07T16:42:54Z",
+        "pushed_at": "2026-12-22T03:41:52Z",
+        "license": "MIT",
+        "forks": 71,
+        "active_authors": 17,
+        "score": 81.92727948166004,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 59.70852948166004,
+            "reason": "+967 Sterne in 14 Tagen bei 967 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 8.0,
+            "reason": "17 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 10 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 15 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 13 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 2.0,
+            "reason": "Besitzer wirkt an 2 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_commits",
+            "weight": -5.78125,
+            "reason": "39% der letzten Commits mit AI-Beteiligung (37 von 96)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „claude“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „claude“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 45-mal AI-Begriffe („claude“, „agent“, „ai“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "repo": "stencil-hq/tern",
+        "url": "https://github.com/stencil-hq/tern",
+        "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+        "homepage": "https://stencil.so/tern",
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "cross-platform",
+          "developer-tools",
+          "gpu-rendering",
+          "remote-terminal",
+          "rust",
+          "terminal",
+          "terminal-emulator",
+          "terminal-multiplexer"
+        ],
+        "stars": 2926,
+        "stars_gained": 2926,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          320,
+          132,
+          1681,
+          573,
+          220
+        ],
+        "created_at": "2026-12-08T23:15:03Z",
+        "pushed_at": "2026-12-23T05:36:18Z",
+        "license": "MIT",
+        "forks": 280,
+        "active_authors": 2,
+        "score": 80.82548643578583,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 69.32548643578583,
+            "reason": "+2.926 Sterne in 14 Tagen bei 2.926 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 68 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 14 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 1.5,
+            "reason": "Besitzerkonto besteht seit 6 Monaten"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „ai agent“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 9-mal AI-Begriffe („agent“, „claude“, „codex“, „copilot“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "repo": "vovanphuc/HarmoChrono",
+        "url": "https://github.com/vovanphuc/HarmoChrono",
+        "description": "Reduce background noise, separate vocals from music, and use a voice sample to keep or mute one speaker in real time. Runs locally on CPU or in the browser with WebGPU or WebAssembly.",
+        "homepage": "https://huggingface.co/spaces/VoVanPhuc/HarmoChrono-WebGPU",
+        "language": "JavaScript",
+        "topics": [
+          "audio",
+          "livekit",
+          "noise-suppression",
+          "onnx",
+          "pipecat",
+          "real-time",
+          "speech-enhancement",
+          "voice-ai",
+          "voice-isolation",
+          "webgpu",
+          "chrome-extension",
+          "music-source-separation",
+          "onnxruntime",
+          "target-speaker-extraction",
+          "vocal-separation",
+          "webassembly"
+        ],
+        "stars": 788,
+        "stars_gained": 645,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          111,
+          2,
+          30,
+          29,
+          242,
+          35,
+          26,
+          117,
+          61,
+          54,
+          16,
+          17,
+          13,
+          7,
+          16,
+          5,
+          7
+        ],
+        "created_at": "2026-12-07T05:11:50Z",
+        "pushed_at": "2026-12-23T08:02:55Z",
+        "license": "Apache-2.0",
+        "forks": 139,
+        "active_authors": 3,
+        "score": 73.51439548461693,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 53.514395484616934,
+            "reason": "+645 Sterne in 14 Tagen bei 788 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "3 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 6 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 2.0,
+            "reason": "Besitzer wirkt an 2 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „ai“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 13-mal AI-Begriffe („huggingface“, „hugging face“, „agent“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "repo": "ybouane/melon",
+        "url": "https://github.com/ybouane/melon",
+        "description": "The browser where every project is its own world. Real Chromium, MV2 & MV3 extensions, Claude & Codex agents, local or over SSH. macOS/Windows/Linux/iOS/iPadOS.",
+        "homepage": "https://melon.surf",
+        "language": "TypeScript",
+        "topics": [
+          "arc-browser",
+          "ardia",
+          "browser",
+          "browser-agent",
+          "browser-tools",
+          "browser-use",
+          "claude",
+          "claude-code",
+          "codex",
+          "helium",
+          "helium-browser",
+          "t3-code"
+        ],
+        "stars": 180,
+        "stars_gained": 86,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          31,
+          28,
+          15,
+          1,
+          2,
+          1,
+          1,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          6,
+          14,
+          5,
+          0,
+          1,
+          1,
+          55
+        ],
+        "created_at": "2026-11-30T16:01:52Z",
+        "pushed_at": "2026-12-22T00:17:46Z",
+        "license": "Apache-2.0",
+        "forks": 9,
+        "active_authors": 1,
+        "score": 72.71652240654086,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 32.716522406540854,
+            "reason": "+86 Sterne in 14 Tagen bei 180 insgesamt"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 4 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 22 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 11 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 281 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: .claude, AGENTS.md, CLAUDE.md"
+          },
+          {
+            "kind": "linux",
+            "weight": 20.0,
+            "reason": "Für Linux („linux“)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „agent“, „claude“, „codex“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung (Nebenfunktion): AI-Begriffe „claude“, „codex“, „agent“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 32-mal AI-Begriffe („claude“, „codex“, „ai agent“, „agent“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "repo": "shengshu-ai/Vidu-S3",
+        "url": "https://github.com/shengshu-ai/Vidu-S3",
+        "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+        "homepage": null,
+        "language": "Python",
+        "topics": [],
+        "stars": 2535,
+        "stars_gained": 1458,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          474,
+          31,
+          572,
+          126,
+          200,
+          95,
+          97,
+          96,
+          54,
+          41,
+          26,
+          28,
+          17,
+          21,
+          320,
+          270,
+          67
+        ],
+        "created_at": "2026-12-07T12:41:56Z",
+        "pushed_at": "2026-12-23T04:33:34Z",
+        "license": "NOASSERTION",
+        "forks": 333,
+        "active_authors": 1,
+        "score": 70.63104025713415,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 55.63104025713414,
+            "reason": "+1.458 Sterne in 14 Tagen bei 2.535 insgesamt"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 5 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 15 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 3 Jahren"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: .agents"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 23-mal AI-Begriffe („huggingface“, „hugging face“, „vlm“, „agent“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: AI als Thema"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "repo": "mingzi206-gh/GemBridge",
+        "url": "https://github.com/mingzi206-gh/GemBridge",
+        "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+        "homepage": "https://pypi.org/project/gembridge/",
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "antigravity",
+          "developer-tools",
+          "gemini",
+          "mcp",
+          "sqlite",
+          "tailscale-funnel",
+          "oauth2",
+          "tailscale"
+        ],
+        "stars": 810,
+        "stars_gained": 606,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          23,
+          45,
+          132,
+          120,
+          59,
+          77,
+          111,
+          57,
+          27,
+          11,
+          36,
+          27,
+          19,
+          7,
+          11,
+          30,
+          14
+        ],
+        "created_at": "2026-12-06T10:15:39Z",
+        "pushed_at": "2026-12-21T13:58:48Z",
+        "license": "MIT",
+        "forks": 84,
+        "active_authors": 7,
+        "score": 69.89187835015139,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 51.89187835015138,
+            "reason": "+606 Sterne in 14 Tagen bei 810 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 8.0,
+            "reason": "7 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 13 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 4.0,
+            "reason": "Besitzerkonto besteht seit 1 Jahr"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 1.0,
+            "reason": "Besitzer wirkt an 1 anderen Projekt mit"
+          },
+          {
+            "kind": "ai_files",
+            "weight": -3.0,
+            "reason": "Anweisungsdateien für AI-Agenten: AGENTS.md"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „ai agent“, „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „ai“, „claude“, „mcp“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 69-mal AI-Begriffe („ai“, „claude“, „coding agent“, „mcp“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "repo": "Draftmode25/FeedForward-for-LichtFeld-Studio",
+        "url": "https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio",
+        "description": "FeedForward for LichtFeld Studio turns video and photos into COLMAP datasets for Gaussian splatting using LingBot-Map, VGGT-Omega or LoopMap.",
+        "homepage": "https://draftmode25.github.io/FeedForward-for-LichtFeld-Studio/",
+        "language": "Python",
+        "topics": [],
+        "stars": 210,
+        "stars_gained": 210,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          64,
+          29,
+          2,
+          62,
+          41,
+          9
+        ],
+        "created_at": "2026-12-07T20:23:18Z",
+        "pushed_at": "2026-12-23T06:06:30Z",
+        "license": "GPL-3.0",
+        "forks": 9,
+        "active_authors": 2,
+        "score": 64.44438589467839,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 46.44438589467838,
+            "reason": "+210 Sterne in 14 Tagen bei 210 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 15 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 3 Jahren"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 7-mal AI-Begriffe („hugging face“, „huggingface“, „openai“, „codex“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: AI als Thema"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "repo": "xirtus/soma",
+        "url": "https://github.com/xirtus/soma",
+        "description": "",
+        "homepage": null,
+        "language": "Rust",
+        "topics": [],
+        "stars": 80,
+        "stars_gained": 79,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          49,
+          20,
+          0
+        ],
+        "created_at": "2026-12-05T17:04:41Z",
+        "pushed_at": "2026-12-23T02:24:01Z",
+        "license": "NOASSERTION",
+        "forks": 13,
+        "active_authors": 2,
+        "score": 60.833567167615556,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 37.833567167615556,
+            "reason": "+79 Sterne in 14 Tagen bei 80 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 17 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 12 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 6 anderen Projekten mit"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 12-mal AI-Begriffe („ai“, „llm“, „mcp“, „openai“)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "repo": "Scorp1o117/plinth",
+        "url": "https://github.com/Scorp1o117/plinth",
+        "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+        "homepage": "https://plinth.sc117.org/",
+        "language": "Rust",
+        "topics": [
+          "gguf",
+          "inference-server",
+          "llama-cpp",
+          "llm",
+          "local-ai",
+          "openai-compatible",
+          "quantization",
+          "rust",
+          "tauri",
+          "windows"
+        ],
+        "stars": 211,
+        "stars_gained": 171,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          34,
+          25,
+          7,
+          19,
+          24,
+          17,
+          17,
+          5,
+          5,
+          7,
+          5,
+          15,
+          4,
+          12,
+          9
+        ],
+        "created_at": "2026-12-07T02:58:57Z",
+        "pushed_at": "2026-12-23T09:15:35Z",
+        "license": "Apache-2.0",
+        "forks": 7,
+        "active_authors": 2,
+        "score": 60.432216861000136,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 42.432216861000136,
+            "reason": "+171 Sterne in 14 Tagen bei 211 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 42 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 16 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 5 Jahren"
+          },
+          {
+            "kind": "owner_contributions",
+            "weight": 5.0,
+            "reason": "Besitzer wirkt an 8 anderen Projekten mit"
+          },
+          {
+            "kind": "windows",
+            "weight": -10.0,
+            "reason": "Für Windows („windows“)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Topics: AI-Begriffe „gguf“, „llama“, „llm“, „ai“ …"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „llm“, „hugging face“, „llama“, „openai“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 42-mal AI-Begriffe („language model“, „hugging face“, „openai“, „anthropic“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "repo": "huggingface/oppi",
+        "url": "https://github.com/huggingface/oppi",
+        "description": "Pi agent, optimized on the Hugging Face leaderboard, usable as a Pi plugin",
+        "homepage": null,
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 271,
+        "stars_gained": 271,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          98,
+          66,
+          22,
+          0,
+          25,
+          28,
+          31
+        ],
+        "created_at": "2026-11-27T07:51:51Z",
+        "pushed_at": "2026-12-22T14:51:01Z",
+        "license": "Apache-2.0",
+        "forks": 13,
+        "active_authors": 2,
+        "score": 56.659385817488115,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 48.659385817488115,
+            "reason": "+271 Sterne in 14 Tagen bei 271 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 26 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 9 Jahren"
+          },
+          {
+            "kind": "ai_commits",
+            "weight": -10.0,
+            "reason": "67% der letzten Commits mit AI-Beteiligung (4 von 6)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „agent“, „hugging face“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 17-mal AI-Begriffe („system prompt“, „deepseek“, „qwen“, „codex“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "repo": "vitormenoli/agent-office-3d",
+        "url": "https://github.com/vitormenoli/agent-office-3d",
+        "description": "🏢 An open-source, interactive 3D office for AI agents. Visualize Claude Code agents, monitor their activities in real time, and bring your AI workforce to life. Free, local-first, and customizable.",
+        "homepage": null,
+        "language": "TypeScript",
+        "topics": [],
+        "stars": 141,
+        "stars_gained": 97,
+        "star_history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          18,
+          9,
+          11,
+          13,
+          3,
+          6,
+          6,
+          3,
+          9,
+          10,
+          11,
+          9,
+          4,
+          7,
+          7,
+          6,
+          3
+        ],
+        "created_at": "2026-12-05T05:31:38Z",
+        "pushed_at": "2026-12-21T02:19:14Z",
+        "license": "MIT",
+        "forks": 40,
+        "active_authors": 2,
+        "score": 55.81705627588027,
+        "signals": [
+          {
+            "kind": "momentum",
+            "weight": 36.34646804058615,
+            "reason": "+97 Sterne in 14 Tagen bei 141 insgesamt"
+          },
+          {
+            "kind": "team",
+            "weight": 5.0,
+            "reason": "2 aktive Autoren in 90 Tagen"
+          },
+          {
+            "kind": "engagement",
+            "weight": 5.0,
+            "reason": "Issues von 4 verschiedenen Personen"
+          },
+          {
+            "kind": "new_project",
+            "weight": 3.0,
+            "reason": "Neues Projekt, 18 Tage alt"
+          },
+          {
+            "kind": "owner_age",
+            "weight": 10.0,
+            "reason": "Besitzerkonto besteht seit 4 Jahren"
+          },
+          {
+            "kind": "ai_commits",
+            "weight": -3.5294117647058822,
+            "reason": "24% der letzten Commits mit AI-Beteiligung (4 von 17)"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Name: AI-Begriffe „agent“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "Beschreibung: AI-Begriffe „ai agent“, „claude“, „agent“, „ai“"
+          },
+          {
+            "kind": "ai_focus",
+            "weight": 0,
+            "reason": "README: 129-mal AI-Begriffe („agent“, „ai agent“, „ai“, „coding agent“ …)"
+          },
+          {
+            "kind": "review",
+            "weight": 0,
+            "reason": "Gegengelesen von Copilot: unauffällig"
+          }
+        ]
+      }
+    ]
+  }
+}
