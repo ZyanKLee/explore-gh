@@ -1,0 +1,330 @@
+{
+  "format_version": 1,
+  "day": "2026-12-24",
+  "projects": [
+    {
+      "story": {
+        "id": "51025260",
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "points": 361,
+        "comments": 142,
+        "created_at": "2026-12-23T16:29:20+00:00"
+      },
+      "repository_url": "https://github.com/rust-lang/rust",
+      "project_url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "compiler",
+        "language",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf vectorware.com. Repo und Story teilen „rust“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51019777",
+        "title": "Microsoft's 1.4B Buildings",
+        "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "points": 213,
+        "comments": 39,
+        "created_at": "2026-12-23T07:44:01+00:00"
+      },
+      "repository_url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "project_url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "description": "Worldwide building footprints derived from satellite imagery ",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tech.marksblogg.com. Repo und Story teilen „microsoft“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51004801",
+        "title": "WebAssembly components define a canonical ABI for cross-language values",
+        "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+        "points": 96,
+        "comments": 19,
+        "created_at": "2026-12-22T10:58:09+00:00"
+      },
+      "repository_url": "https://github.com/WebAssembly/component-model",
+      "project_url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+      "description": "Repository for design and specification of the Component Model",
+      "language": "WebAssembly",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51016384",
+        "title": "ChromaType: Syntax Highlighting Baked into the Font",
+        "url": "https://paulirish.github.io/chromatype/",
+        "points": 56,
+        "comments": 6,
+        "created_at": "2026-12-23T00:25:44+00:00"
+      },
+      "repository_url": "https://github.com/paulirish/chromatype",
+      "project_url": "https://paulirish.github.io/chromatype/",
+      "description": "syntax highlighting baked directly into a font, thx to OpenType amazingness",
+      "language": "TypeScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf paulirish.github.io. Repo und Story teilen „chromatype“, „paulirish“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51023701",
+        "title": "GLM-5.4 Weights Released",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "points": 342,
+        "comments": 69,
+        "created_at": "2026-12-23T14:42:01+00:00"
+      },
+      "repository_url": "https://github.com/huggingface/transformers",
+      "project_url": "https://huggingface.co/zai-org/GLM-5.4",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "llm",
+        "machine-learning",
+        "model-hub",
+        "natural-language-processing",
+        "nlp",
+        "pretrained-models",
+        "python",
+        "pytorch",
+        "pytorch-transformers",
+        "qwen",
+        "speech-recognition",
+        "transformer",
+        "vlm"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf huggingface.co. Repo und Story teilen „huggingface“.",
+        "Topics: AI-Begriffe „deepseek“, „gemma“, „llm“, „qwen“ …",
+        "README: 83-mal AI-Begriffe („huggingface“, „hugging face“, „ai“, „llm“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51022963",
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "points": 318,
+        "comments": 97,
+        "created_at": "2026-12-23T13:43:24+00:00"
+      },
+      "repository_url": "https://github.com/erfanzar/inferrax",
+      "project_url": "https://github.com/erfanzar/inferrex",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal",
+        "mlx",
+        "moe",
+        "openai-api",
+        "rust",
+        "safetensors",
+        "speculative-decoding"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „anthropic“, „llm“, „openai“",
+        "Beschreibung: AI-Begriffe „llm“",
+        "README: 30-mal AI-Begriffe („llm“, „openai“, „anthropic“, „llama“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51033885",
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/",
+        "points": 282,
+        "comments": 106,
+        "created_at": "2026-12-24T06:01:58+00:00"
+      },
+      "repository_url": "https://github.com/fermionresearch/collider",
+      "project_url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "description": "Open-source local agent CLI for Neutrino-2 and any OpenAI-compatible local server",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf fermionresearch.com. Repo und Story teilen „fermionresearch“.",
+        "Beschreibung: AI-Begriffe „agent“, „openai“",
+        "README: 20-mal AI-Begriffe („agent“, „openai“, „mcp“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51028083",
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "points": 170,
+        "comments": 78,
+        "created_at": "2026-12-23T19:56:25+00:00"
+      },
+      "repository_url": "https://github.com/e2b-dev/E2B",
+      "project_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "code-interpreter",
+        "copilot",
+        "development",
+        "devtools",
+        "gpt",
+        "gpt-4",
+        "javascript",
+        "llm",
+        "nextjs",
+        "openai",
+        "python",
+        "react",
+        "software",
+        "typescript"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf e2b.dev. Repo und Story teilen „e2b“.",
+        "Topics: AI-Begriffe „agent“, „ai“, „ai agent“, „copilot“ …",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „agent“"
+      ]
+    },
+    {
+      "story": {
+        "id": "51031390",
+        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "points": 93,
+        "comments": 34,
+        "created_at": "2026-12-24T00:49:37+00:00"
+      },
+      "repository_url": "https://github.com/NVIDIA/Megatron-LM",
+      "project_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "description": "Framework for distributed pre-training and post-training of generative AI models.",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "distributed-training",
+        "generative-ai",
+        "large-language-models",
+        "mixture-of-experts",
+        "model-parallelism",
+        "multimodal",
+        "reinforcement-learning",
+        "transformers",
+        "vision-language-model"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf huggingface.co. Repo und Story teilen „nvidia“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „generative ai“, „large language model“, „mixture of experts“, „language model“",
+        "Beschreibung: AI-Begriffe „generative ai“",
+        "README: 18-mal AI-Begriffe („hugging face“, „codex“, „llm“, „huggingface“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51011192",
+        "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+        "url": "https://github.com/manurueda/dardo",
+        "points": 86,
+        "comments": 30,
+        "created_at": "2026-12-22T18:44:32+00:00"
+      },
+      "repository_url": "https://github.com/manurueda/dardo",
+      "project_url": "https://github.com/manurueda/dardo",
+      "description": "Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model of your own.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "computer-use",
+        "macos",
+        "rust",
+        "speech-to-text",
+        "voice-assistant"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „ai agent“, „claude“",
+        "Beschreibung: AI-Begriffe „agent“, „claude“, „chatgpt“",
+        "README: 57-mal AI-Begriffe („agent“, „claude“, „chatgpt“, „ai“ …)"
+      ]
+    }
+  ]
+}
