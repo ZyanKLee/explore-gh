@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "day": "2026-12-25",
+  "projects": [
+    {
+      "story": {
+        "id": "51043687",
+        "title": "Ombrine – a web browser written from scratch in Go",
+        "url": "https://github.com/ombrine/ombrine",
+        "points": 79,
+        "comments": 64,
+        "created_at": "2026-12-24T22:37:23+00:00"
+      },
+      "repository_url": "https://github.com/ombrine/ombrine",
+      "project_url": "https://github.com/ombrine/ombrine",
+      "description": "The Ombrine web browser",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51037202",
+        "title": "Show HN: BUSE – Block Devices in Userspace",
+        "url": "https://github.com/guilt/buse",
+        "points": 78,
+        "comments": 37,
+        "created_at": "2026-12-24T13:12:45+00:00"
+      },
+      "repository_url": "https://github.com/guilt/buse",
+      "project_url": "https://github.com/guilt/buse",
+      "description": "Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI)",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "block-device",
+        "encryption",
+        "forensics",
+        "iscsi",
+        "nbd",
+        "reliability-engineering",
+        "rust",
+        "rust-crate",
+        "systems-architecture",
+        "systems-programming",
+        "user-space",
+        "user-space-driver"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 6-mal AI-Begriffe („gpt“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51041036",
+        "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+        "url": "https://github.com/margelo/nitro-ui",
+        "points": 61,
+        "comments": 41,
+        "created_at": "2026-12-24T18:29:22+00:00"
+      },
+      "repository_url": "https://github.com/margelo/nitro-ui",
+      "project_url": "https://github.com/margelo/nitro-ui",
+      "description": "Build native iOS and Android apps with React and TypeScript.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "android",
+        "ios",
+        "mobile",
+        "native",
+        "nitro",
+        "react",
+        "ui",
+        "web"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51024401",
+        "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+        "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+        "points": 53,
+        "comments": 4,
+        "created_at": "2026-12-23T15:29:43+00:00"
+      },
+      "repository_url": "https://github.com/anonrig/rogue-unit",
+      "project_url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "description": "Hunting down rogue code units at SIMD speed. UTF-8/UTF-16 validation and JavaScript's toWellFormed() for Rust: NEON, AVX2, std::simd, zero-copy.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf yagiz.co. Repo und Story teilen „rogue“, „unit“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51042083",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "points": 487,
+        "comments": 212,
+        "created_at": "2026-12-24T20:02:13+00:00"
+      },
+      "repository_url": "https://github.com/openai/codex",
+      "project_url": "https://github.com/openai/codex/issues/70477",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Name: AI-Begriffe „codex“",
+        "Beschreibung: AI-Begriffe „coding agent“",
+        "README: 69-mal AI-Begriffe („codex“, „coding agent“, „openai“, „chatgpt“ …)"
+      ]
+    }
+  ]
+}
