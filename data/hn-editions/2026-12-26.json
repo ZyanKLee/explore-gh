@@ -1,0 +1,353 @@
+{
+  "format_version": 1,
+  "day": "2026-12-26",
+  "projects": [
+    {
+      "story": {
+        "id": "51052051",
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "points": 1075,
+        "comments": 360,
+        "created_at": "2026-12-25T18:01:56+00:00"
+      },
+      "repository_url": "https://github.com/freenet/web",
+      "project_url": "https://freenet.org/about/news/freenet-1-0/",
+      "description": "",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf freenet.org. Repo und Story teilen „freenet“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51049698",
+        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+        "points": 187,
+        "comments": 58,
+        "created_at": "2026-12-25T14:05:26+00:00"
+      },
+      "repository_url": "https://github.com/LadybirdBrowser/ladybird",
+      "project_url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "license_id": "BSD-2-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51049178",
+        "title": "Ruby 4.1.0 Released",
+        "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+        "points": 137,
+        "comments": 2,
+        "created_at": "2026-12-25T13:10:21+00:00"
+      },
+      "repository_url": "https://github.com/ruby/openssl",
+      "project_url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "description": "Provides SSL, TLS and general purpose cryptography.",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "hacktoberfest",
+        "openssl",
+        "ruby",
+        "tls"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf ruby-lang.org. Repo und Story teilen „ruby“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51048456",
+        "title": "Show HN: Open-source Pixel Art games harness",
+        "url": "https://pixelart.studio/",
+        "points": 87,
+        "comments": 55,
+        "created_at": "2026-12-25T11:34:31+00:00"
+      },
+      "repository_url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "project_url": "https://pixelart.studio/",
+      "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+      "language": "Rust",
+      "license_id": "Unlicense",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "lua",
+        "mcp",
+        "pixel-art",
+        "rust",
+        "wasm"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf pixelart.studio. Repo und Story teilen „pixelart“, „studio“.",
+        "Topics (Nebenfunktion): AI-Begriffe „mcp“",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „ai“, „mcp“",
+        "README: 10-mal AI-Begriffe („ai“, „mcp“, „claude“, „codex“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51049653",
+        "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+        "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+        "points": 66,
+        "comments": 3,
+        "created_at": "2026-12-25T14:00:12+00:00"
+      },
+      "repository_url": "https://github.com/ruby/ruby",
+      "project_url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "description": "The Ruby Programming Language",
+      "language": "Ruby",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "jit",
+        "language",
+        "object-oriented",
+        "programming-language",
+        "ruby",
+        "ruby-language",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf codewithrails.com. Repo und Story teilen „ruby“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51051509",
+        "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+        "url": "https://github.com/ErikHellman/kiri/",
+        "points": 59,
+        "comments": 52,
+        "created_at": "2026-12-25T17:15:56+00:00"
+      },
+      "repository_url": "https://github.com/ErikHellman/kiri",
+      "project_url": "https://github.com/ErikHellman/kiri/",
+      "description": "A fast and beautiful looking text editor for macOS",
+      "language": "Swift",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "editor",
+        "text",
+        "text-editor"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51056627",
+        "title": "FTLC is a _fast_ C and C++ compiler",
+        "url": "https://github.com/rysana-os/ftlc",
+        "points": 55,
+        "comments": 34,
+        "created_at": "2026-12-26T02:35:56+00:00"
+      },
+      "repository_url": "https://github.com/rysana-os/ftlc",
+      "project_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51055600",
+        "title": "Bash is the only tool a coding agent needs",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "points": 98,
+        "comments": 95,
+        "created_at": "2026-12-26T00:25:10+00:00"
+      },
+      "repository_url": "https://github.com/y-times-y/ytimesy",
+      "project_url": "https://ytimesy.com/blog/bash-only",
+      "description": "Open-source AI agent harness: a Super agent runs your team of coding agents, on your own machine or in the cloud. Control them remotely from any browser, with your own Claude, ChatGPT or Grok subscription. Don't like something in the app? Just ask it to change.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "ai-software-engineer",
+        "cloud-agents",
+        "coding-agents",
+        "effect-ts",
+        "multi-agent",
+        "tanstack-start"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf ytimesy.com. Repo und Story teilen „ytimesy“.",
+        "Topics: AI-Begriffe „agent“, „ai agent“, „ai“, „coding agent“ …",
+        "Beschreibung: AI-Begriffe „ai agent“, „agent“, „coding agent“, „claude“ …",
+        "README: 47-mal AI-Begriffe („ai agent“, „coding agent“, „agent“, „claude“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51053961",
+        "title": "/visualize (open-source skill to visualize anything)",
+        "url": "https://aaryan1524.github.io/Visualize/",
+        "points": 83,
+        "comments": 12,
+        "created_at": "2026-12-25T21:11:10+00:00"
+      },
+      "repository_url": "https://github.com/Aaryan1524/Visualize",
+      "project_url": "https://aaryan1524.github.io/Visualize/",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "language": "HTML",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "3d",
+        "agent-skill",
+        "agent-skills",
+        "algorithms",
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "data-structures",
+        "education",
+        "explainer",
+        "explorable-explanations",
+        "interactive-learning",
+        "svg",
+        "text-to-speech",
+        "threejs",
+        "visualization"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf aaryan1524.github.io. Repo und Story teilen „aaryan1524“, „visualize“.",
+        "Topics: AI-Begriffe „agent skill“, „claude“, „codex“, „text to speech“",
+        "Beschreibung: AI-Begriffe „agent skill“",
+        "README: 54-mal AI-Begriffe („claude“, „codex“, „agent skill“, „coding agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51051890",
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "points": 79,
+        "comments": 10,
+        "created_at": "2026-12-25T17:48:18+00:00"
+      },
+      "repository_url": "https://github.com/italianconcerto/roguelm",
+      "project_url": "https://github.com/italianconcerto/roguelm",
+      "description": "Refusal removal for open-weight LLMs by rotating MLP neurons",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Beschreibung: AI-Begriffe „llm“",
+        "README: 39-mal AI-Begriffe („language model“, „vllm“, „huggingface“, „gemma“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51051727",
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "points": 69,
+        "comments": 6,
+        "created_at": "2026-12-25T17:35:19+00:00"
+      },
+      "repository_url": "https://github.com/google/adk-python",
+      "project_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-ai",
+        "agents",
+        "agents-sdk",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "genai",
+        "genai-chatbot",
+        "llm",
+        "llms",
+        "multi-agent",
+        "multi-agent-systems",
+        "multi-agents",
+        "multi-agents-collaboration"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf developers.googleblog.com. Repo und Story teilen „adk“, „google“.",
+        "Topics: AI-Begriffe „agent“, „agentic“, „ai“, „ai agent“ …",
+        "Beschreibung: AI-Begriffe „ai agent“",
+        "README: 86-mal AI-Begriffe („agent“, „ai agent“, „agentic“, „multi agent“ …)"
+      ]
+    }
+  ]
+}

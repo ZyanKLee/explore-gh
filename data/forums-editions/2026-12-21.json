@@ -1,0 +1,1602 @@
+{
+  "format_version": 1,
+  "day": "2026-12-21",
+  "projects": [
+    {
+      "story": {
+        "id": "61082527",
+        "title": "Immich Release v4.0.0",
+        "url": "https://immich.app/blog/v4.0.0-release",
+        "discussion_url": "https://feddit.org/post/39525941",
+        "points": 291,
+        "comments": 208,
+        "created_at": "2026-12-19T08:58:33.740231+00:00",
+        "origin": {
+          "name": "Lemmy c/selfhosted@lemmy.world",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/immich-app/walkrs",
+      "project_url": "https://immich.app/blog/v4.0.0-release",
+      "description": "Fast file tree walker for Node.js, built with ripgrep's ignore crate",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf immich.app. Repo und Story teilen „immich“.",
+        "291 Punkte auf Lemmy c/selfhosted@lemmy.world, das 19,4-Fache der Schwelle von 15."
+      ]
+    },
+    {
+      "story": {
+        "id": "22yiyc",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "discussion_url": "https://lobste.rs/s/22yiyc",
+        "points": 112,
+        "comments": 41,
+        "created_at": "2026-12-18T17:19:45.451000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/anthropics/rattle",
+      "project_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "description": "",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf modulovalue.com. Repo und Story teilen „rattle“.",
+        "112 Punkte auf Lobsters, das 11,2-Fache der Schwelle von 10.",
+        "Auch auf Mastodon #rust, 7 Reaktionen.",
+        "Auch auf Mastodon #rust, 2 Reaktionen.",
+        "Auch auf Mastodon #rust, 1 Reaktionen.",
+        "Auch auf Mastodon #rust, 0 Reaktionen.",
+        "Auch auf Mastodon #rust, 0 Reaktionen.",
+        "Auch auf Mastodon #rust, 0 Reaktionen.",
+        "README: 5-mal AI-Begriffe („llm“, „claude“, „ai“, „agent skill“ …)"
+      ],
+      "other_stories": [
+        {
+          "id": "https://mastodon.acm.org/@avandeursen/117812398786923787",
+          "title": "Interesting drop by Anthropic of Rattle, a Rust-like, dependently-typed language supporting end-to-end verification of h",
+          "url": "",
+          "discussion_url": "https://mastodon.acm.org/@avandeursen/117812398786923787",
+          "points": 7,
+          "comments": 2,
+          "created_at": "2026-12-19T10:02:22+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://fediscience.org/@GeorgWeissenbacher/117812857306039992",
+          "title": "So # Anthropic dumped # Rattle , a \"Rust-like, dependently-typed language with contracts\" on us, which verifies contract",
+          "url": "",
+          "discussion_url": "https://fediscience.org/@GeorgWeissenbacher/117812857306039992",
+          "points": 2,
+          "comments": 1,
+          "created_at": "2026-12-19T11:58:58+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@rmathew/117811380604256568",
+          "title": "A vibe-coded Rust-like & Lean-like systems programming language that supports # FormalVerification 🧐: “Rattle”, Anthropi",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@rmathew/117811380604256568",
+          "points": 1,
+          "comments": 1,
+          "created_at": "2026-12-19T05:43:25+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://phpc.social/@albertoarena/117824253972761234",
+          "title": "If Rust seems difficult to learn, what about Rattle? 😅 Anthropic's new Rust-like language, with proofs built in: https:/",
+          "url": "",
+          "discussion_url": "https://phpc.social/@albertoarena/117824253972761234",
+          "points": 0,
+          "comments": 1,
+          "created_at": "2026-12-21T12:17:17+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@camilleroux/117812153926130400",
+          "title": "Rattle, c'est un langage d'Anthropic : du Rust à types dépendants qui prouve vos programmes jusqu'aux octets de l'exécut",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@camilleroux/117812153926130400",
+          "points": 0,
+          "comments": 1,
+          "created_at": "2026-12-19T09:00:05+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@GripNews/117808453378675191",
+          "title": "🌕 Rattle：以 Rust 為靈感、具備依賴型別的驗證式程式語言 ➤ 兼顧強大驗證能力與高效能的系統程式設計語言 ✤ https:// github.com/anthropics/rattle Rattle 是一種受 Rust 啟發的依",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@GripNews/117808453378675191",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-18T17:18:59+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "widi4g",
+        "title": "Working on Servo and improving the web platform for everyone",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "discussion_url": "https://lobste.rs/s/widi4g",
+        "points": 99,
+        "comments": 18,
+        "created_at": "2026-12-21T04:14:58.706000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/web-platform-tests/wpt",
+      "project_url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "description": "Test suites for Web platform specs — including WHATWG, W3C, and others",
+      "language": "HTML",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blink",
+        "browser",
+        "dom",
+        "firefox",
+        "gecko",
+        "google-chrome",
+        "html",
+        "javascript",
+        "microsoft-edge",
+        "opera",
+        "safari",
+        "test-automation",
+        "test-runner",
+        "testing",
+        "w3c",
+        "web-development",
+        "web-standards",
+        "webkit",
+        "whatwg"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blogs.igalia.com. Repo und Story teilen „platform“.",
+        "99 Punkte auf Lobsters, das 9,9-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 6-mal AI-Begriffe („ai“, „llm“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "s0q0jc",
+        "title": "Futhark 1.0 released",
+        "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+        "discussion_url": "https://lobste.rs/s/s0q0jc",
+        "points": 90,
+        "comments": 15,
+        "created_at": "2026-12-24T05:49:05.130000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/diku-dk/futhark",
+      "project_url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "description": ":boom::computer::boom: A data-parallel functional programming language",
+      "language": "Haskell",
+      "license_id": "ISC",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "boom",
+        "compiler",
+        "cuda",
+        "futhark",
+        "gpgpu",
+        "gpu",
+        "hacktoberfest",
+        "hpc",
+        "language",
+        "opencl"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf futhark-lang.org. Repo und Story teilen „futhark“.",
+        "90 Punkte auf Lobsters, das 9,0-Fache der Schwelle von 10."
+      ],
+      "other_stories": [
+        {
+          "id": "vrrbj3",
+          "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+          "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+          "discussion_url": "https://lobste.rs/s/vrrbj3",
+          "points": 18,
+          "comments": 0,
+          "created_at": "2026-12-22T11:10:50.481000-06:00",
+          "origin": {
+            "name": "Lobsters",
+            "reference_points": 10,
+            "min_points": 10,
+            "points_label": "Punkte"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "61135178",
+        "title": "The Linux Community is Privacy Conscious:",
+        "url": "https://flathub.org/en/year-in-review/2026",
+        "discussion_url": "https://lemmy.ml/post/56813626",
+        "points": 118,
+        "comments": 51,
+        "created_at": "2026-12-20T11:56:25.180769+00:00",
+        "origin": {
+          "name": "Lemmy c/linux@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/flathub-infra/website",
+      "project_url": "https://flathub.org/en/year-in-review/2026",
+      "description": "Monorepo with website and API",
+      "language": "TypeScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "flathub",
+        "flatpak",
+        "hacktoberfest",
+        "python",
+        "react",
+        "website"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf flathub.org. Repo und Story teilen „flathub“.",
+        "118 Punkte auf Lemmy c/linux@lemmy.ml, das 7,9-Fache der Schwelle von 15."
+      ]
+    },
+    {
+      "story": {
+        "id": "ccll5t",
+        "title": "Announcing Rust 1.101.0",
+        "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+        "discussion_url": "https://lobste.rs/s/ccll5t",
+        "points": 62,
+        "comments": 6,
+        "created_at": "2026-12-24T09:13:31.758000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/rust-lang/rust",
+      "project_url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "compiler",
+        "language",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.rust-lang.org. Repo und Story teilen „lang“, „rust“, „rustlang“.",
+        "62 Punkte auf Lobsters, das 6,2-Fache der Schwelle von 10.",
+        "Auch auf Lemmy c/rust, 38 Punkte."
+      ],
+      "other_stories": [
+        {
+          "id": "61342813",
+          "title": "Announcing Rust 1.101.0 | Rust Blog",
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "discussion_url": "https://feddit.dk/post/27158732",
+          "points": 38,
+          "comments": 2,
+          "created_at": "2026-12-24T14:25:45.039050+00:00",
+          "origin": {
+            "name": "Lemmy c/rust",
+            "reference_points": 15,
+            "min_points": 15,
+            "points_label": "Punkte"
+          }
+        },
+        {
+          "id": "pod7yi",
+          "title": "Beating optimized CUDA by 18% with ordinary Rust",
+          "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "discussion_url": "https://lobste.rs/s/pod7yi",
+          "points": 10,
+          "comments": 2,
+          "created_at": "2026-12-23T14:32:26.341000-06:00",
+          "origin": {
+            "name": "Lobsters",
+            "reference_points": 10,
+            "min_points": 10,
+            "points_label": "Punkte"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "zofm3d",
+        "title": "mGBA 0.11.0",
+        "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+        "discussion_url": "https://lobste.rs/s/zofm3d",
+        "points": 51,
+        "comments": 1,
+        "created_at": "2026-12-24T07:03:34.357000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/mgba-emu/mgba",
+      "project_url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+      "description": "mGBA Game Boy Advance Emulator",
+      "language": "C",
+      "license_id": "MPL-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "emulator",
+        "game-boy",
+        "game-boy-advance",
+        "game-boy-color",
+        "game-boy-emulator",
+        "gameboy",
+        "gameboy-advance",
+        "gameboy-advance-emulator",
+        "gameboy-color-emulator",
+        "gameboy-emulator",
+        "gba",
+        "mgba"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf mgba.io. Repo und Story teilen „mgba“.",
+        "51 Punkte auf Lobsters, das 5,1-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://hachyderm.io/@kevinbowen/117845083940045710",
+        "title": "Reading the comments on the Pillow thread for people who think that they are entitled to an immediate fix is wild. Can't",
+        "url": "",
+        "discussion_url": "https://hachyderm.io/@kevinbowen/117845083940045710",
+        "points": 25,
+        "comments": 2,
+        "created_at": "2026-12-25T04:34:37+00:00",
+        "origin": {
+          "name": "Mastodon #opensource",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/python-pillow/Pillow",
+      "project_url": "https://github.com/python-pillow/Pillow",
+      "description": "Python Imaging Library (fork)",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "cross-platform",
+        "image",
+        "image-processing",
+        "pil",
+        "pillow",
+        "python",
+        "python-3"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „pillow“.",
+        "25 Reaktionen auf Mastodon #opensource, das 5,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "4ipnyn",
+        "title": "Is this a pigeon? (×300)",
+        "url": "https://johnlian.net/posts/wingdex/",
+        "discussion_url": "https://lobste.rs/s/4ipnyn",
+        "points": 38,
+        "comments": 1,
+        "created_at": "2026-12-19T20:30:47.427000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/jlian/wingdex",
+      "project_url": "https://johnlian.net/posts/wingdex/",
+      "description": "Quickly ID all your bird pics",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "birding",
+        "photography"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf johnlian.net. Repo und Story teilen „wingdex“.",
+        "38 Punkte auf Lobsters, das 3,8-Fache der Schwelle von 10.",
+        "Topics: AI-Begriffe „ai“"
+      ]
+    },
+    {
+      "story": {
+        "id": "wtxxgm",
+        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+        "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+        "discussion_url": "https://lobste.rs/s/wtxxgm",
+        "points": 33,
+        "comments": 21,
+        "created_at": "2026-12-24T02:18:22.371000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/Foxboron/ssh-tpm-agent",
+      "project_url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "description": ":computer: :key: ssh-agent for TPMs",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "go-tpm",
+        "golang",
+        "security",
+        "ssh",
+        "ssh-agent",
+        "tpm",
+        "tpm2"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf mkir.ch. Repo und Story teilen „ssh“, „tpm“.",
+        "33 Punkte auf Lobsters, das 3,3-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "3miz8j",
+        "title": "Nitrokey is now  FIDO Level 2 certified",
+        "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "discussion_url": "https://lobste.rs/s/3miz8j",
+        "points": 33,
+        "comments": 4,
+        "created_at": "2026-12-19T15:14:39.370000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/Nitrokey/nitrokey-3-firmware",
+      "project_url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+      "description": "Nitrokey 3 firmware",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf nitrokey.com. Repo und Story teilen „firmware“, „nitrokey“.",
+        "33 Punkte auf Lobsters, das 3,3-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@dutchtux/117814218860607574",
+        "title": "DOS Finder 1.2.0 is out. New: Kyushiki, a Web Rendering Proxy (WRP) client. And a File Viewer: press F3 to open a file r",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@dutchtux/117814218860607574",
+        "points": 16,
+        "comments": 5,
+        "created_at": "2026-12-19T17:45:14+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/dutchtux3000/dos-finder",
+      "project_url": "https://github.com/dutchtux3000/dos-finder",
+      "description": "A 32-bit DOS graphical file manager that looks like classic Macintosh System 6/7 Finder.",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "file-management",
+        "freedos",
+        "gui-application",
+        "msdos",
+        "retrocomputing"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „dos“, „finder“.",
+        "16 Reaktionen auf Mastodon #foss, das 3,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "61297434",
+        "title": "Lawnchair 16 Beta 1 is here!",
+        "url": "https://lawnchair.app/blog/lawnchair-16/",
+        "discussion_url": "https://piefed.ca/c/opensource@lemmy.ml/p/1148634/lawnchair-16-beta-1-is-here",
+        "points": 40,
+        "comments": 4,
+        "created_at": "2026-12-23T16:50:04.710014+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/LawnchairLauncher/lawnchair",
+      "project_url": "https://lawnchair.app/blog/lawnchair-16/",
+      "description": "No clever tagline needed.",
+      "language": "Java",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "android",
+        "app",
+        "hacktoberfest",
+        "java",
+        "kotlin",
+        "launcher",
+        "launcher3"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf lawnchair.app. Repo und Story teilen „lawnchair“.",
+        "40 Punkte auf Lemmy c/opensource@lemmy.ml, das 2,7-Fache der Schwelle von 15.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "bbzmrx",
+        "title": "My vibe-coded Go WiFi supplicant gets me online",
+        "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+        "discussion_url": "https://lobste.rs/s/bbzmrx",
+        "points": 25,
+        "comments": 5,
+        "created_at": "2026-12-25T02:41:55.519000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/gokrazy/vibe-supplicant",
+      "project_url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "description": "WiFi supplicant for Linux, in Go",
+      "language": "Go",
+      "license_id": "0BSD",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "go",
+        "golang",
+        "linux",
+        "wifi"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf michael.stapelberg.ch. Repo und Story teilen „gokrazy“, „supplicant“, „vibe“.",
+        "25 Punkte auf Lobsters, das 2,5-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://fosstodon.org/@orhun/117836112881216942",
+        "title": "I ported Ratatui to Blood. Meet **Batatui** 🩸 The goal is to find speedups we could bring back to Rust. Blood vs Rust: •",
+        "url": "",
+        "discussion_url": "https://fosstodon.org/@orhun/117836112881216942",
+        "points": 12,
+        "comments": 0,
+        "created_at": "2026-12-23T14:33:10.400000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/orhun/batatui",
+      "project_url": "https://github.com/orhun/batatui",
+      "description": "A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blood",
+        "blood-lang",
+        "ratatui"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „batatui“.",
+        "12 Reaktionen auf Mastodon #rust, das 2,4-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "61054730",
+        "title": "RE-Casa OS appreciation/Glazing Thread!",
+        "url": "https://recasaos.org/",
+        "discussion_url": "https://lemmy.world/post/55877379",
+        "points": 30,
+        "comments": 5,
+        "created_at": "2026-12-18T19:21:47.822316+00:00",
+        "origin": {
+          "name": "Lemmy c/selfhosted@lemmy.world",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/ReCasaOS/CasaOS",
+      "project_url": "https://recasaos.org/",
+      "description": "ReCasaOS: a maintained distribution of CasaOS, the personal cloud OS, after upstream stopped shipping. Docker 29, Ubuntu 26, authenticated shares, Compose editing, TLS.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "casaos",
+        "docker",
+        "docker-compose",
+        "file-manager",
+        "fork",
+        "golang",
+        "home-automation",
+        "home-cloud",
+        "home-server",
+        "homelab",
+        "iot",
+        "nas",
+        "personal-cloud",
+        "private-cloud",
+        "raspberry-pi",
+        "samba",
+        "self-hosted",
+        "selfhosted",
+        "smb",
+        "vuejs"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf recasaos.org. Repo und Story teilen „recasaos“.",
+        "30 Punkte auf Lemmy c/selfhosted@lemmy.world, das 2,0-Fache der Schwelle von 15.",
+        "README: 8-mal AI-Begriffe („mcp“, „ai“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "61166887",
+        "title": "opinions on harmony chat?",
+        "url": "https://mony.lol/",
+        "discussion_url": "https://lemmy.blahaj.zone/post/52083233",
+        "points": 24,
+        "comments": 35,
+        "created_at": "2026-12-21T01:56:46.629907+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/y4my4my4m/harmony",
+      "project_url": "https://mony.lol/",
+      "description": "Federated social app: Discord-style servers and chat with ActivityPub. Vue 3 + Supabase + Tauri.",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf mony.lol. Repo und Story teilen „harmony“.",
+        "24 Punkte auf Lemmy c/opensource@lemmy.ml, das 1,6-Fache der Schwelle von 15.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "m8pr2h",
+        "title": "C Appreciation: curl",
+        "url": "https://aartaka.me/curl.html",
+        "discussion_url": "https://lobste.rs/s/m8pr2h",
+        "points": 16,
+        "comments": 2,
+        "created_at": "2026-12-21T20:51:18.801000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/curl/curl",
+      "project_url": "https://aartaka.me/curl.html",
+      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "client",
+        "curl",
+        "ftp",
+        "gopher",
+        "http",
+        "https",
+        "imaps",
+        "ldap",
+        "libcurl",
+        "library",
+        "mqtt",
+        "pop3",
+        "scp",
+        "sftp",
+        "transfer-data",
+        "transferring-data",
+        "user-agent",
+        "websocket"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf aartaka.me. Repo und Story teilen „curl“.",
+        "16 Punkte auf Lobsters, das 1,6-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "61035945",
+        "title": "Six examples of projects reactions about AI Slop",
+        "url": "https://openresource.dev/articles/ai-slop-contribution-policy/",
+        "discussion_url": "https://programming.dev/post/61035945",
+        "points": 23,
+        "comments": 0,
+        "created_at": "2026-12-18T12:49:18.024619+00:00",
+        "origin": {
+          "name": "Lemmy c/opensource@lemmy.ml",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/Open-reSource/openresource.dev",
+      "project_url": "https://openresource.dev/articles/ai-slop-contribution-policy/",
+      "description": "Repository used for openresource.dev",
+      "language": "MDX",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "articles",
+        "community",
+        "guide",
+        "open-source",
+        "open-source-community",
+        "open-source-software",
+        "opensource",
+        "oss",
+        "website"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf openresource.dev. Repo und Story teilen „openresource“.",
+        "23 Punkte auf Lemmy c/opensource@lemmy.ml, das 1,5-Fache der Schwelle von 15."
+      ],
+      "other_stories": [
+        {
+          "id": "61035688",
+          "title": "The EU CRA for open source maintainers, in few words",
+          "url": "https://openresource.dev/articles/cyber-resilience-act-for-maintainers/",
+          "discussion_url": "https://programming.dev/post/61035688",
+          "points": 21,
+          "comments": 0,
+          "created_at": "2026-12-18T12:42:28.650114+00:00",
+          "origin": {
+            "name": "Lemmy c/opensource@lemmy.ml",
+            "reference_points": 15,
+            "min_points": 15,
+            "points_label": "Punkte"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "aawbfo",
+        "title": "What if I told you Matrix can be 100% metadata private?",
+        "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+        "discussion_url": "https://lobste.rs/s/aawbfo",
+        "points": 14,
+        "comments": 10,
+        "created_at": "2026-12-24T16:39:19.840000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/matrix-org/matrix-spec-proposals",
+      "project_url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+      "description": "Proposals for changes to the matrix specification",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "matrix",
+        "spec"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf matrix.org. Repo und Story teilen „matrix“.",
+        "14 Punkte auf Lobsters, das 1,4-Fache der Schwelle von 10."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "l1bhmq",
+        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+        "url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "discussion_url": "https://lobste.rs/s/l1bhmq",
+        "points": 49,
+        "comments": 12,
+        "created_at": "2026-12-20T19:56:05.121000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/FiloSottile/yubikey-agent",
+      "project_url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "description": "yubikey-agent is a seamless ssh-agent for YubiKeys.",
+      "language": "Go",
+      "license_id": "BSD-3-Clause",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cryptography",
+        "piv",
+        "smartcard",
+        "ssh",
+        "ssh-agent",
+        "yubikey"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf words.filippo.io. Repo und Story teilen „agent“, „yubikey“.",
+        "49 Punkte auf Lobsters, das 4,9-Fache der Schwelle von 10.",
+        "Name: AI-Begriffe „agent“",
+        "Beschreibung: AI-Begriffe „agent“",
+        "README: 49-mal AI-Begriffe („agent“, „ai“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "https://retro-gaiden.com/@PhillipPlays/117827956764232045",
+        "title": "A new version of Pearl is out! 🎉 This update features a major visual overhaul as well as grants Pearl the ability to que",
+        "url": "",
+        "discussion_url": "https://retro-gaiden.com/@PhillipPlays/117827956764232045",
+        "points": 4,
+        "comments": 1,
+        "created_at": "2026-12-22T03:58:57+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/pdschneider/Pearl",
+      "project_url": "https://github.com/pdschneider/Pearl",
+      "description": "Personal Everything Assistant Running Locally",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "chatbot",
+        "customtkinter",
+        "foss",
+        "kokoro-fastapi",
+        "llm",
+        "local",
+        "offline",
+        "ollama",
+        "pearl",
+        "private",
+        "python"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „pearl“.",
+        "4 Reaktionen auf Mastodon #foss, das 0,8-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai“, „chatbot“, „llm“, „ollama“",
+        "README: 12-mal AI-Begriffe („ai“, „ollama“, „tts“)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@Pikapods/117846098908692253",
+        "title": "SparkyFitness v1.14.1 is out for the open-source health and fitness tracker: - Recipe book with cook mode, timers, shopp",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@Pikapods/117846098908692253",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-25T08:52:45+00:00",
+        "origin": {
+          "name": "Mastodon #opensource",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "project_url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+      "language": "TypeScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "fitness",
+        "fitness-app",
+        "fitness-tracker",
+        "health",
+        "health-coaching",
+        "healthcheck",
+        "self-hosted",
+        "selfhosted"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „sparkyfitness“.",
+        "1 Reaktionen auf Mastodon #opensource, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „ai“",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „ai“",
+        "README: 16-mal AI-Begriffe („ai“, „mcp“, „llm“, „ollama“ …)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@Pikapods/117845627536054629",
+          "title": "SparkyFitness v1.14.0 is out for the open-source nutrition and health tracker: - Recipe book with cook mode, timers, sho",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@Pikapods/117845627536054629",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-25T06:52:52+00:00",
+          "origin": {
+            "name": "Mastodon #opensource",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@h4ckernews/117837284371882778",
+        "title": "Dardo, a super fast open source Rust reimplementation of Skydive https:// github.com/manurueda/dardo Comments: https:// ",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@h4ckernews/117837284371882778",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-23T19:31:05+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/manurueda/dardo",
+      "project_url": "https://github.com/manurueda/dardo",
+      "description": "Control your Mac by voice. An open-source alternative to OpenAI Skydive that runs on the Claude plan you already have, through your own Claude Code. Also with a ChatGPT plan or a model of your own. Your voice stays on your Mac. Written in Rust.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "macos",
+        "mcp",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "speech-to-text",
+        "voice-assistant",
+        "voice-control"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „dardo“, „manurueda“.",
+        "1 Reaktionen auf Mastodon #rust, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai agent“, „chatgpt“, „claude“, „codex“ …",
+        "Beschreibung: AI-Begriffe „openai“, „claude“, „chatgpt“",
+        "README: 89-mal AI-Begriffe („ai“, „agent“, „claude“, „chatgpt“ …)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://social.lansky.name/@hn50/117837929300508659",
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive Link: https:// github.com/manurueda/dardo Disc",
+          "url": "",
+          "discussion_url": "https://social.lansky.name/@hn50/117837929300508659",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-23T22:15:06+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://welley.social/g/hndigest/@show/posts/pt_01maj5hsvce2dt6w96k3rh27cc",
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive github.com · 5 points · 0 comments · HN thread",
+          "url": "",
+          "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01maj5hsvce2dt6w96k3rh27cc",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-23T19:20:19.564000+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117837233151733224",
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive https:// github.com/manurueda/dardo # github #",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117837233151733224",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-23T19:18:04+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@ericrall/117830703116745992",
+        "title": "Vahren v0.17.2 is out (Apache-2.0, Apple-notarized Mac + iOS): sovereign offline Private AI Chat, RAM-only Ephemeral Cha",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@ericrall/117830703116745992",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-22T15:37:23+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/ericrall/vahren",
+      "project_url": "https://github.com/ericrall/vahren",
+      "description": "Vahren: Sovereign local-first Private AI Chat, RAM-only Ephemeral Chat, and encrypted personal vault for Mac, iPhone, and Linux (Rust, SwiftUI, Apache-2.0).",
+      "language": "Rust",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "airgap",
+        "encryption",
+        "ios",
+        "linux",
+        "llama-cpp",
+        "local-first",
+        "local-llm",
+        "macos",
+        "post-quantum",
+        "privacy",
+        "private-ai",
+        "rust",
+        "sovereign",
+        "swiftui",
+        "zero-cloud"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „vahren“.",
+        "1 Reaktionen auf Mastodon #rust, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „llama“, „llm“, „ai“",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 31-mal AI-Begriffe („ai“, „hugging face“, „foundation model“, „chatgpt“ …)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@ericrall/117828029654720742",
+          "title": "Vahren v0.17.1 is out (Apache-2.0, Apple-notarized Mac + iOS): sovereign offline Private AI Chat, RAM-only Ephemeral Cha",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@ericrall/117828029654720742",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-22T04:17:30+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@ericrall/117825871596035300",
+          "title": "Vahren v0.17.0 is out (Apache-2.0, Apple-notarized Mac + iOS): sovereign offline Private AI Chat, RAM-only Ephemeral Cha",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@ericrall/117825871596035300",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-21T19:08:40+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@ericrall/117824798233267837",
+          "title": "Vahren v0.16.1 is out (Apache-2.0, Apple-notarized Mac + iOS): sovereign offline Private AI Chat, RAM-only Ephemeral Cha",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@ericrall/117824798233267837",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-21T14:35:42+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@ericrall/117819821334269237",
+          "title": "Vahren v0.16.0 is out (Apache-2.0, Apple-notarized Mac + iOS): sovereign offline Private AI Chat, RAM-only Ephemeral Cha",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@ericrall/117819821334269237",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-20T17:30:01+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@show/posts/pt_01mahanjvsemdvdwf1yvqk1exr",
+        "title": "Show HN: I gave Claude Code a long-term memory and a jawline github.com · 3 points · 1 comments · HN thread TL;DR MEN is",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01mahanjvsemdvdwf1yvqk1exr",
+        "points": 0,
+        "comments": 1,
+        "created_at": "2026-12-23T11:30:31.929000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/brstic/men",
+      "project_url": "https://github.com/brstic/men",
+      "description": "🧠💪 Claude forgets. MEN doesn't. Jacked long-term memory for Claude Code: every decision, every code change, every person and server, carried across sessions and dropped in front of Claude the moment it matters. One Rust binary, on your machine. Never skips memory day.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "memory",
+        "rust",
+        "sqlite"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „men“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai agent“, „claude“, „llm“, „mcp“",
+        "Beschreibung: AI-Begriffe „claude“",
+        "README: 77-mal AI-Begriffe („claude“, „mcp“, „agent“, „codex“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://fosstodon.org/@0x7eaf/117845538372455557",
+        "title": "🔧 BUILD // GitHub Trending — 2026-12-25 Anything named ui-ux-pro-max-skill practically guarantees the resulting frontend",
+        "url": "",
+        "discussion_url": "https://fosstodon.org/@0x7eaf/117845538372455557",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-25T06:30:11.983000+00:00",
+        "origin": {
+          "name": "Mastodon #opensource",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "project_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „max“, „pro“, „skill“.",
+        "0 Reaktionen auf Mastodon #opensource, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai“, „claude“, „codex“, „copilot“",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 174-mal AI-Begriffe („ai“, „chatbot“, „image generation“, „claude“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@show/posts/pt_01manw0vneexcrxeagsspna2vg",
+        "title": "Show HN: Ohmywired helps coding agents talk to each other github.com · 2 points · 0 comments · HN thread TL;DR Show HN p",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01manw0vneexcrxeagsspna2vg",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-25T05:50:44.910000+00:00",
+        "origin": {
+          "name": "Mastodon #opensource",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/ohmywired/omw",
+      "project_url": "https://github.com/ohmywired/omw",
+      "description": "Help your coding agents talk to each other, while your input stays sacred. Built on herdr.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-communication",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "herdr",
+        "herdr-plugin",
+        "multi-agent",
+        "terminal"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „ohmywired“.",
+        "0 Reaktionen auf Mastodon #opensource, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „agent“, „ai agent“, „claude“, „codex“ …",
+        "Beschreibung: AI-Begriffe „coding agent“",
+        "README: 95-mal AI-Begriffe („coding agent“, „agent“, „claude“, „codex“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://social.lansky.name/@hn50/117836218793481535",
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB Link: https:// github.com/erfanzar/inferrex ",
+        "url": "",
+        "discussion_url": "https://social.lansky.name/@hn50/117836218793481535",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-23T15:00:06+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/erfanzar/inferrax",
+      "project_url": "https://github.com/erfanzar/inferrax",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal",
+        "mlx",
+        "moe",
+        "openai-api",
+        "rust",
+        "safetensors",
+        "speculative-decoding"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „erfanzar“, „inferrax“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „anthropic“, „llm“, „openai“",
+        "Beschreibung: AI-Begriffe „llm“",
+        "README: 68-mal AI-Begriffe („openai“, „anthropic“, „hugging face“, „llama“ …)"
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117835971084386539",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB https:// github.com/erfanzar/inferrex # gith",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117835971084386539",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-23T13:57:06+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@h4ckernews/117835967057224997",
+          "title": "Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB https:// github.com/erfanzar/inferrex Comments: https",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@h4ckernews/117835967057224997",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-23T13:56:05+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@nyaomaru/117831406554268822",
+        "title": "changelog-bot v0.14.1 is here! 😻🎉 Today, I'd like to celebrate the amazing contributors behind this release: 💚 noahkhome",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@nyaomaru/117831406554268822",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-22T18:36:17+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/necoz-oss/changelog-bot",
+      "project_url": "https://github.com/necoz-oss/changelog-bot",
+      "description": "Automatic create changelog with AI. 🤖 It provides CLI and github actions. 🚀  https://www.npmjs.com/package/@nyaomaru/changelog-bot",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "anthropic-api",
+        "automation",
+        "changelog",
+        "ci",
+        "ci-cd",
+        "cli",
+        "developer-tools",
+        "devops",
+        "github-actions",
+        "nodejs",
+        "openai-api",
+        "release",
+        "release-notes",
+        "typescript"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „bot“, „changelog“.",
+        "0 Reaktionen auf Mastodon #foss, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „ai“, „anthropic“, „openai“",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „ai“",
+        "README: 10-mal AI-Begriffe („ai“, „openai“, „anthropic“)"
+      ],
+      "found_in_post": true
+    }
+  ]
+}
