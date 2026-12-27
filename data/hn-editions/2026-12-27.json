@@ -1,0 +1,310 @@
+{
+  "format_version": 1,
+  "day": "2026-12-27",
+  "projects": [
+    {
+      "story": {
+        "id": "51060641",
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "points": 351,
+        "comments": 185,
+        "created_at": "2026-12-26T13:08:10+00:00"
+      },
+      "repository_url": "https://github.com/shiolabs/namios",
+      "project_url": "https://namios.dev/#",
+      "description": "Immutable Linux distribution defined by a declarative system file: read-only store, atomic generations, live updates.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "declarative",
+        "immutable",
+        "linux",
+        "linux-distribution",
+        "niri",
+        "wayland"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf namios.dev. Repo und Story teilen „namios“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51052680",
+        "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+        "url": "https://github.com/bazelbuild/bazel/issues/32824",
+        "points": 188,
+        "comments": 43,
+        "created_at": "2026-12-25T19:02:26+00:00"
+      },
+      "repository_url": "https://github.com/bazelbuild/bazel",
+      "project_url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "language": "Java",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "bazel",
+        "build",
+        "build-system",
+        "correct",
+        "fast",
+        "multi-language",
+        "scalable",
+        "test"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51058093",
+        "title": "Bookworm is a 3D PDF reader",
+        "url": "https://github.com/resarytrew/bookworm",
+        "points": 100,
+        "comments": 32,
+        "created_at": "2026-12-26T06:32:15+00:00"
+      },
+      "repository_url": "https://github.com/resarytrew/bookworm",
+      "project_url": "https://github.com/resarytrew/bookworm",
+      "description": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "annotations",
+        "bookworm",
+        "ebook-reader",
+        "github-pages",
+        "indexeddb",
+        "nextjs",
+        "page-flip",
+        "pdf-reader",
+        "pdfjs",
+        "react",
+        "threejs",
+        "typescript",
+        "webgl"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51058779",
+        "title": "Moonotype: A font that runs Lua",
+        "url": "https://moonotype.jross.dev/",
+        "points": 99,
+        "comments": 17,
+        "created_at": "2026-12-26T08:22:22+00:00"
+      },
+      "repository_url": "https://github.com/Cherry/moonotype",
+      "project_url": "https://moonotype.jross.dev/",
+      "description": "A font that runs Lua",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf moonotype.jross.dev. Repo und Story teilen „moonotype“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51069573",
+        "title": "Show HN: An ESP32 Car Gauge",
+        "url": "https://github.com/zhengnanli/round-gauge",
+        "points": 63,
+        "comments": 24,
+        "created_at": "2026-12-27T02:35:48+00:00"
+      },
+      "repository_url": "https://github.com/zhengnanli/round-gauge",
+      "project_url": "https://github.com/zhengnanli/round-gauge",
+      "description": "Round car gauge for an ESP32-S3 AMOLED display: sixteen faces, OBD data over Bluetooth LE, and an offline OpenStreetMap map",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "car-gauge",
+        "esp32-s3",
+        "lvgl",
+        "obd2",
+        "openstreetmap",
+        "pmtiles"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51069516",
+        "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+        "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+        "points": 63,
+        "comments": 13,
+        "created_at": "2026-12-27T02:28:47+00:00"
+      },
+      "repository_url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "project_url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "description": "Free starter Python script that sorts a bank or card CSV export into 2026 IRS Schedule C categories (Line 16b/16c, Line 18, Part V) and flags rows for review.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51062572",
+        "title": "How BART (Balanced Routing Tables) works",
+        "url": "https://gaissmai.github.io/bart/",
+        "points": 51,
+        "comments": 26,
+        "created_at": "2026-12-26T16:00:24+00:00"
+      },
+      "repository_url": "https://github.com/gaissmai/bart",
+      "project_url": "https://gaissmai.github.io/bart/",
+      "description": "The Balanced Routing Table (BART) adapts D.E. Knuth's Allotment Routing Table (ART) algorithm to deliver comparable lookup speeds with superior update efficiency and a significantly smaller memory footprint.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cidr",
+        "cidr-lookup",
+        "cidr-overlap",
+        "ip",
+        "ip-access-list",
+        "ip-lookup",
+        "ip-routing",
+        "ip-subnet",
+        "ipv6",
+        "longest-prefix-match"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf gaissmai.github.io. Repo und Story teilen „bart“, „gaissmai“.",
+        "README: 6-mal AI-Begriffe („ai“, „claude“, „anthropic“)"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51062125",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "points": 236,
+        "comments": 149,
+        "created_at": "2026-12-26T15:29:30+00:00"
+      },
+      "repository_url": "https://github.com/CyberTofue/Superintelligence-1",
+      "project_url": "https://github.com/CyberTofue/Superintelligence-1",
+      "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai",
+        "frontier",
+        "llm",
+        "ml",
+        "nlp",
+        "open-source",
+        "pytorch",
+        "reasoning"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „ai“, „llm“",
+        "Beschreibung: AI-Begriffe „language model“",
+        "README: 59-mal AI-Begriffe („language model“, „huggingface“, „hugging face“, „gpt“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51063954",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "points": 197,
+        "comments": 84,
+        "created_at": "2026-12-26T17:35:31+00:00"
+      },
+      "repository_url": "https://github.com/step-security/dev-machine-guard",
+      "project_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "description": "Scan your dev machine for AI agents, MCP servers, IDE extensions, and suspicious packages - in seconds.",
+      "language": "Go",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "endpoint-security",
+        "mcp-servers",
+        "supply-chain-security",
+        "vscode-extensions"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf stepsecurity.io. Repo und Story teilen „stepsecurity“.",
+        "Topics: AI-Begriffe „ai agent“, „mcp“",
+        "Beschreibung: AI-Begriffe „ai agent“, „mcp“",
+        "README: 75-mal AI-Begriffe („ai agent“, „mcp“, „ai“, „agent“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51070392",
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+        "points": 63,
+        "comments": 4,
+        "created_at": "2026-12-27T04:36:46+00:00"
+      },
+      "repository_url": "https://github.com/KlingAIResearch/WorldFlow",
+      "project_url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "description": "[ICLR 2027] States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tianxingwu.github.io. Repo und Story teilen „worldflow“.",
+        "Beschreibung: AI-Begriffe „text to video“",
+        "README: 34-mal AI-Begriffe („video generation“, „huggingface“, „hugging face“, „text to video“ …)"
+      ]
+    }
+  ]
+}
