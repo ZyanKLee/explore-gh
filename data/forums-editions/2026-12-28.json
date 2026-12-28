@@ -1,0 +1,1059 @@
+{
+  "format_version": 1,
+  "day": "2026-12-28",
+  "projects": [
+    {
+      "story": {
+        "id": "ggkpun",
+        "title": "Moonotype, a font that runs Lua",
+        "url": "https://moonotype.jross.dev/",
+        "discussion_url": "https://lobste.rs/s/ggkpun",
+        "points": 62,
+        "comments": 5,
+        "created_at": "2026-12-26T09:50:37.612000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/Cherry/moonotype",
+      "project_url": "https://moonotype.jross.dev/",
+      "description": "A font that runs Lua",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf moonotype.jross.dev. Repo und Story teilen „moonotype“.",
+        "62 Punkte auf Lobsters, das 6,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "61409943",
+        "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "discussion_url": "https://sh.itjust.works/post/72130753",
+        "points": 85,
+        "comments": 93,
+        "created_at": "2026-12-25T22:39:40.552081+00:00",
+        "origin": {
+          "name": "Lemmy c/programming",
+          "reference_points": 15,
+          "min_points": 15,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/freenet/web",
+      "project_url": "https://freenet.org/about/news/freenet-1-0/",
+      "description": "",
+      "language": "HTML",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf freenet.org. Repo und Story teilen „freenet“.",
+        "85 Punkte auf Lemmy c/programming, das 5,7-Fache der Schwelle von 15.",
+        "Auch auf Lobsters, 37 Punkte.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ],
+      "other_stories": [
+        {
+          "id": "dxvhd8",
+          "title": "Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0/",
+          "discussion_url": "https://lobste.rs/s/dxvhd8",
+          "points": 37,
+          "comments": 13,
+          "created_at": "2026-12-25T22:30:05.027000-06:00",
+          "origin": {
+            "name": "Lobsters",
+            "reference_points": 10,
+            "min_points": 10,
+            "points_label": "Punkte"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "e7py4w",
+        "title": "Rust’s LLM policy doesn’t work",
+        "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+        "discussion_url": "https://lobste.rs/s/e7py4w",
+        "points": 41,
+        "comments": 39,
+        "created_at": "2026-12-27T02:19:01.995000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/rust-lang/rfcs",
+      "project_url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "description": "RFCs for changes to Rust",
+      "language": "Markdown",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "rfc",
+        "rfc-process",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf txt.ltdk.xyz. Repo und Story teilen „rust“.",
+        "41 Punkte auf Lobsters, das 4,1-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "nzyzma",
+        "title": "Ruby 4.1.0 Released",
+        "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+        "discussion_url": "https://lobste.rs/s/nzyzma",
+        "points": 31,
+        "comments": 3,
+        "created_at": "2026-12-25T07:56:29.694000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/ruby/openssl",
+      "project_url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "description": "Provides SSL, TLS and general purpose cryptography.",
+      "language": "C",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c",
+        "hacktoberfest",
+        "openssl",
+        "ruby",
+        "tls"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf ruby-lang.org. Repo und Story teilen „ruby“.",
+        "31 Punkte auf Lobsters, das 3,1-Fache der Schwelle von 10.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "cjqfr9",
+        "title": "Temporal v1.0: temporal_rs is now temporal",
+        "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+        "discussion_url": "https://lobste.rs/s/cjqfr9",
+        "points": 20,
+        "comments": 4,
+        "created_at": "2026-12-21T06:20:06.101000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/boa-dev/temporal",
+      "project_url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+      "description": "A Rust implementation of ECMAScript's Temporal API",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf boajs.dev. Repo und Story teilen „temporal“.",
+        "20 Punkte auf Lobsters, das 2,0-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "mywfba",
+        "title": "2027 will be a pivotal year for Rust",
+        "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "discussion_url": "https://lobste.rs/s/mywfba",
+        "points": 19,
+        "comments": 39,
+        "created_at": "2026-12-22T08:51:38.553000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/NVIDIA/cuda-rust",
+      "project_url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "async",
+        "compiler-backend",
+        "cuda",
+        "gpu",
+        "heterogeneous-computing",
+        "high-performance-computing",
+        "nvidia",
+        "programming-languages",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf smallcultfollowing.com. Repo und Story teilen „rust“.",
+        "19 Punkte auf Lobsters, das 1,9-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@DomCyrus/117847148695788585",
+        "title": "A small preview of what's coming in RustNet v1.9.0: - Privacy mode for screenshots and screen recordings - Automatic det",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@DomCyrus/117847148695788585",
+        "points": 7,
+        "comments": 0,
+        "created_at": "2026-12-25T13:19:43+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/domcyrus/rustnet",
+      "project_url": "https://github.com/domcyrus/rustnet",
+      "description": "See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "android",
+        "cli",
+        "command-line",
+        "dpi",
+        "ebpf",
+        "freebsd",
+        "geoip",
+        "kubernetes",
+        "landlock",
+        "linux",
+        "macos",
+        "netstat-alternative",
+        "network-monitoring",
+        "packet-capture",
+        "process-monitoring",
+        "ratatui",
+        "rust",
+        "seatbelt",
+        "tui",
+        "windows"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „rustnet“.",
+        "7 Reaktionen auf Mastodon #rust, das 1,4-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "b4uvul",
+        "title": "How BART works",
+        "url": "https://gaissmai.github.io/bart/",
+        "discussion_url": "https://lobste.rs/s/b4uvul",
+        "points": 12,
+        "comments": 3,
+        "created_at": "2026-12-26T08:38:31.532000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/gaissmai/bart",
+      "project_url": "https://gaissmai.github.io/bart/",
+      "description": "The Balanced Routing Table (BART) adapts D.E. Knuth's Allotment Routing Table (ART) algorithm to deliver comparable lookup speeds with superior update efficiency and a significantly smaller memory footprint.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cidr",
+        "cidr-lookup",
+        "cidr-overlap",
+        "ip",
+        "ip-access-list",
+        "ip-lookup",
+        "ip-routing",
+        "ip-subnet",
+        "ipv6",
+        "longest-prefix-match"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf gaissmai.github.io. Repo und Story teilen „bart“, „gaissmai“.",
+        "12 Punkte auf Lobsters, das 1,2-Fache der Schwelle von 10.",
+        "README: 6-mal AI-Begriffe („ai“, „claude“, „anthropic“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "abnuoo",
+        "title": "C3 0.8.7 Released",
+        "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+        "discussion_url": "https://lobste.rs/s/abnuoo",
+        "points": 12,
+        "comments": 0,
+        "created_at": "2026-12-26T03:41:11.950000-06:00",
+        "origin": {
+          "name": "Lobsters",
+          "reference_points": 10,
+          "min_points": 10,
+          "points_label": "Punkte"
+        }
+      },
+      "repository_url": "https://github.com/c3lang/c3c",
+      "project_url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+      "description": "Compiler for the C3 language",
+      "language": "C3",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c3",
+        "compiler",
+        "language"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf c3-lang.org. Repo und Story teilen „c3lang“.",
+        "12 Punkte auf Lobsters, das 1,2-Fache der Schwelle von 10."
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@LeakLens/117841641412396259",
+        "title": "To ask a company to delete your data, you shouldn't have to hand it to yet another one. We made an open-source opt-out g",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@LeakLens/117841641412396259",
+        "points": 6,
+        "comments": 0,
+        "created_at": "2026-12-24T13:59:09+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/leak-lens/opt-out",
+      "project_url": "https://github.com/leak-lens/opt-out",
+      "description": "A multi-jurisdiction data protection request generator (GDPR & local laws) helping individuals easily claim their right to be forgotten and demand data deletion.",
+      "language": "JavaScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "civic-tech",
+        "compliance",
+        "data-privacy",
+        "data-protection",
+        "gpdr",
+        "open-source",
+        "opt-out",
+        "privacy",
+        "right-to-be-forgotten"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „opt“, „out“.",
+        "6 Reaktionen auf Mastodon #foss, das 1,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodon.gamedev.place/@Xanatos/117844107591225065",
+        "title": "Tiny Gardener p0.0.14 is live! This release did a lot of internal work once more. But there is a new upgrade, so you can",
+        "url": "",
+        "discussion_url": "https://mastodon.gamedev.place/@Xanatos/117844107591225065",
+        "points": 3,
+        "comments": 2,
+        "created_at": "2026-12-25T00:26:19+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/XanatosX/tiny-gardener",
+      "project_url": "https://github.com/XanatosX/tiny-gardener",
+      "description": "A Godot game about you, planting plants, getting richt, fullfilling your dream.",
+      "language": "GDScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "3d-game",
+        "game",
+        "game-development",
+        "godot",
+        "godot4"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „gardener“, „tiny“.",
+        "3 Reaktionen auf Mastodon #foss, das 0,6-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.gamedev.place/@Xanatos/117849708972408640",
+          "title": "Tiny Gardener p0.0.15 is live! This time, a hotfix. Found an issue where the water can's state was not restored, this is",
+          "url": "",
+          "discussion_url": "https://mastodon.gamedev.place/@Xanatos/117849708972408640",
+          "points": 1,
+          "comments": 1,
+          "created_at": "2026-12-26T00:10:50+00:00",
+          "origin": {
+            "name": "Mastodon #foss",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.gamedev.place/@Xanatos/117838435015496890",
+          "title": "Tiny Gardener p0.0.13 is live! Big changes under the hood, the whole save system was rebuilt. Your old saves migrate aut",
+          "url": "",
+          "discussion_url": "https://mastodon.gamedev.place/@Xanatos/117838435015496890",
+          "points": 0,
+          "comments": 2,
+          "created_at": "2026-12-24T00:23:43+00:00",
+          "origin": {
+            "name": "Mastodon #foss",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://fosstodon.org/@owenrlamont/117851175367003953",
+        "title": "ryl v0.31 is out: the fast Rust YAML linter and formatter. Welcome to YAML formatting, @ biomejs - Biome beats ryl on th",
+        "url": "",
+        "discussion_url": "https://fosstodon.org/@owenrlamont/117851175367003953",
+        "points": 3,
+        "comments": 1,
+        "created_at": "2026-12-26T06:23:45.696000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/owenlamont/ryl",
+      "project_url": "https://github.com/owenlamont/ryl",
+      "description": "Fast YAML linter and formatter written in Rust",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "formatter",
+        "linter",
+        "rust",
+        "yaml"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „ryl“.",
+        "3 Reaktionen auf Mastodon #rust, das 0,6-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://accioly.social/@anthony/117854265155463470",
+        "title": "1/3 - I've built a thing! https:// github.com/aaccioly-open-sourc e/idea-group-by-annotation-plugin This is a simple Int",
+        "url": "",
+        "discussion_url": "https://accioly.social/@anthony/117854265155463470",
+        "points": 2,
+        "comments": 1,
+        "created_at": "2026-12-26T19:29:32+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/aaccioly-open-source/idea-group-by-annotation-plugin",
+      "project_url": "https://github.com/aaccioly-open-source/idea-group-by-annotation-plugin",
+      "description": "An IntelliJ IDEA plugin that groups fields and methods by their annotations in the Structure View.",
+      "language": "Kotlin",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „aaccioly“, „annotation“, „group“, „idea“ ….",
+        "2 Reaktionen auf Mastodon #foss, das 0,4-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://hachyderm.io/@Principia/117836880507767948",
+        "title": "Since the latest release of Principia there have been reports about the Windows version being malware, citing a large am",
+        "url": "",
+        "discussion_url": "https://hachyderm.io/@Principia/117836880507767948",
+        "points": 2,
+        "comments": 1,
+        "created_at": "2026-12-23T17:48:23+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/Bithack/principia",
+      "project_url": "https://github.com/Bithack/principia",
+      "description": "Open source physics-based sandbox game with electronic circuitry, mechanics, robots, puzzles, Lua scripting and more.",
+      "language": "C++",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "android",
+        "cpp",
+        "game",
+        "linux",
+        "lua",
+        "physics-simulation",
+        "sandbox-game",
+        "sdl3",
+        "simulation",
+        "windows"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „principia“.",
+        "2 Reaktionen auf Mastodon #foss, das 0,4-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://social.lansky.name/@hn50/117854483657978417",
+        "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust Link: https:// github.com/bazelbuild/bazel/is sues/32824",
+        "url": "",
+        "discussion_url": "https://social.lansky.name/@hn50/117854483657978417",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-26T20:25:06+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/bazelbuild/bazel",
+      "project_url": "https://github.com/bazelbuild/bazel",
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "language": "Java",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "bazel",
+        "build",
+        "build-system",
+        "correct",
+        "fast",
+        "multi-language",
+        "scalable",
+        "test"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „bazel“, „bazelbuild“.",
+        "1 Reaktionen auf Mastodon #rust, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@GripNews/117854459019812907",
+          "title": "🌗 專案天金：將 Bazel 從 Java 漸進式移植到 Rust ➤ 突破 JVM 瓶頸，Bazel 啟動大規模 Rust 移植計畫 ✤ https:// github.com/bazelbuild/bazel/is sues/32824",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@GripNews/117854459019812907",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-26T20:18:50+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@h4ckernews/117854369796206425",
+          "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust https:// github.com/bazelbuild/bazel/is sues/32824 Comme",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@h4ckernews/117854369796206425",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-26T19:56:08+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        },
+        {
+          "id": "https://mastodon.social/@CuratedHackerNews/117853960681092450",
+          "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust https:// github.com/bazelbuild/bazel/is sues/32824 # git",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@CuratedHackerNews/117853960681092450",
+          "points": 0,
+          "comments": 0,
+          "created_at": "2026-12-26T18:12:06+00:00",
+          "origin": {
+            "name": "Mastodon #rust",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@irbis_sh/117854401669094939",
+        "title": "Zen v0.32.0 is out! 🚀 New: Zen in the macOS menu bar, protection status in the menu bar and tray, support for $denyallow",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@irbis_sh/117854401669094939",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-26T20:04:15+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/irbis-sh/zen-desktop",
+      "project_url": "https://github.com/irbis-sh/zen-desktop",
+      "description": "System-wide ad-blocker and privacy guard for Windows, macOS and Linux.",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ad-block",
+        "ad-blocker",
+        "ad-blocking",
+        "adblock",
+        "adblocker",
+        "adblocking",
+        "ads",
+        "anti-tracking",
+        "content-blocker",
+        "digital-wellbeing",
+        "distraction-blocker",
+        "hosts-file",
+        "linux",
+        "macos",
+        "privacy",
+        "privacy-protection",
+        "privacy-tools",
+        "tracker-blocker",
+        "windows",
+        "zen"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „zen“.",
+        "1 Reaktionen auf Mastodon #foss, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodontech.de/@andree4live/117853106087021976",
+        "title": "Chiffre 1.47 ist da 🔐 Neu unter „Erweitert“: • Notiz als QR-Code weitergeben: offline, verschlüsselt mit fünf Zufallswör",
+        "url": "",
+        "discussion_url": "https://mastodontech.de/@andree4live/117853106087021976",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-26T14:34:46+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/phone-company/chiffre",
+      "project_url": "https://github.com/phone-company/chiffre",
+      "description": "Verschlüsselte Notizen mit Ablaufdatum für Android. Kein Konto, kein Internet, alles bleibt auf dem Gerät.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „chiffre“.",
+        "1 Reaktionen auf Mastodon #foss, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://mastodon.social/@mohnishisland/117831457610464939",
+        "title": "Small feature I keep using: the offline QR and document scanner in Mohnish Island. No separate scanner app, and the app ",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@mohnishisland/117831457610464939",
+        "points": 1,
+        "comments": 0,
+        "created_at": "2026-12-22T18:49:16+00:00",
+        "origin": {
+          "name": "Mastodon #foss",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/mohnish-ydv/mohnish-island",
+      "project_url": "https://github.com/mohnish-ydv/mohnish-island",
+      "description": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission.",
+      "language": "Kotlin",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "android",
+        "android-app",
+        "customization",
+        "dynamic-island",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "live-activities",
+        "notification",
+        "open-source"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „island“, „mohnish“.",
+        "1 Reaktionen auf Mastodon #foss, das 0,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true,
+      "other_stories": [
+        {
+          "id": "https://mastodon.social/@mohnishisland/117826753120026742",
+          "title": "Mohnish Island just crossed 1000 downloads. Free, open source (MIT) Dynamic Island style live activity pill for Android:",
+          "url": "",
+          "discussion_url": "https://mastodon.social/@mohnishisland/117826753120026742",
+          "points": 1,
+          "comments": 0,
+          "created_at": "2026-12-21T22:52:51+00:00",
+          "origin": {
+            "name": "Mastodon #foss",
+            "reference_points": 5,
+            "min_points": 0,
+            "points_label": "Reaktionen"
+          }
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@show/posts/pt_01maeeje4vee1sk72y5b2gd7v7",
+        "title": "Show HN: Formally verified AVX2 UTF-8 in Rattle beating C++ simdutf github.com · 3 points · 0 comments · HN thread TL;DR",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01maeeje4vee1sk72y5b2gd7v7",
+        "points": 0,
+        "comments": 1,
+        "created_at": "2026-12-22T08:40:59.803000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/maxjski/rattle-utf8",
+      "project_url": "https://github.com/maxjski/rattle-utf8",
+      "description": "AVX2 UTF-8 validation in Rattle, with AnTT proofs and a reproducible x86-64 Linux build.",
+      "language": "Python",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „rattle“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@best10/posts/pt_01makt7h6recfrwgq95z0n92d8",
+        "title": "The Blood programming language github.com · 606 points · 313 comments · HN thread TL;DR Anomaly (the OpenCode team) rele",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@best10/posts/pt_01makt7h6recfrwgq95z0n92d8",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-24T10:40:57.560000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/anomalyco/blood",
+      "project_url": "https://github.com/anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „blood“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle."
+      ],
+      "found_in_post": true
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "https://mastodon.social/@camilleroux/117852733931669047",
+        "title": "PdfCraft lit, organise, fusionne, découpe et protège vos PDF dans une app native écrite en Rust, sur macOS, Windows, Lin",
+        "url": "",
+        "discussion_url": "https://mastodon.social/@camilleroux/117852733931669047",
+        "points": 6,
+        "comments": 2,
+        "created_at": "2026-12-26T13:00:07+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/storytold/pdfcraft",
+      "project_url": "https://github.com/storytold/pdfcraft",
+      "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "document-processing",
+        "documents",
+        "pdf",
+        "pdf-generation",
+        "pdf-processing",
+        "pdf-tools",
+        "pdf-viewer",
+        "rust"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „pdfcraft“.",
+        "6 Reaktionen auf Mastodon #rust, das 1,2-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "README: 59-mal AI-Begriffe („ai“, „agent“, „mcp“, „ai agent“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@show/posts/pt_01marqjrszeqmvwjdtgrtnas5e",
+        "title": "Show HN: Airgap – Let your agent run anything, just not on your machine github.com · 3 points · 0 comments · HN thread T",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01marqjrszeqmvwjdtgrtnas5e",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-26T08:30:52.223000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/dhruvil-codes/airgap",
+      "project_url": "https://github.com/dhruvil-codes/airgap",
+      "description": "Open-source Rust MCP server for Claude Code & Cursor: prompt-injection scanning, manifest audits, disposable cloud microVMs, and secret scrubbing.",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agentbox",
+        "agentic-coding",
+        "ai-agents",
+        "ai-security",
+        "claude-code",
+        "coding-agents",
+        "cursor",
+        "devsecops",
+        "droid",
+        "gmi",
+        "mcp",
+        "mcp-security",
+        "mcp-server",
+        "microvm",
+        "model-context-protocol",
+        "prompt-injection",
+        "rust",
+        "sandbox",
+        "security-tools",
+        "supply-chain-security"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „airgap“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Topics: AI-Begriffe „agentic“, „ai agent“, „ai“, „claude“ …",
+        "Beschreibung: AI-Begriffe „mcp“, „claude“",
+        "README: 18-mal AI-Begriffe („coding agent“, „mcp“, „agent“, „claude“)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@show/posts/pt_01maq031k2efsbs05rbytayq4d",
+        "title": "Show HN: Quarry – an open-source native database client with an AI helper github.com · 3 points · 0 comments · HN thread",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01maq031k2efsbs05rbytayq4d",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-25T16:21:05.250000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/Dipendra-creator/quarry",
+      "project_url": "https://github.com/Dipendra-creator/quarry",
+      "description": "Open-source native database client built with Rust and GPUI, with PostgreSQL, MySQL, SQLite, and MCP tools.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „quarry“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „mcp“",
+        "README: 111-mal AI-Begriffe („ai“, „mcp“, „ai agent“, „agent“ …)"
+      ],
+      "found_in_post": true
+    },
+    {
+      "story": {
+        "id": "https://welley.social/g/hndigest/@show/posts/pt_01magmxmcqe7qamse76dc4sks2",
+        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes github.com · 7 points · 3 comments · HN th",
+        "url": "",
+        "discussion_url": "https://welley.social/g/hndigest/@show/posts/pt_01magmxmcqe7qamse76dc4sks2",
+        "points": 0,
+        "comments": 0,
+        "created_at": "2026-12-23T05:10:26.967000+00:00",
+        "origin": {
+          "name": "Mastodon #rust",
+          "reference_points": 5,
+          "min_points": 0,
+          "points_label": "Reaktionen"
+        }
+      },
+      "repository_url": "https://github.com/zachgrayio/freehands",
+      "project_url": "https://github.com/zachgrayio/freehands",
+      "description": "A fast, token-efficient coding agent with pluggable code-mode languages, agent-managed context, and enhanced collaboration between agents and humans",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden im ersten Beitrag. Repo und Story teilen „freehands“.",
+        "0 Reaktionen auf Mastodon #rust, das 0,0-Fache der Bezugsgröße von 5. Testweise ohne Schwelle.",
+        "Beschreibung: AI-Begriffe „coding agent“, „agent“",
+        "README: 29-mal AI-Begriffe („coding agent“, „agent“, „llm“, „chatgpt“ …)"
+      ],
+      "found_in_post": true
+    }
+  ]
+}

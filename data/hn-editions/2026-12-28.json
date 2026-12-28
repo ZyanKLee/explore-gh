@@ -1,0 +1,149 @@
+{
+  "format_version": 1,
+  "day": "2026-12-28",
+  "projects": [
+    {
+      "story": {
+        "id": "51079983",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "points": 154,
+        "comments": 64,
+        "created_at": "2026-12-28T00:46:43+00:00"
+      },
+      "repository_url": "https://github.com/ansible-community/status-page",
+      "project_url": "https://status.ansible.community",
+      "description": "Ansible Community Status Page",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf status.ansible.community. Repo und Story teilen „ansible“, „community“, „status“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51072320",
+        "title": "Full Birch and Swinnerton-Dyer Conjecture",
+        "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+        "points": 107,
+        "comments": 28,
+        "created_at": "2026-12-27T10:10:21+00:00"
+      },
+      "repository_url": "https://github.com/openai/math",
+      "project_url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "description": "",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51071138",
+        "title": "What is mutation testing?",
+        "url": "https://stryker-mutator.io/docs/",
+        "points": 86,
+        "comments": 64,
+        "created_at": "2026-12-27T06:47:44+00:00"
+      },
+      "repository_url": "https://github.com/stryker-mutator/mutation-testing-elements",
+      "project_url": "https://stryker-mutator.io/docs/",
+      "description": "🗃 A schema for mutation testing results with the web components to visualise it 📊",
+      "language": "HTML",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "hacktoberfest",
+        "mutation-testing",
+        "testing"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf stryker-mutator.io. Repo und Story teilen „mutation“, „mutator“, „stryker“, „strykermutator“ …."
+      ]
+    },
+    {
+      "story": {
+        "id": "51078422",
+        "title": "Everything Wrong With Anubis's default configuration",
+        "url": "https://hackerdude.tech/vault/Anubis/",
+        "points": 66,
+        "comments": 55,
+        "created_at": "2026-12-27T21:31:43+00:00"
+      },
+      "repository_url": "https://github.com/TecharoHQ/anubis",
+      "project_url": "https://hackerdude.tech/vault/Anubis/",
+      "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+      "language": "Go",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "defense",
+        "security"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf hackerdude.tech. Repo und Story teilen „anubis“.",
+        "Beschreibung: AI-Begriffe „ai“"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51079145",
+        "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+        "points": 63,
+        "comments": 5,
+        "created_at": "2026-12-27T22:55:25+00:00"
+      },
+      "repository_url": "https://github.com/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark",
+      "project_url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "description": " Run DeepSeek-V4.1-Flash-1214 (510 GB) on a single NVIDIA DGX Spark or GB10: 2-bit experts streamed from the SSD, speculative decoding, 37 tok/s, OpenAI-compatible API",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cuda",
+        "deepseek",
+        "dgx-spark",
+        "exl3",
+        "gb10",
+        "inference-engine",
+        "llm-inference",
+        "local-llm",
+        "mixture-of-experts",
+        "quantization",
+        "rust",
+        "speculative-decoding",
+        "ssd-offloading"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf runtimenotes.com. Repo und Story teilen „deepseek“, „flash“.",
+        "Topics: AI-Begriffe „deepseek“, „llm“, „mixture of experts“",
+        "Name: AI-Begriffe „deepseek“",
+        "Beschreibung: AI-Begriffe „deepseek“, „openai“",
+        "README: 27-mal AI-Begriffe („deepseek“, „huggingface“, „ai“, „openai“ …)"
+      ]
+    }
+  ]
+}
