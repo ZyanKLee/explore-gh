@@ -1,0 +1,154 @@
+{
+  "format_version": 1,
+  "day": "2026-12-29",
+  "projects": [
+    {
+      "story": {
+        "id": "51086720",
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+        "points": 210,
+        "comments": 47,
+        "created_at": "2026-12-28T12:43:26+00:00"
+      },
+      "repository_url": "https://github.com/fastapi/fastapi",
+      "project_url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "api",
+        "async",
+        "fastapi",
+        "framework",
+        "json",
+        "json-schema",
+        "openapi",
+        "pydantic",
+        "python",
+        "rest",
+        "sse",
+        "streaming",
+        "web",
+        "websockets"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf fastapi.tiangolo.com. Repo und Story teilen „fastapi“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51093092",
+        "title": "Old cRPGs on a Cheap Plastic Handheld",
+        "url": "https://max.engineer/miyoo-flip-crpgs",
+        "points": 125,
+        "comments": 38,
+        "created_at": "2026-12-28T19:48:43+00:00"
+      },
+      "repository_url": "https://github.com/maxim/miyoo-flip-heroes4",
+      "project_url": "https://max.engineer/miyoo-flip-crpgs",
+      "description": "Play Heroes of Might and Magic IV with buttons and large text on the Miyoo Flip. Patches for ReHoMM4, bring your own game.",
+      "language": "C++",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf max.engineer. Repo und Story teilen „flip“, „miyoo“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51094636",
+        "title": "Show HN: Stem Fission, a new music source separation model",
+        "url": "https://github.com/facebookresearch/stem-fission",
+        "points": 116,
+        "comments": 33,
+        "created_at": "2026-12-28T21:28:47+00:00"
+      },
+      "repository_url": "https://github.com/facebookresearch/stem-fission",
+      "project_url": "https://github.com/facebookresearch/stem-fission",
+      "description": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 5-mal AI-Begriffe („huggingface“, „hugging face“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51079151",
+        "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+        "url": "https://github.com/kklemon/gpucc",
+        "points": 51,
+        "comments": 21,
+        "created_at": "2026-12-27T22:56:12+00:00"
+      },
+      "repository_url": "https://github.com/kklemon/gpucc",
+      "project_url": "https://github.com/kklemon/gpucc",
+      "description": "An experimental fully GPU-based C compiler",
+      "language": "Cuda",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51090336",
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "points": 842,
+        "comments": 145,
+        "created_at": "2026-12-28T16:52:49+00:00"
+      },
+      "repository_url": "https://github.com/fournarin/claymation",
+      "project_url": "https://github.com/fournarin/claymation",
+      "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "language": "JavaScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "claymation",
+        "codex",
+        "creative-coding",
+        "procedural-animation",
+        "stop-motion",
+        "threejs",
+        "webgl"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „agent skill“, „claude“, „codex“",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „coding agent“",
+        "README: 11-mal AI-Begriffe („coding agent“, „agent“, „ai“, „claude“ …)"
+      ]
+    }
+  ]
+}
