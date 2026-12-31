@@ -1,0 +1,356 @@
+{
+  "format_version": 1,
+  "day": "2026-12-31",
+  "projects": [
+    {
+      "story": {
+        "id": "51102377",
+        "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+        "url": "https://github.com/constantterm/gln",
+        "points": 337,
+        "comments": 219,
+        "created_at": "2026-12-29T11:58:22+00:00"
+      },
+      "repository_url": "https://github.com/constantterm/gln",
+      "project_url": "https://github.com/constantterm/gln",
+      "description": "",
+      "language": "Lean",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ],
+      "other_stories": [
+        {
+          "id": "51103319",
+          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+          "url": "https://github.com/constantterm/gln/tree/main",
+          "points": 149,
+          "comments": 4,
+          "created_at": "2026-12-29T13:22:29+00:00"
+        },
+        {
+          "id": "51123175",
+          "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+          "url": "https://massr.net/maths/two-synthetic-rh/",
+          "points": 104,
+          "comments": 66,
+          "created_at": "2026-12-30T19:38:51+00:00"
+        }
+      ]
+    },
+    {
+      "story": {
+        "id": "51123381",
+        "title": "Terminal Graphics Kit",
+        "url": "https://www.tgk.dev/",
+        "points": 191,
+        "comments": 105,
+        "created_at": "2026-12-30T19:51:05+00:00"
+      },
+      "repository_url": "https://github.com/terminal-graphics/tgk",
+      "project_url": "https://www.tgk.dev/",
+      "description": "Framework for full motion graphics and UIs in the terminal (also over SSH!) ✨ ",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cmux",
+        "ghostty",
+        "herdr",
+        "iterm2",
+        "kitty",
+        "ladybird-browser",
+        "opengl",
+        "terminal",
+        "terminal-ui",
+        "wgpu"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf tgk.dev. Repo und Story teilen „graphics“, „terminal“, „tgk“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51116563",
+        "title": "Why I love Julia",
+        "url": "https://blog.ofdisorder.de/blogs/006.html",
+        "points": 173,
+        "comments": 77,
+        "created_at": "2026-12-30T09:22:20+00:00"
+      },
+      "repository_url": "https://github.com/JuliaLang/julia",
+      "project_url": "https://blog.ofdisorder.de/blogs/006.html",
+      "description": "The Julia Programming Language",
+      "language": "Julia",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "hacktoberfest",
+        "hpc",
+        "julia",
+        "julia-language",
+        "julialang",
+        "machine-learning",
+        "numerical",
+        "programming-language",
+        "science",
+        "scientific"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf blog.ofdisorder.de. Repo und Story teilen „julia“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51107070",
+        "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+        "url": "https://github.com/kpdyer/dualcoll",
+        "points": 165,
+        "comments": 22,
+        "created_at": "2026-12-29T17:38:47+00:00"
+      },
+      "repository_url": "https://github.com/kpdyer/dualcoll",
+      "project_url": "https://github.com/kpdyer/dualcoll",
+      "description": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "cryptanalysis",
+        "cryptography",
+        "hash-collision",
+        "md5",
+        "sat-solver",
+        "sha0",
+        "sha1"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51106701",
+        "title": "TexFont: A font that typesets LaTeX",
+        "url": "https://theblazehen.github.io/texfont/",
+        "points": 136,
+        "comments": 17,
+        "created_at": "2026-12-29T17:13:12+00:00"
+      },
+      "repository_url": "https://github.com/theblazehen/texfont",
+      "project_url": "https://theblazehen.github.io/texfont/",
+      "description": "A font that typesets LaTeX as you type",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "font",
+        "harfbuzz",
+        "latex",
+        "math-typesetting",
+        "opentype"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf theblazehen.github.io. Repo und Story teilen „texfont“, „theblazehen“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51104448",
+        "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+        "url": "https://github.com/xorvoid/sectorc",
+        "points": 102,
+        "comments": 9,
+        "created_at": "2026-12-29T14:48:19+00:00"
+      },
+      "repository_url": "https://github.com/xorvoid/sectorc",
+      "project_url": "https://github.com/xorvoid/sectorc",
+      "description": "A C Compiler that fits in the 512 byte boot sector of an x86 machine",
+      "language": "C",
+      "license_id": "CC0-1.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51125610",
+        "title": "Running Windows NT on a PlayStation 2",
+        "url": "https://rgsilva.com/blog/ps2-nt/",
+        "points": 93,
+        "comments": 74,
+        "created_at": "2026-12-30T22:37:27+00:00"
+      },
+      "repository_url": "https://github.com/rgsilva/ps2nt",
+      "project_url": "https://rgsilva.com/blog/ps2-nt/",
+      "description": "Windows NT 4.0 on the PlayStation 2",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf rgsilva.com. Repo und Story teilen „rgsilva“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51103200",
+        "title": "Building a Statically Typed Shell",
+        "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+        "points": 86,
+        "comments": 30,
+        "created_at": "2026-12-29T13:15:33+00:00"
+      },
+      "repository_url": "https://github.com/CrowdHailer/eyg-lang",
+      "project_url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "description": "Building better languages and tools; for some measure of better.",
+      "language": "Gleam",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "functional-programming",
+        "gleam",
+        "programming"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf crowdhailer.me. Repo und Story teilen „crowdhailer“."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51105330",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "points": 599,
+        "comments": 161,
+        "created_at": "2026-12-29T15:45:09+00:00"
+      },
+      "repository_url": "https://github.com/simeronAI/marlin",
+      "project_url": "https://github.com/simeronAI/marlin",
+      "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "kv-cache",
+        "latent-reasoning",
+        "llm",
+        "looped-transformers",
+        "pytorch"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "Topics: AI-Begriffe „llm“",
+        "Beschreibung: AI-Begriffe „language model“",
+        "README: 51-mal AI-Begriffe („huggingface“, „hugging face“, „language model“, „gemma“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51104266",
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "points": 249,
+        "comments": 89,
+        "created_at": "2026-12-29T14:34:56+00:00"
+      },
+      "repository_url": "https://github.com/kantiai/kanti-tts",
+      "project_url": "https://kantiai.com/",
+      "description": "English text to speech in 254 KB, engine included. Plain C99.",
+      "language": "C",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "c99",
+        "embedded",
+        "esp32-s3",
+        "on-device",
+        "text-to-speech",
+        "tts",
+        "webassembly"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf kantiai.com. Repo und Story teilen „kanti“, „kantiai“, „tts“.",
+        "Topics: AI-Begriffe „text to speech“, „tts“",
+        "Name: AI-Begriffe „tts“",
+        "Beschreibung: AI-Begriffe „text to speech“",
+        "README: 9-mal AI-Begriffe („text to speech“, „tts“, „huggingface“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51102137",
+        "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "url": "https://github.com/colombo-77/trapman",
+        "points": 191,
+        "comments": 54,
+        "created_at": "2026-12-29T11:30:35+00:00"
+      },
+      "repository_url": "https://github.com/colombo-77/Trapman",
+      "project_url": "https://github.com/colombo-77/trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "language": "JavaScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „ai agent“, „ai“",
+        "Beschreibung: AI-Begriffe „ai“, „agent“",
+        "README: 18-mal AI-Begriffe („ai“, „agent“, „ai agent“, „language model“ …)"
+      ]
+    }
+  ]
+}
