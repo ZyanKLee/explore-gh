@@ -1,0 +1,211 @@
+{
+  "format_version": 1,
+  "day": "2027-01-01",
+  "projects": [
+    {
+      "story": {
+        "id": "51139625",
+        "title": "Open Problems in History",
+        "url": "https://historyproblems.com/about",
+        "points": 172,
+        "comments": 48,
+        "created_at": "2026-12-31T22:28:34+00:00"
+      },
+      "repository_url": "https://github.com/benjaminbreen/open-problems-in-history",
+      "project_url": "https://historyproblems.com/about",
+      "description": "Open problems in history, ranked by readers",
+      "language": "JavaScript",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf historyproblems.com. Repo und Story teilen „history“, „problems“.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source.",
+        "README: 27-mal AI-Begriffe („ai“, „llm“, „ai agent“, „agent“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51135159",
+        "title": "Nimony 6.0.0 – The final evolution of Nim",
+        "url": "https://nimony.org/version_6_0_0.html",
+        "points": 162,
+        "comments": 60,
+        "created_at": "2026-12-31T16:39:45+00:00"
+      },
+      "repository_url": "https://github.com/nim-lang/nimony",
+      "project_url": "https://nimony.org/version_6_0_0.html",
+      "description": "Nimony is a new Nim implementation that is in heavy development.",
+      "language": "Nim",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "nim"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf nimony.org. Repo und Story teilen „nim“, „nimony“."
+      ]
+    },
+    {
+      "story": {
+        "id": "51128948",
+        "title": "Espix: A small Unix-like operating system for the ESP32",
+        "url": "https://github.com/RoanBrand/espix",
+        "points": 71,
+        "comments": 13,
+        "created_at": "2026-12-31T05:17:39+00:00"
+      },
+      "repository_url": "https://github.com/RoanBrand/espix",
+      "project_url": "https://github.com/RoanBrand/espix",
+      "description": "A Unix(-like) kernel/runtime environment for ESP32, built on ESP-IDF.",
+      "language": "C",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51119028",
+        "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+        "url": "https://github.com/pgmesa/raxis",
+        "points": 51,
+        "comments": 2,
+        "created_at": "2026-12-30T14:05:21+00:00"
+      },
+      "repository_url": "https://github.com/pgmesa/raxis",
+      "project_url": "https://github.com/pgmesa/raxis",
+      "description": "A readable re-implementation of PyTorch's core (ATen tensors + autograd) in C++20 with Python bindings, aiming at PyTorch-level performance.",
+      "language": "C++",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "aten",
+        "autograd",
+        "cpp20",
+        "deep-learning",
+        "educational",
+        "pybind11",
+        "pytorch",
+        "simd",
+        "tensor"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "README: 10-mal AI-Begriffe („ai“, „gpt“, „language model“, „hugging face“)"
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51127216",
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
+        "points": 334,
+        "comments": 114,
+        "created_at": "2026-12-31T01:19:32+00:00"
+      },
+      "repository_url": "https://github.com/southpolesteve/computerplease",
+      "project_url": "https://computerplease.dev/",
+      "description": "",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf computerplease.dev. Repo und Story teilen „computerplease“.",
+        "README: 12-mal AI-Begriffe („agent“, „coding agent“, „ai“, „codex“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51129845",
+        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+        "url": "https://github.com/sunmodza/picgrep",
+        "points": 213,
+        "comments": 42,
+        "created_at": "2026-12-31T07:55:34+00:00"
+      },
+      "repository_url": "https://github.com/sunmodza/picgrep",
+      "project_url": "https://github.com/sunmodza/picgrep",
+      "description": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "language": "Rust",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "clip",
+        "computer-vision",
+        "dataset-curation",
+        "developer-tools",
+        "gemini-cli-extension",
+        "grep",
+        "image-search",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ocr",
+        "onnx",
+        "playwright",
+        "rust",
+        "semantic-search",
+        "yolo"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Topics: AI-Begriffe „agent skill“, „ai agent“, „claude“, „mcp“",
+        "Beschreibung (Nebenfunktion): AI-Begriffe „ai agent“",
+        "README: 64-mal AI-Begriffe („ai“, „coding agent“, „mcp“, „llm“ …)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51141956",
+        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "url": "https://pathguided.com/reports/workhorses",
+        "points": 63,
+        "comments": 6,
+        "created_at": "2027-01-01T02:27:19+00:00"
+      },
+      "repository_url": "https://github.com/PathGuided/modulator",
+      "project_url": "https://pathguided.com/reports/workhorses",
+      "description": "Event-driven runtime rules, completion gates, and isolated review for coding agents (Pi, DeepSeek Harness, OpenCode)",
+      "language": "JavaScript",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf pathguided.com. Repo und Story teilen „pathguided“.",
+        "Beschreibung: AI-Begriffe „coding agent“, „deepseek“",
+        "README: 67-mal AI-Begriffe („coding agent“, „agent“, „deepseek“, „claude“ …)"
+      ]
+    }
+  ]
+}
