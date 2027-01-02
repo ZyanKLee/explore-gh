@@ -1,0 +1,172 @@
+{
+  "format_version": 1,
+  "day": "2027-01-02",
+  "projects": [
+    {
+      "story": {
+        "id": "51148915",
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "points": 802,
+        "comments": 252,
+        "created_at": "2027-01-01T17:06:58+00:00"
+      },
+      "repository_url": "https://github.com/microsoft/TRELLIS.3",
+      "project_url": "https://microsoft.github.io/TRELLIS.3/",
+      "description": "",
+      "language": "Python",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf microsoft.github.io. Repo und Story teilen „microsoft“, „trellis“.",
+        "README: 7-mal AI-Begriffe („agent“, „huggingface“, „qwen“)"
+      ]
+    },
+    {
+      "story": {
+        "id": "51145206",
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "url": "https://github.com/ianchitdas/Cadence",
+        "points": 114,
+        "comments": 35,
+        "created_at": "2027-01-01T10:46:35+00:00"
+      },
+      "repository_url": "https://github.com/ianchitdas/Cadence",
+      "project_url": "https://github.com/ianchitdas/Cadence",
+      "description": "Cadence is a local Windows year planner. January through December share one continuous, 31-column wall grid that fits the window without scrolling.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    },
+    {
+      "story": {
+        "id": "51147777",
+        "title": "DINO.mp4: A tiny vision model compiled to H.264",
+        "url": "https://github.com/dimentary/dino-mp4",
+        "points": 90,
+        "comments": 6,
+        "created_at": "2027-01-01T15:29:57+00:00"
+      },
+      "repository_url": "https://github.com/dimentary/dino-mp4",
+      "project_url": "https://github.com/dimentary/dino-mp4",
+      "description": "A tiny vision model compiled to H.264. Stock FFmpeg runs segmentation, depth and a tracker that learns from frame one.",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51148908",
+        "title": "A list of disposable email domains",
+        "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+        "points": 63,
+        "comments": 47,
+        "created_at": "2027-01-01T17:06:39+00:00"
+      },
+      "repository_url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "project_url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "description": "a list of disposable email domains",
+      "language": "Python",
+      "license_id": "NOASSERTION",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "blocklist",
+        "disposable",
+        "domain",
+        "email",
+        "filter",
+        "hacktoberfest",
+        "pypi"
+      ],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt.",
+        "Lizenzdatei vorhanden, die die Forge nicht erkennt. Zählt als Open Source."
+      ]
+    },
+    {
+      "story": {
+        "id": "51140099",
+        "title": "Firecracker for macOS",
+        "url": "https://github.com/exoharness/firecracker-macos",
+        "points": 53,
+        "comments": 7,
+        "created_at": "2026-12-31T23:20:07+00:00"
+      },
+      "repository_url": "https://github.com/exoharness/firecracker-macos",
+      "project_url": "https://github.com/exoharness/firecracker-macos",
+      "description": "Firecracker as a native macOS process on Apple Silicon, for development",
+      "language": "Rust",
+      "license_id": "Apache-2.0",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [],
+      "linked_directly": true,
+      "reasons": [
+        "Die Story verlinkt das Repo direkt."
+      ]
+    }
+  ],
+  "ai_projects": [
+    {
+      "story": {
+        "id": "51141341",
+        "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+        "url": "https://opengamemaster.com/",
+        "points": 76,
+        "comments": 62,
+        "created_at": "2027-01-01T01:22:38+00:00"
+      },
+      "repository_url": "https://github.com/Lebbitheplow/open-game-master",
+      "project_url": "https://opengamemaster.com/",
+      "description": "The first easy-to-use, fully local AI 5e app. Story and inline scene images generated 100% on your machine or with cloud providers.",
+      "language": "TypeScript",
+      "license_id": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "has_code": true,
+      "topics": [
+        "dnd-5e",
+        "games",
+        "local-llm",
+        "server",
+        "tabletop",
+        "tabletop-game",
+        "tabletop-games",
+        "tabletop-gaming",
+        "tabletop-rpg",
+        "ttrpg",
+        "virtual-tabletop"
+      ],
+      "linked_directly": false,
+      "reasons": [
+        "Gefunden über einen Link auf opengamemaster.com. Repo und Story teilen „game“, „master“, „opengamemaster“.",
+        "Topics: AI-Begriffe „llm“",
+        "Beschreibung: AI-Begriffe „ai“",
+        "README: 73-mal AI-Begriffe („ai“, „agent“, „llama“, „ollama“ …)"
+      ]
+    }
+  ]
+}
